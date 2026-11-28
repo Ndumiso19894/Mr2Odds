@@ -1,8 +1,8 @@
 MR2ODDS — LATEST PICKS EXPORT
-Generated from scan: 2026-11-28 15:50 SAST
-Export created: 2026-11-28 16:06 SAST
-Upcoming fixtures in latest feed: 708
-Total fixtures in feed: 891
+Generated from scan: 2026-11-28 23:45 SAST
+Export created: 2026-11-29 00:07 SAST
+Upcoming fixtures in latest feed: 516
+Total fixtures in feed: 565
 Model signals status: disabled
 Recent-form module: enabled
 
@@ -15,1807 +15,7 @@ IMPORTANT DATA LIMITATIONS
 
 UPCOMING PRICED SHORTLIST
 
-1. ASK Voitsberg vs Young Violets
-   Kick-off: Sat 28 Nov 16:30 SAST
-   Competition: Austria · 2. Liga
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 83.9%
-   Sportybet decimal odds: 1.17
-   Data quality: High
-   Other model probabilities: O1.5=0.839; O2.5=0.628; BTTS=0.634
-
-2. Amstetten vs SKN St. Poelten
-   Kick-off: Sat 28 Nov 16:30 SAST
-   Competition: Austria · 2. Liga
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 77.8%
-   Sportybet decimal odds: 1.21
-   Data quality: High
-   Other model probabilities: O1.5=0.778; O2.5=0.535; BTTS=0.575
-
-3. Mainz vs Union Berlin
-   Kick-off: Sat 28 Nov 16:30 SAST
-   Competition: Germany · Bundesliga
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 87.4%
-   Sportybet decimal odds: 1.18
-   Data quality: High
-   Other model probabilities: O1.5=0.874; O2.5=0.69; BTTS=0.581
-
-4. Paderborn vs Schalke 04
-   Kick-off: Sat 28 Nov 16:30 SAST
-   Competition: Germany · Bundesliga
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 75.4%
-   Sportybet decimal odds: 1.19
-   Data quality: High
-   Other model probabilities: O1.5=0.754; O2.5=0.501; BTTS=0.549
-
-5. FC Cologne vs Elversberg
-   Kick-off: Sat 28 Nov 16:30 SAST
-   Competition: Germany · Bundesliga
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 80.7%
-   Sportybet decimal odds: 1.20
-   Data quality: High
-   Other model probabilities: O1.5=0.807; O2.5=0.578; BTTS=0.607
-
-6. Odra Opole vs Polonia Warsaw
-   Kick-off: Sat 28 Nov 16:30 SAST
-   Competition: Poland · I Liga
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 76.6%
-   Sportybet decimal odds: 1.25
-   Data quality: High
-   Other model probabilities: O1.5=0.766; O2.5=0.52; BTTS=0.497
-
-7. Podbeskidzie Bielsko-Biala vs Pogon Grodzisk Mazowiecki
-   Kick-off: Sat 28 Nov 16:30 SAST
-   Competition: Poland · I Liga
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 76.0%
-   Sportybet decimal odds: 1.20
-   Data quality: High
-   Other model probabilities: O1.5=0.76; O2.5=0.511; BTTS=0.544
-
-8. Termalica Nieciecza vs Stal Rzeszow
-   Kick-off: Sat 28 Nov 16:30 SAST
-   Competition: Poland · I Liga
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 81.7%
-   Sportybet decimal odds: 1.17
-   Data quality: High
-   Other model probabilities: O1.5=0.817; O2.5=0.593; BTTS=0.611
-
-9. Dukla Banska Bystrica vs Ruzomberok
-   Kick-off: Sat 28 Nov 16:30 SAST
-   Competition: Slovakia · Super Liga
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 74.9%
-   Sportybet decimal odds: 1.25
-   Data quality: High
-   Other model probabilities: O1.5=0.749; O2.5=0.495; BTTS=0.537
-
-10. Komarno vs Zilina
-   Kick-off: Sat 28 Nov 16:30 SAST
-   Competition: Slovakia · Super Liga
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 79.6%
-   Sportybet decimal odds: 1.17
-   Data quality: High
-   Other model probabilities: O1.5=0.796; O2.5=0.562; BTTS=0.546
-
-11. Zeleziarne Podbrezova vs DAC 1904 Dunajska Streda
-   Kick-off: Sat 28 Nov 16:30 SAST
-   Competition: Slovakia · Super Liga
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 84.8%
-   Sportybet decimal odds: 1.16
-   Data quality: High
-   Other model probabilities: O1.5=0.848; O2.5=0.645; BTTS=0.604
-
-12. Sitra vs Al Ahli
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: Bahrain · Premier League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 70.5%
-   Sportybet decimal odds: 1.33
-   Data quality: High
-   Other model probabilities: O1.5=0.705; O2.5=0.439; BTTS=0.496
-
-13. Westerlo vs RAAL La Louviere
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: Belgium · Pro League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 87.7%
-   Sportybet decimal odds: 1.23
-   Data quality: High
-   Other model probabilities: O1.5=0.877; O2.5=0.694; BTTS=0.657
-
-14. FK Velez Mostar vs Zeljeznicar
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: Bosnia and Herzegovina · Premier League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 71.0%
-   Sportybet decimal odds: 1.35
-   Data quality: High
-   Other model probabilities: O1.5=0.71; O2.5=0.445; BTTS=0.469
-
-15. Birmingham vs Bolton
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · Championship
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 82.1%
-   Sportybet decimal odds: 1.18
-   Data quality: High
-   Other model probabilities: O1.5=0.821; O2.5=0.6; BTTS=0.538
-
-16. Derby vs Watford
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · Championship
-   Selection: Home team over 3.5 corners [CHO35]
-   Model probability: 77.9%
-   Sportybet decimal odds: 1.23
-   Data quality: High
-   Other model probabilities: O1.5=0.756; O2.5=0.506; BTTS=0.498
-
-17. Millwall vs Burnley
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · Championship
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 84.3%
-   Sportybet decimal odds: 1.20
-   Data quality: High
-   Other model probabilities: O1.5=0.843; O2.5=0.636; BTTS=0.634
-
-18. QPR vs Sheffield United
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · Championship
-   Selection: Home team over 3.5 corners [CHO35]
-   Model probability: 78.7%
-   Sportybet decimal odds: 1.22
-   Data quality: High
-   Other model probabilities: O1.5=0.785; O2.5=0.545; BTTS=0.576
-
-19. West Ham vs Stoke
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · Championship
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 80.7%
-   Sportybet decimal odds: 1.26
-   Data quality: High
-   Other model probabilities: O1.5=0.807; O2.5=0.578; BTTS=0.609
-
-20. Wrexham vs Portsmouth
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · Championship
-   Selection: Home team over 3.5 corners [CHO35]
-   Model probability: 71.0%
-   Sportybet decimal odds: 1.27
-   Data quality: High
-   Other model probabilities: O1.5=0.708; O2.5=0.442; BTTS=0.501
-
-21. West Bromwich Albion vs Bristol City
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · Championship
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 79.2%
-   Sportybet decimal odds: 1.28
-   Data quality: High
-   Other model probabilities: O1.5=0.792; O2.5=0.557; BTTS=0.52
-
-22. Dartford vs Cray Wanderers
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · Isthmian League Premier Division
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 87.2%
-   Sportybet decimal odds: 1.16
-   Data quality: High
-   Other model probabilities: O1.5=0.872; O2.5=0.686; BTTS=0.687
-
-23. Dulwich Hamlet vs Stanway Rovers
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · Isthmian League Premier Division
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 84.7%
-   Sportybet decimal odds: 1.17
-   Data quality: High
-   Other model probabilities: O1.5=0.847; O2.5=0.642; BTTS=0.604
-
-24. Leatherhead vs Lewes
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · Isthmian League Premier Division
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 82.4%
-   Sportybet decimal odds: 1.16
-   Data quality: High
-   Other model probabilities: O1.5=0.824; O2.5=0.605; BTTS=0.614
-
-25. Three Bridges vs Wingate & Finchley
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · Isthmian League Premier Division
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 84.4%
-   Sportybet decimal odds: 1.16
-   Data quality: High
-   Other model probabilities: O1.5=0.844; O2.5=0.636; BTTS=0.635
-
-26. Concord Rangers vs Felixstowe & Walton United
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · Isthmian League: North Division
-   Selection: Both teams to score [BTTS]
-   Model probability: 70.0%
-   Sportybet decimal odds: 1.46
-   Data quality: High
-   Other model probabilities: O1.5=0.878; O2.5=0.696; BTTS=0.7
-
-27. Grays Athletic vs Fakenham Town
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · Isthmian League: North Division
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 82.2%
-   Sportybet decimal odds: 1.19
-   Data quality: High
-   Other model probabilities: O1.5=0.822; O2.5=0.602; BTTS=0.624
-
-28. Walthamstow vs Buckhurst Hill
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · Isthmian League: North Division
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 76.8%
-   Sportybet decimal odds: 1.19
-   Data quality: High
-   Other model probabilities: O1.5=0.768; O2.5=0.522; BTTS=0.536
-
-29. AFC Wimbledon vs Barnsley
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · League One
-   Selection: Home team over 3.5 corners [CHO35]
-   Model probability: 77.6%
-   Sportybet decimal odds: 1.29
-   Data quality: High
-   Other model probabilities: O1.5=0.701; O2.5=0.434; BTTS=0.496
-
-30. Bromley vs Burton
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · League One
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 77.0%
-   Sportybet decimal odds: 1.25
-   Data quality: High
-   Other model probabilities: O1.5=0.77; O2.5=0.523; BTTS=0.561
-
-31. Luton vs Oxford
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · League One
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 77.3%
-   Sportybet decimal odds: 1.16
-   Data quality: High
-   Other model probabilities: O1.5=0.773; O2.5=0.528; BTTS=0.57
-
-32. Sheffield Weds vs Reading
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · League One
-   Selection: Away team over 3.5 corners [CAO35]
-   Model probability: 74.5%
-   Sportybet decimal odds: 1.36
-   Data quality: High
-   Other model probabilities: O1.5=0.739; O2.5=0.482; BTTS=0.522
-
-33. Stevenage vs Blackpool
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · League One
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 73.6%
-   Sportybet decimal odds: 1.27
-   Data quality: High
-   Other model probabilities: O1.5=0.736; O2.5=0.479; BTTS=0.468
-
-34. Wigan vs Plymouth
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · League One
-   Selection: Home team over 3.5 corners [CHO35]
-   Model probability: 74.1%
-   Sportybet decimal odds: 1.28
-   Data quality: High
-   Other model probabilities: O1.5=0.732; O2.5=0.473; BTTS=0.528
-
-35. Wycombe vs Bradford
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · League One
-   Selection: Home team over 3.5 corners [CHO35]
-   Model probability: 74.6%
-   Sportybet decimal odds: 1.29
-   Data quality: High
-   Other model probabilities: O1.5=0.704; O2.5=0.437; BTTS=0.5
-
-36. Colchester vs York
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · League Two
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 71.3%
-   Sportybet decimal odds: 1.23
-   Data quality: High
-   Other model probabilities: O1.5=0.713; O2.5=0.448; BTTS=0.509
-
-37. Crewe vs Grimsby
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · League Two
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 83.3%
-   Sportybet decimal odds: 1.22
-   Data quality: High
-   Other model probabilities: O1.5=0.833; O2.5=0.618; BTTS=0.632
-
-38. Fleetwood Town vs Accrington
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · League Two
-   Selection: Home team over 3.5 corners [CHO35]
-   Model probability: 74.3%
-   Sportybet decimal odds: 1.26
-   Data quality: High
-   Other model probabilities: O1.5=0.742; O2.5=0.486; BTTS=0.52
-
-39. Port Vale vs Newport County
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · League Two
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 72.7%
-   Sportybet decimal odds: 1.34
-   Data quality: High
-   Other model probabilities: O1.5=0.727; O2.5=0.466; BTTS=0.511
-
-40. Rochdale vs Barnet
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · League Two
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 82.9%
-   Sportybet decimal odds: 1.17
-   Data quality: High
-   Other model probabilities: O1.5=0.829; O2.5=0.613; BTTS=0.572
-
-41. Rotherham vs Oldham
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · League Two
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 75.7%
-   Sportybet decimal odds: 1.30
-   Data quality: High
-   Other model probabilities: O1.5=0.757; O2.5=0.505; BTTS=0.554
-
-42. Salford vs Gillingham
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · League Two
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 79.6%
-   Sportybet decimal odds: 1.20
-   Data quality: High
-   Other model probabilities: O1.5=0.796; O2.5=0.562; BTTS=0.539
-
-43. Shrewsbury vs Cheltenham
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · League Two
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 81.2%
-   Sportybet decimal odds: 1.32
-   Data quality: High
-   Other model probabilities: O1.5=0.812; O2.5=0.586; BTTS=0.592
-
-44. Swindon vs Chesterfield
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · League Two
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 77.8%
-   Sportybet decimal odds: 1.17
-   Data quality: High
-   Other model probabilities: O1.5=0.778; O2.5=0.536; BTTS=0.573
-
-45. Walsall vs Northampton
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · League Two
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 74.2%
-   Sportybet decimal odds: 1.26
-   Data quality: High
-   Other model probabilities: O1.5=0.742; O2.5=0.487; BTTS=0.512
-
-46. Altrincham vs Worthing
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · National League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 84.9%
-   Sportybet decimal odds: 1.16
-   Data quality: High
-   Other model probabilities: O1.5=0.849; O2.5=0.645; BTTS=0.659
-
-47. Boreham Wood vs Gateshead
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · National League
-   Selection: Match total over 2.5 goals [O25]
-   Model probability: 80.5%
-   Sportybet decimal odds: 1.21
-   Data quality: High
-   Other model probabilities: O1.5=0.931; O2.5=0.805; BTTS=0.492
-
-48. Boston Utd vs Kidderminster
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · National League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 72.7%
-   Sportybet decimal odds: 1.27
-   Data quality: High
-   Other model probabilities: O1.5=0.727; O2.5=0.466; BTTS=0.523
-
-49. Carlisle vs Sutton
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · National League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 76.0%
-   Sportybet decimal odds: 1.21
-   Data quality: High
-   Other model probabilities: O1.5=0.76; O2.5=0.51; BTTS=0.518
-
-50. Eastleigh vs Halifax
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · National League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 80.9%
-   Sportybet decimal odds: 1.20
-   Data quality: High
-   Other model probabilities: O1.5=0.809; O2.5=0.581; BTTS=0.594
-
-51. Hornchurch vs Solihull
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · National League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 78.0%
-   Sportybet decimal odds: 1.28
-   Data quality: High
-   Other model probabilities: O1.5=0.78; O2.5=0.538; BTTS=0.56
-
-52. AFC Telford United vs South Shields
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · National League: North
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 84.8%
-   Sportybet decimal odds: 1.16
-   Data quality: High
-   Other model probabilities: O1.5=0.848; O2.5=0.643; BTTS=0.656
-
-53. Buxton vs Spennymoor Town
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · National League: North
-   Selection: Home win [H]
-   Model probability: 71.2%
-   Sportybet decimal odds: 1.38
-   Data quality: High
-   Other model probabilities: O1.5=0.856; O2.5=0.659; BTTS=0.553
-
-54. Chorley vs Harborough Town FC
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · National League: North
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 75.6%
-   Sportybet decimal odds: 1.20
-   Data quality: High
-   Other model probabilities: O1.5=0.756; O2.5=0.505; BTTS=0.545
-
-55. Darlington vs Brackley Town
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · National League: North
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 79.1%
-   Sportybet decimal odds: 1.22
-   Data quality: High
-   Other model probabilities: O1.5=0.791; O2.5=0.554; BTTS=0.582
-
-56. Hebburn Town vs Bedford Town
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · National League: North
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 77.1%
-   Sportybet decimal odds: 1.20
-   Data quality: High
-   Other model probabilities: O1.5=0.771; O2.5=0.526; BTTS=0.556
-
-57. King's Lynn Town vs Macclesfield FC
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · National League: North
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 76.6%
-   Sportybet decimal odds: 1.23
-   Data quality: High
-   Other model probabilities: O1.5=0.766; O2.5=0.518; BTTS=0.552
-
-58. Marine vs Hednesford
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · National League: North
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 78.9%
-   Sportybet decimal odds: 1.22
-   Data quality: High
-   Other model probabilities: O1.5=0.789; O2.5=0.551; BTTS=0.589
-
-59. Morecambe vs Spalding United
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · National League: North
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 78.4%
-   Sportybet decimal odds: 1.17
-   Data quality: High
-   Other model probabilities: O1.5=0.784; O2.5=0.544; BTTS=0.55
-
-60. Oxford City vs Southport
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · National League: North
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 80.9%
-   Sportybet decimal odds: 1.16
-   Data quality: High
-   Other model probabilities: O1.5=0.809; O2.5=0.581; BTTS=0.538
-
-61. Billericay vs Horsham
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · National League: South
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 81.5%
-   Sportybet decimal odds: 1.17
-   Data quality: High
-   Other model probabilities: O1.5=0.815; O2.5=0.59; BTTS=0.576
-
-62. Braintree Town vs AFC Totton
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · National League: South
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 79.6%
-   Sportybet decimal odds: 1.21
-   Data quality: High
-   Other model probabilities: O1.5=0.796; O2.5=0.561; BTTS=0.596
-
-63. Dorking Wanderers vs Farnborough
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · National League: South
-   Selection: Match total over 2.5 goals [O25]
-   Model probability: 80.2%
-   Sportybet decimal odds: 1.30
-   Data quality: High
-   Other model probabilities: O1.5=0.93; O2.5=0.802; BTTS=0.691
-
-64. Folkestone Invicta vs Hampton & Richmond
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · National League: South
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 83.0%
-   Sportybet decimal odds: 1.16
-   Data quality: High
-   Other model probabilities: O1.5=0.83; O2.5=0.615; BTTS=0.517
-
-65. Hemel Hempstead vs Walton and Hersham
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · National League: South
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 75.6%
-   Sportybet decimal odds: 1.21
-   Data quality: High
-   Other model probabilities: O1.5=0.756; O2.5=0.505; BTTS=0.553
-
-66. Maidstone United vs Chesham United
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · National League: South
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 80.7%
-   Sportybet decimal odds: 1.17
-   Data quality: High
-   Other model probabilities: O1.5=0.807; O2.5=0.579; BTTS=0.588
-
-67. Salisbury FC vs Dagenham & Redbridge
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · National League: South
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 71.3%
-   Sportybet decimal odds: 1.24
-   Data quality: High
-   Other model probabilities: O1.5=0.713; O2.5=0.45; BTTS=0.464
-
-68. Torquay United vs Chelmsford City
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · National League: South
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 79.3%
-   Sportybet decimal odds: 1.17
-   Data quality: High
-   Other model probabilities: O1.5=0.793; O2.5=0.556; BTTS=0.593
-
-69. Ashton United vs Stockton Town
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · Northern Premier League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 78.7%
-   Sportybet decimal odds: 1.18
-   Data quality: High
-   Other model probabilities: O1.5=0.787; O2.5=0.549; BTTS=0.587
-
-70. Curzon Ashton vs Bury
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · Northern Premier League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 79.7%
-   Sportybet decimal odds: 1.16
-   Data quality: Medium
-   Other model probabilities: O1.5=0.797; O2.5=0.563; BTTS=0.59
-
-71. Gainsborough vs Alfreton Town
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · Northern Premier League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 83.6%
-   Sportybet decimal odds: 1.20
-   Data quality: High
-   Other model probabilities: O1.5=0.836; O2.5=0.625; BTTS=0.588
-
-72. Guiseley vs Whitby
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · Northern Premier League
-   Selection: Home win [H]
-   Model probability: 77.0%
-   Sportybet decimal odds: 1.17
-   Data quality: High
-   Other model probabilities: O1.5=0.91; O2.5=0.759; BTTS=0.602
-
-73. Hyde United vs Warrington Town
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · Northern Premier League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 81.3%
-   Sportybet decimal odds: 1.21
-   Data quality: High
-   Other model probabilities: O1.5=0.813; O2.5=0.587; BTTS=0.612
-
-74. Ilkeston Town vs Emley
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · Northern Premier League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 75.5%
-   Sportybet decimal odds: 1.24
-   Data quality: High
-   Other model probabilities: O1.5=0.755; O2.5=0.503; BTTS=0.543
-
-75. Leeds vs Coventry
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · Premier League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 75.6%
-   Sportybet decimal odds: 1.27
-   Data quality: High
-   Other model probabilities: O1.5=0.756; O2.5=0.505; BTTS=0.509
-
-76. Man United vs Brentford
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · Premier League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 78.3%
-   Sportybet decimal odds: 1.19
-   Data quality: High
-   Other model probabilities: O1.5=0.783; O2.5=0.543; BTTS=0.582
-
-77. Banbury United vs Halesowen Town FC
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · Southern League Premier: Central
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 80.6%
-   Sportybet decimal odds: 1.21
-   Data quality: High
-   Other model probabilities: O1.5=0.806; O2.5=0.576; BTTS=0.569
-
-78. Bishop's Stortford vs Peterborough Sports
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · Southern League Premier: Central
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 81.8%
-   Sportybet decimal odds: 1.16
-   Data quality: High
-   Other model probabilities: O1.5=0.818; O2.5=0.595; BTTS=0.614
-
-79. Leamington vs Alvechurch
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · Southern League Premier: Central
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 85.3%
-   Sportybet decimal odds: 1.16
-   Data quality: High
-   Other model probabilities: O1.5=0.853; O2.5=0.652; BTTS=0.648
-
-80. Racing Club Warwick vs Kettering Town
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · Southern League Premier: Central
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 80.3%
-   Sportybet decimal odds: 1.16
-   Data quality: High
-   Other model probabilities: O1.5=0.803; O2.5=0.572; BTTS=0.605
-
-81. Redditch United vs Bury Town
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · Southern League Premier: Central
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 86.5%
-   Sportybet decimal odds: 1.17
-   Data quality: High
-   Other model probabilities: O1.5=0.865; O2.5=0.672; BTTS=0.673
-
-82. Stamford AFC vs Leighton Town
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · Southern League Premier: Central
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 76.4%
-   Sportybet decimal odds: 1.19
-   Data quality: High
-   Other model probabilities: O1.5=0.764; O2.5=0.516; BTTS=0.548
-
-83. Basingstoke vs Gloucester City
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · Southern League Premier: South
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 82.5%
-   Sportybet decimal odds: 1.16
-   Data quality: High
-   Other model probabilities: O1.5=0.825; O2.5=0.605; BTTS=0.631
-
-84. Berkhamsted vs Evesham United
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · Southern League Premier: South
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 85.7%
-   Sportybet decimal odds: 1.16
-   Data quality: High
-   Other model probabilities: O1.5=0.857; O2.5=0.66; BTTS=0.564
-
-85. Bracknell Town vs Wimborne Town
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · Southern League Premier: South
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 80.8%
-   Sportybet decimal odds: 1.18
-   Data quality: High
-   Other model probabilities: O1.5=0.808; O2.5=0.58; BTTS=0.571
-
-86. Chichester City vs Uxbridge
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · Southern League Premier: South
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 82.7%
-   Sportybet decimal odds: 1.16
-   Data quality: High
-   Other model probabilities: O1.5=0.827; O2.5=0.61; BTTS=0.628
-
-87. Chippenham Town vs Bath City
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · Southern League Premier: South
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 79.2%
-   Sportybet decimal odds: 1.22
-   Data quality: High
-   Other model probabilities: O1.5=0.792; O2.5=0.555; BTTS=0.587
-
-88. Hanwell Town vs Frome Town
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · Southern League Premier: South
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 84.7%
-   Sportybet decimal odds: 1.17
-   Data quality: High
-   Other model probabilities: O1.5=0.847; O2.5=0.642; BTTS=0.641
-
-89. Plymouth Parkway vs Sholing
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: England · Southern League Premier: South
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 80.8%
-   Sportybet decimal odds: 1.17
-   Data quality: High
-   Other model probabilities: O1.5=0.808; O2.5=0.579; BTTS=0.572
-
-90. Hallescher FC vs Greifswalder FC
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: Germany · Regionalliga Nordost
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 82.0%
-   Sportybet decimal odds: 1.18
-   Data quality: High
-   Other model probabilities: O1.5=0.82; O2.5=0.598; BTTS=0.617
-
-91. Volos NFC vs Asteras Tripolis
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: Greece · Super League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 73.5%
-   Sportybet decimal odds: 1.49
-   Data quality: High
-   Other model probabilities: O1.5=0.735; O2.5=0.476; BTTS=0.531
-
-92. Plateau United vs Ikorodu City
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: Nigeria · NPFL
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 77.1%
-   Sportybet decimal odds: 1.26
-   Data quality: High
-   Other model probabilities: O1.5=0.771; O2.5=0.526; BTTS=0.499
-
-93. Loughgall vs Strabane Athletic
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: Northern Ireland · Championship
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 76.4%
-   Sportybet decimal odds: 1.16
-   Data quality: High
-   Other model probabilities: O1.5=0.764; O2.5=0.516; BTTS=0.526
-
-94. Bangor vs Carrick Rangers
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: Northern Ireland · Premiership
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 78.7%
-   Sportybet decimal odds: 1.19
-   Data quality: High
-   Other model probabilities: O1.5=0.787; O2.5=0.548; BTTS=0.587
-
-95. Limavady vs Portadown
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: Northern Ireland · Premiership
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 80.0%
-   Sportybet decimal odds: 1.20
-   Data quality: High
-   Other model probabilities: O1.5=0.8; O2.5=0.568; BTTS=0.555
-
-96. Varzim vs Trofense
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: Portugal · Liga 3: Group A
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 80.4%
-   Sportybet decimal odds: 1.31
-   Data quality: High
-   Other model probabilities: O1.5=0.804; O2.5=0.574; BTTS=0.571
-
-97. Corvinul Hunedoara vs FCV Farul Constanta
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: Romania · Liga 1
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 74.1%
-   Sportybet decimal odds: 1.28
-   Data quality: High
-   Other model probabilities: O1.5=0.741; O2.5=0.485; BTTS=0.505
-
-98. Aberdeen vs Dundee
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: Scotland · Premiership
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 78.7%
-   Sportybet decimal odds: 1.20
-   Data quality: High
-   Other model probabilities: O1.5=0.787; O2.5=0.548; BTTS=0.586
-
-99. St Mirren vs Kilmarnock
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: Scotland · Premiership
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 78.1%
-   Sportybet decimal odds: 1.18
-   Data quality: High
-   Other model probabilities: O1.5=0.781; O2.5=0.539; BTTS=0.579
-
-100. Cukaricki vs Mladost Lucani
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: Serbia · Super Liga
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 79.9%
-   Sportybet decimal odds: 1.26
-   Data quality: High
-   Other model probabilities: O1.5=0.799; O2.5=0.568; BTTS=0.479
-
-101. Eibar B vs Marino Luanco
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: Spain · Segunda Division RFEF: Group 1
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 78.1%
-   Sportybet decimal odds: 1.25
-   Data quality: High
-   Other model probabilities: O1.5=0.781; O2.5=0.541; BTTS=0.492
-
-102. SD Amorebieta vs UD Llanera
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: Spain · Segunda Division RFEF: Group 1
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 81.3%
-   Sportybet decimal odds: 1.19
-   Data quality: Medium
-   Other model probabilities: O1.5=0.813; O2.5=0.587; BTTS=0.587
-
-103. Ebro vs Espanyol B
-   Kick-off: Sat 28 Nov 17:00 SAST
-   Competition: Spain · Segunda Division RFEF: Group 2
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 73.3%
-   Sportybet decimal odds: 1.32
-   Data quality: High
-   Other model probabilities: O1.5=0.733; O2.5=0.473; BTTS=0.528
-
-104. Malaga vs Ath Bilbao
-   Kick-off: Sat 28 Nov 17:15 SAST
-   Competition: Spain · La Liga
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 76.8%
-   Sportybet decimal odds: 1.29
-   Data quality: High
-   Other model probabilities: O1.5=0.768; O2.5=0.52; BTTS=0.562
-
-105. Albacete vs Tenerife
-   Kick-off: Sat 28 Nov 17:15 SAST
-   Competition: Spain · Segunda División
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 73.3%
-   Sportybet decimal odds: 1.37
-   Data quality: High
-   Other model probabilities: O1.5=0.733; O2.5=0.474; BTTS=0.529
-
-106. Eldense vs Girona
-   Kick-off: Sat 28 Nov 17:15 SAST
-   Competition: Spain · Segunda División
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 71.8%
-   Sportybet decimal odds: 1.34
-   Data quality: High
-   Other model probabilities: O1.5=0.718; O2.5=0.456; BTTS=0.5
-
-107. Sonnenhof Grossaspach vs MSV Duisburg
-   Kick-off: Sat 28 Nov 17:30 SAST
-   Competition: Germany · 3. Liga
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 88.6%
-   Sportybet decimal odds: 1.18
-   Data quality: High
-   Other model probabilities: O1.5=0.886; O2.5=0.711; BTTS=0.676
-
-108. Hapoel Ramat Gan vs Hapoel Ironi Kiryat Shmona
-   Kick-off: Sat 28 Nov 17:30 SAST
-   Competition: Israel · Premier League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 76.8%
-   Sportybet decimal odds: 1.26
-   Data quality: High
-   Other model probabilities: O1.5=0.768; O2.5=0.521; BTTS=0.564
-
-109. Excelsior vs Telstar
-   Kick-off: Sat 28 Nov 17:30 SAST
-   Competition: Netherlands · Eredivisie
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 87.6%
-   Sportybet decimal odds: 1.23
-   Data quality: High
-   Other model probabilities: O1.5=0.876; O2.5=0.692; BTTS=0.683
-
-110. Farense vs Uniao de Leiria
-   Kick-off: Sat 28 Nov 17:30 SAST
-   Competition: Portugal · Liga Portugal 2
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 81.6%
-   Sportybet decimal odds: 1.30
-   Data quality: High
-   Other model probabilities: O1.5=0.816; O2.5=0.591; BTTS=0.619
-
-111. Arouca vs Rio Ave
-   Kick-off: Sat 28 Nov 17:30 SAST
-   Competition: Portugal · Primeira Liga
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 78.1%
-   Sportybet decimal odds: 1.29
-   Data quality: High
-   Other model probabilities: O1.5=0.781; O2.5=0.542; BTTS=0.449
-
-112. Moreirense vs Santa Clara
-   Kick-off: Sat 28 Nov 17:30 SAST
-   Competition: Portugal · Primeira Liga
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 72.7%
-   Sportybet decimal odds: 1.46
-   Data quality: High
-   Other model probabilities: O1.5=0.727; O2.5=0.467; BTTS=0.486
-
-113. Logrones vs Barakaldo
-   Kick-off: Sat 28 Nov 17:30 SAST
-   Competition: Spain · Primera Division RFEF: Group 1
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 71.8%
-   Sportybet decimal odds: 1.30
-   Data quality: High
-   Other model probabilities: O1.5=0.718; O2.5=0.456; BTTS=0.494
-
-114. Unionistas de Salamanca vs RC Deportivo Fabril
-   Kick-off: Sat 28 Nov 17:30 SAST
-   Competition: Spain · Primera Division RFEF: Group 1
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 80.5%
-   Sportybet decimal odds: 1.27
-   Data quality: High
-   Other model probabilities: O1.5=0.805; O2.5=0.574; BTTS=0.603
-
-115. Algeciras vs SD Huesca
-   Kick-off: Sat 28 Nov 17:30 SAST
-   Competition: Spain · Primera Division RFEF: Group 2
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 75.1%
-   Sportybet decimal odds: 1.34
-   Data quality: High
-   Other model probabilities: O1.5=0.751; O2.5=0.498; BTTS=0.501
-
-116. UD Ibiza vs Atletico Madrid B
-   Kick-off: Sat 28 Nov 17:30 SAST
-   Competition: Spain · Primera Division RFEF: Group 2
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 78.2%
-   Sportybet decimal odds: 1.18
-   Data quality: High
-   Other model probabilities: O1.5=0.782; O2.5=0.541; BTTS=0.552
-
-117. Cherno More Varna vs Botev Plovdiv
-   Kick-off: Sat 28 Nov 17:45 SAST
-   Competition: Bulgaria · Parva Liga
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 73.4%
-   Sportybet decimal odds: 1.39
-   Data quality: High
-   Other model probabilities: O1.5=0.734; O2.5=0.475; BTTS=0.527
-
-118. MTK Budapest vs Ujpest
-   Kick-off: Sat 28 Nov 17:45 SAST
-   Competition: Hungary · NB I
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 79.1%
-   Sportybet decimal odds: 1.17
-   Data quality: High
-   Other model probabilities: O1.5=0.791; O2.5=0.554; BTTS=0.591
-
-119. FC Noah vs BKMA
-   Kick-off: Sat 28 Nov 18:00 SAST
-   Competition: Armenia · Premier League
-   Selection: Match total over 2.5 goals [O25]
-   Model probability: 70.6%
-   Sportybet decimal odds: 1.34
-   Data quality: High
-   Other model probabilities: O1.5=0.882; O2.5=0.706; BTTS=0.474
-
-120. Austria Wien vs Wolfsberger AC
-   Kick-off: Sat 28 Nov 18:00 SAST
-   Competition: Austria · Bundesliga
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 76.2%
-   Sportybet decimal odds: 1.26
-   Data quality: High
-   Other model probabilities: O1.5=0.762; O2.5=0.514; BTTS=0.488
-
-121. APOEL Nicosia vs Ypsonas
-   Kick-off: Sat 28 Nov 18:00 SAST
-   Competition: Cyprus · 1st Division
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 88.2%
-   Sportybet decimal odds: 1.18
-   Data quality: High
-   Other model probabilities: O1.5=0.882; O2.5=0.705; BTTS=0.594
-
-122. Anorthosis vs Karmiotissa Pano Polemidion
-   Kick-off: Sat 28 Nov 18:00 SAST
-   Competition: Cyprus · 1st Division
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 74.6%
-   Sportybet decimal odds: 1.27
-   Data quality: High
-   Other model probabilities: O1.5=0.746; O2.5=0.492; BTTS=0.532
-
-123. Gyirmot vs Fehervar FC
-   Kick-off: Sat 28 Nov 18:00 SAST
-   Competition: Hungary · NB II
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 77.5%
-   Sportybet decimal odds: 1.26
-   Data quality: High
-   Other model probabilities: O1.5=0.775; O2.5=0.531; BTTS=0.565
-
-124. Hapoel Haifa vs Ironi Tiberias
-   Kick-off: Sat 28 Nov 18:00 SAST
-   Competition: Israel · Premier League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 76.8%
-   Sportybet decimal odds: 1.18
-   Data quality: High
-   Other model probabilities: O1.5=0.768; O2.5=0.521; BTTS=0.566
-
-125. Arka Gdynia vs Ruch Chorzow
-   Kick-off: Sat 28 Nov 18:00 SAST
-   Competition: Poland · I Liga
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 73.3%
-   Sportybet decimal odds: 1.31
-   Data quality: High
-   Other model probabilities: O1.5=0.733; O2.5=0.474; BTTS=0.53
-
-126. Kruger United vs Mamelodi Sundowns FC
-   Kick-off: Sat 28 Nov 18:00 SAST
-   Competition: South Africa · Premiership
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 80.0%
-   Sportybet decimal odds: 1.25
-   Data quality: Medium
-   Other model probabilities: O1.5=0.8; O2.5=0.569; BTTS=0.518
-
-127. Atletico Astorga vs Deportivo Alaves B
-   Kick-off: Sat 28 Nov 18:00 SAST
-   Competition: Spain · Segunda Division RFEF: Group 1
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 78.9%
-   Sportybet decimal odds: 1.25
-   Data quality: High
-   Other model probabilities: O1.5=0.789; O2.5=0.551; BTTS=0.568
-
-128. Arnedo vs Reus FC Reddis
-   Kick-off: Sat 28 Nov 18:00 SAST
-   Competition: Spain · Segunda Division RFEF: Group 2
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 74.5%
-   Sportybet decimal odds: 1.27
-   Data quality: Medium
-   Other model probabilities: O1.5=0.745; O2.5=0.49; BTTS=0.519
-
-129. Angers vs Lens
-   Kick-off: Sat 28 Nov 18:15 SAST
-   Competition: France · Ligue 1
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 81.1%
-   Sportybet decimal odds: 1.23
-   Data quality: High
-   Other model probabilities: O1.5=0.811; O2.5=0.585; BTTS=0.532
-
-130. Vicenza vs Cesena
-   Kick-off: Sat 28 Nov 18:15 SAST
-   Competition: Italy · Serie B
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 78.2%
-   Sportybet decimal odds: 1.31
-   Data quality: High
-   Other model probabilities: O1.5=0.782; O2.5=0.54; BTTS=0.571
-
-131. Universidad Catolica vs Independiente del Valle
-   Kick-off: Sat 28 Nov 18:30 SAST
-   Competition: Ecuador · Serie A: Championship Group
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 75.9%
-   Sportybet decimal odds: 1.26
-   Data quality: High
-   Other model probabilities: O1.5=0.759; O2.5=0.509; BTTS=0.529
-
-132. Lumezzane vs Desenzano
-   Kick-off: Sat 28 Nov 18:30 SAST
-   Competition: Italy · Serie C: Group A
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 74.1%
-   Sportybet decimal odds: 1.24
-   Data quality: High
-   Other model probabilities: O1.5=0.741; O2.5=0.484; BTTS=0.533
-
-133. Ospitaletto vs Union Brescia
-   Kick-off: Sat 28 Nov 18:30 SAST
-   Competition: Italy · Serie C: Group A
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 71.8%
-   Sportybet decimal odds: 1.37
-   Data quality: High
-   Other model probabilities: O1.5=0.718; O2.5=0.456; BTTS=0.499
-
-134. Zabbar St. Patrick vs Balzan FC
-   Kick-off: Sat 28 Nov 18:30 SAST
-   Competition: Malta · Malta Premier: Closing Relegation Group
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 79.3%
-   Sportybet decimal odds: 1.25
-   Data quality: Medium
-   Other model probabilities: O1.5=0.793; O2.5=0.557; BTTS=0.579
-
-135. Slask Wroclaw vs GKS Katowice
-   Kick-off: Sat 28 Nov 18:30 SAST
-   Competition: Poland · Ekstraklasa
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 77.6%
-   Sportybet decimal odds: 1.19
-   Data quality: High
-   Other model probabilities: O1.5=0.776; O2.5=0.532; BTTS=0.561
-
-136. Mura vs Maribor
-   Kick-off: Sat 28 Nov 18:30 SAST
-   Competition: Slovenia · Prva Liga
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 72.4%
-   Sportybet decimal odds: 1.29
-   Data quality: High
-   Other model probabilities: O1.5=0.724; O2.5=0.463; BTTS=0.506
-
-137. Unisport vs Gazelle
-   Kick-off: Sat 28 Nov 19:00 SAST
-   Competition: Cameroon · Elite 1
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 78.8%
-   Sportybet decimal odds: 1.22
-   Data quality: High
-   Other model probabilities: O1.5=0.788; O2.5=0.551; BTTS=0.539
-
-138. Osijek vs Rijeka
-   Kick-off: Sat 28 Nov 19:00 SAST
-   Competition: Croatia · HNL
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 78.1%
-   Sportybet decimal odds: 1.30
-   Data quality: High
-   Other model probabilities: O1.5=0.781; O2.5=0.539; BTTS=0.575
-
-139. Hradec Kralove vs Bohemians 1905
-   Kick-off: Sat 28 Nov 19:00 SAST
-   Competition: Czech Republic · 1st League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 76.2%
-   Sportybet decimal odds: 1.25
-   Data quality: High
-   Other model probabilities: O1.5=0.762; O2.5=0.513; BTTS=0.556
-
-140. Maccabi Tel Aviv vs Hapoel Petah Tikva
-   Kick-off: Sat 28 Nov 19:00 SAST
-   Competition: Israel · Premier League
-   Selection: Home win [H]
-   Model probability: 74.0%
-   Sportybet decimal odds: 1.17
-   Data quality: High
-   Other model probabilities: O1.5=0.84; O2.5=0.632; BTTS=0.502
-
-141. Torino vs Lazio
-   Kick-off: Sat 28 Nov 19:00 SAST
-   Competition: Italy · Serie A
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 82.4%
-   Sportybet decimal odds: 1.30
-   Data quality: High
-   Other model probabilities: O1.5=0.824; O2.5=0.605; BTTS=0.546
-
-142. H2O Purepechas vs Irapuato
-   Kick-off: Sat 28 Nov 19:00 SAST
-   Competition: Mexico · Primera Premier
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 75.2%
-   Sportybet decimal odds: 1.22
-   Data quality: High
-   Other model probabilities: O1.5=0.752; O2.5=0.501; BTTS=0.449
-
-143. Rosenborg vs Molde
-   Kick-off: Sat 28 Nov 19:00 SAST
-   Competition: Norway · Eliteserien
-   Selection: Match total over 2.5 goals [O25]
-   Model probability: 81.6%
-   Sportybet decimal odds: 1.34
-   Data quality: High
-   Other model probabilities: O1.5=0.937; O2.5=0.816; BTTS=0.754
-
-144. FC Wil 1900 vs Yverdon
-   Kick-off: Sat 28 Nov 19:00 SAST
-   Competition: Switzerland · Challenge League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 79.2%
-   Sportybet decimal odds: 1.18
-   Data quality: High
-   Other model probabilities: O1.5=0.792; O2.5=0.555; BTTS=0.582
-
-145. FC Vaduz vs FC Zurich
-   Kick-off: Sat 28 Nov 19:00 SAST
-   Competition: Switzerland · Super League
-   Selection: Match total over 2.5 goals [O25]
-   Model probability: 71.0%
-   Sportybet decimal odds: 1.39
-   Data quality: High
-   Other model probabilities: O1.5=0.886; O2.5=0.71; BTTS=0.702
-
-146. Grasshopper vs Basel
-   Kick-off: Sat 28 Nov 19:00 SAST
-   Competition: Switzerland · Super League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 83.9%
-   Sportybet decimal odds: 1.17
-   Data quality: High
-   Other model probabilities: O1.5=0.839; O2.5=0.628; BTTS=0.648
-
-147. Cercle Brugge vs Mechelen
-   Kick-off: Sat 28 Nov 19:15 SAST
-   Competition: Belgium · Pro League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 81.2%
-   Sportybet decimal odds: 1.23
-   Data quality: High
-   Other model probabilities: O1.5=0.812; O2.5=0.586; BTTS=0.594
-
-148. Pacos de Ferreira vs AD Marco 09
-   Kick-off: Sat 28 Nov 19:15 SAST
-   Competition: Portugal · Liga 3: Group A
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 73.3%
-   Sportybet decimal odds: 1.33
-   Data quality: Medium
-   Other model probabilities: O1.5=0.733; O2.5=0.474; BTTS=0.53
-
-149. Holywell Town vs Llandudno FC
-   Kick-off: Sat 28 Nov 19:15 SAST
-   Competition: Wales · JD Cymru Premier
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 84.1%
-   Sportybet decimal odds: 1.16
-   Data quality: High
-   Other model probabilities: O1.5=0.841; O2.5=0.632; BTTS=0.639
-
-150. Siroki Brijeg vs Zrinjski Mostar
-   Kick-off: Sat 28 Nov 19:30 SAST
-   Competition: Bosnia and Herzegovina · Premier League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 73.0%
-   Sportybet decimal odds: 1.35
-   Data quality: High
-   Other model probabilities: O1.5=0.73; O2.5=0.472; BTTS=0.442
-
-151. Hartlepool vs Southend
-   Kick-off: Sat 28 Nov 19:30 SAST
-   Competition: England · National League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 85.8%
-   Sportybet decimal odds: 1.18
-   Data quality: High
-   Other model probabilities: O1.5=0.858; O2.5=0.661; BTTS=0.666
-
-152. Ipswich vs Aston Villa
-   Kick-off: Sat 28 Nov 19:30 SAST
-   Competition: England · Premier League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 80.1%
-   Sportybet decimal odds: 1.19
-   Data quality: High
-   Other model probabilities: O1.5=0.801; O2.5=0.569; BTTS=0.595
-
-153. Al Ahli vs Al Taawoun
-   Kick-off: Sat 28 Nov 19:30 SAST
-   Competition: Saudi Arabia · Saudi Professional League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 84.1%
-   Sportybet decimal odds: 1.19
-   Data quality: High
-   Other model probabilities: O1.5=0.841; O2.5=0.633; BTTS=0.566
-
-154. Elche vs Ath Madrid
-   Kick-off: Sat 28 Nov 19:30 SAST
-   Competition: Spain · La Liga
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 78.7%
-   Sportybet decimal odds: 1.24
-   Data quality: High
-   Other model probabilities: O1.5=0.787; O2.5=0.549; BTTS=0.533
-
-155. Eibar vs Burgos
-   Kick-off: Sat 28 Nov 19:30 SAST
-   Competition: Spain · Segunda División
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 74.3%
-   Sportybet decimal odds: 1.35
-   Data quality: High
-   Other model probabilities: O1.5=0.743; O2.5=0.487; BTTS=0.535
-
-156. Charlotte vs Chicago Fire
-   Kick-off: Sat 28 Nov 19:30 SAST
-   Competition: USA · MLS: Play-off 2026
-   Selection: Home team over 3.5 corners [CHO35]
-   Model probability: 71.2%
-   Sportybet decimal odds: 1.41
-   Data quality: High
-   Other model probabilities: O1.5=0.859; O2.5=0.663; BTTS=0.64
-
-157. PSV Eindhoven vs Go Ahead Eagles
-   Kick-off: Sat 28 Nov 19:45 SAST
-   Competition: Netherlands · Eredivisie
-   Selection: Home win [H]
-   Model probability: 83.6%
-   Sportybet decimal odds: 1.24
-   Data quality: High
-   Other model probabilities: O1.5=0.94; O2.5=0.826; BTTS=0.607
-
-158. Motherwell vs Hibernian
-   Kick-off: Sat 28 Nov 19:45 SAST
-   Competition: Scotland · Premiership
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 77.4%
-   Sportybet decimal odds: 1.21
-   Data quality: High
-   Other model probabilities: O1.5=0.774; O2.5=0.529; BTTS=0.555
-
-159. Lugo vs UD Ourense
-   Kick-off: Sat 28 Nov 19:45 SAST
-   Competition: Spain · Primera Division RFEF: Group 1
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 77.1%
-   Sportybet decimal odds: 1.22
-   Data quality: High
-   Other model probabilities: O1.5=0.771; O2.5=0.526; BTTS=0.463
-
-160. Real Union vs Arenas Getxo
-   Kick-off: Sat 28 Nov 19:45 SAST
-   Competition: Spain · Primera Division RFEF: Group 1
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 79.2%
-   Sportybet decimal odds: 1.17
-   Data quality: High
-   Other model probabilities: O1.5=0.792; O2.5=0.556; BTTS=0.557
-
-161. Alcorcon vs Real Zaragoza
-   Kick-off: Sat 28 Nov 19:45 SAST
-   Competition: Spain · Primera Division RFEF: Group 2
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 77.4%
-   Sportybet decimal odds: 1.29
-   Data quality: High
-   Other model probabilities: O1.5=0.774; O2.5=0.529; BTTS=0.571
-
-162. Juventud Torremolinos CF vs Cartagena
-   Kick-off: Sat 28 Nov 19:45 SAST
-   Competition: Spain · Primera Division RFEF: Group 2
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 70.8%
-   Sportybet decimal odds: 1.23
-   Data quality: High
-   Other model probabilities: O1.5=0.708; O2.5=0.443; BTTS=0.505
-
-163. Kifisia vs Kalamata
-   Kick-off: Sat 28 Nov 20:00 SAST
-   Competition: Greece · Super League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 77.7%
-   Sportybet decimal odds: 1.33
-   Data quality: High
-   Other model probabilities: O1.5=0.777; O2.5=0.534; BTTS=0.562
-
-164. Ballymena United vs Cliftonville
-   Kick-off: Sat 28 Nov 20:00 SAST
-   Competition: Northern Ireland · Premiership
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 79.7%
-   Sportybet decimal odds: 1.18
-   Data quality: High
-   Other model probabilities: O1.5=0.797; O2.5=0.562; BTTS=0.586
-
-165. Lusitania Lourosa vs Vizela
-   Kick-off: Sat 28 Nov 20:00 SAST
-   Competition: Portugal · Liga Portugal 2
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 76.4%
-   Sportybet decimal odds: 1.31
-   Data quality: High
-   Other model probabilities: O1.5=0.764; O2.5=0.516; BTTS=0.551
-
-166. Sporting CP B vs Amarante FC
-   Kick-off: Sat 28 Nov 20:00 SAST
-   Competition: Portugal · Liga Portugal 2
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 71.8%
-   Sportybet decimal odds: 1.35
-   Data quality: High
-   Other model probabilities: O1.5=0.718; O2.5=0.455; BTTS=0.472
-
-167. Academico Viseu vs Alverca
-   Kick-off: Sat 28 Nov 20:00 SAST
-   Competition: Portugal · Primeira Liga
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 74.4%
-   Sportybet decimal odds: 1.33
-   Data quality: High
-   Other model probabilities: O1.5=0.744; O2.5=0.489; BTTS=0.531
-
-168. CE Europa vs Villarreal B
-   Kick-off: Sat 28 Nov 20:00 SAST
-   Competition: Spain · Primera Division RFEF: Group 2
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 81.1%
-   Sportybet decimal odds: 1.22
-   Data quality: High
-   Other model probabilities: O1.5=0.811; O2.5=0.584; BTTS=0.593
-
-169. Kisvarda FC vs Nyiregyhaza Spartacus FC
-   Kick-off: Sat 28 Nov 20:15 SAST
-   Competition: Hungary · NB I
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 73.3%
-   Sportybet decimal odds: 1.27
-   Data quality: High
-   Other model probabilities: O1.5=0.733; O2.5=0.474; BTTS=0.526
-
-170. Beitar Jerusalem vs Hapoel Jerusalem
-   Kick-off: Sat 28 Nov 20:15 SAST
-   Competition: Israel · Premier League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 81.5%
-   Sportybet decimal odds: 1.16
-   Data quality: High
-   Other model probabilities: O1.5=0.815; O2.5=0.591; BTTS=0.581
-
-171. Austria Lustenau vs Rapid Wien
-   Kick-off: Sat 28 Nov 20:30 SAST
-   Competition: Austria · Bundesliga
-   Selection: Away win [A]
-   Model probability: 73.8%
-   Sportybet decimal odds: 1.31
-   Data quality: High
-   Other model probabilities: O1.5=0.87; O2.5=0.683; BTTS=0.553
-
-172. Palermo vs Benevento
-   Kick-off: Sat 28 Nov 20:30 SAST
-   Competition: Italy · Serie B
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 79.6%
-   Sportybet decimal odds: 1.21
-   Data quality: High
-   Other model probabilities: O1.5=0.796; O2.5=0.562; BTTS=0.559
-
-173. KSC Lokeren vs Beerschot
-   Kick-off: Sat 28 Nov 21:00 SAST
-   Competition: Belgium · Challenger Pro League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 82.2%
-   Sportybet decimal odds: 1.18
-   Data quality: High
-   Other model probabilities: O1.5=0.822; O2.5=0.602; BTTS=0.599
-
-174. K. Lyra-Lierse vs Tienen
-   Kick-off: Sat 28 Nov 21:00 SAST
-   Competition: Belgium · National Division 1 VV
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 81.9%
-   Sportybet decimal odds: 1.19
-   Data quality: High
-   Other model probabilities: O1.5=0.819; O2.5=0.596; BTTS=0.624
-
-175. KSK Heist vs Roeselare
-   Kick-off: Sat 28 Nov 21:00 SAST
-   Competition: Belgium · National Division 1 VV
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 76.3%
-   Sportybet decimal odds: 1.17
-   Data quality: High
-   Other model probabilities: O1.5=0.763; O2.5=0.514; BTTS=0.522
-
-176. Thes Sport vs KFC Merelbeke
-   Kick-off: Sat 28 Nov 21:00 SAST
-   Competition: Belgium · National Division 1 VV
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 75.8%
-   Sportybet decimal odds: 1.17
-   Data quality: High
-   Other model probabilities: O1.5=0.758; O2.5=0.508; BTTS=0.534
-
-177. GV San Jose vs Real Potosi
-   Kick-off: Sat 28 Nov 21:00 SAST
-   Competition: Bolivia · Primera Division
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 78.0%
-   Sportybet decimal odds: 1.18
-   Data quality: High
-   Other model probabilities: O1.5=0.78; O2.5=0.539; BTTS=0.527
-
-178. CSD Macara vs LDU de Quito
-   Kick-off: Sat 28 Nov 21:00 SAST
-   Competition: Ecuador · Serie A: Championship Group
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 76.1%
-   Sportybet decimal odds: 1.30
-   Data quality: High
-   Other model probabilities: O1.5=0.761; O2.5=0.512; BTTS=0.531
-
-179. Wisla Krakow vs Motor Lublin
-   Kick-off: Sat 28 Nov 21:15 SAST
-   Competition: Poland · Ekstraklasa
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 80.4%
-   Sportybet decimal odds: 1.20
-   Data quality: High
-   Other model probabilities: O1.5=0.804; O2.5=0.573; BTTS=0.587
-
-180. Osnabruck vs Hannover
-   Kick-off: Sat 28 Nov 21:30 SAST
-   Competition: Germany · 2. Bundesliga
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 75.2%
-   Sportybet decimal odds: 1.23
-   Data quality: High
-   Other model probabilities: O1.5=0.752; O2.5=0.499; BTTS=0.544
-
-181. Servette vs Lausanne
-   Kick-off: Sat 28 Nov 21:30 SAST
-   Competition: Switzerland · Super League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 77.7%
-   Sportybet decimal odds: 1.27
-   Data quality: High
-   Other model probabilities: O1.5=0.777; O2.5=0.535; BTTS=0.554
-
-182. Houston Dynamo vs San Jose Earthquakes
-   Kick-off: Sat 28 Nov 21:30 SAST
-   Competition: USA · MLS: Play-off 2026
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 74.5%
-   Sportybet decimal odds: 1.25
-   Data quality: High
-   Other model probabilities: O1.5=0.745; O2.5=0.49; BTTS=0.539
-
-183. Charleroi vs Beveren
-   Kick-off: Sat 28 Nov 21:45 SAST
-   Competition: Belgium · Pro League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 87.4%
-   Sportybet decimal odds: 1.20
-   Data quality: High
-   Other model probabilities: O1.5=0.874; O2.5=0.69; BTTS=0.602
-
-184. Lommel SK vs Waregem
-   Kick-off: Sat 28 Nov 21:45 SAST
-   Competition: Belgium · Pro League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 81.2%
-   Sportybet decimal odds: 1.18
-   Data quality: High
-   Other model probabilities: O1.5=0.812; O2.5=0.587; BTTS=0.558
-
-185. Le Havre vs Strasbourg
-   Kick-off: Sat 28 Nov 21:45 SAST
-   Competition: France · Ligue 1
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 83.6%
-   Sportybet decimal odds: 1.25
-   Data quality: High
-   Other model probabilities: O1.5=0.836; O2.5=0.624; BTTS=0.625
-
-186. Le Mans vs Lille
-   Kick-off: Sat 28 Nov 21:45 SAST
-   Competition: France · Ligue 1
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 75.3%
-   Sportybet decimal odds: 1.31
-   Data quality: High
-   Other model probabilities: O1.5=0.753; O2.5=0.5; BTTS=0.525
-
-187. Nice vs Troyes
-   Kick-off: Sat 28 Nov 21:45 SAST
-   Competition: France · Ligue 1
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 77.2%
-   Sportybet decimal odds: 1.26
-   Data quality: High
-   Other model probabilities: O1.5=0.772; O2.5=0.526; BTTS=0.553
-
-188. Inter vs Genoa
-   Kick-off: Sat 28 Nov 21:45 SAST
-   Competition: Italy · Serie A
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 82.0%
-   Sportybet decimal odds: 1.16
-   Data quality: High
-   Other model probabilities: O1.5=0.82; O2.5=0.599; BTTS=0.543
-
-189. Cambuur vs Sparta Rotterdam
-   Kick-off: Sat 28 Nov 22:00 SAST
-   Competition: Netherlands · Eredivisie
-   Selection: Match total over 2.5 goals [O25]
-   Model probability: 77.8%
-   Sportybet decimal odds: 1.40
-   Data quality: High
-   Other model probabilities: O1.5=0.92; O2.5=0.778; BTTS=0.744
-
-190. Real Madrid vs Alaves
-   Kick-off: Sat 28 Nov 22:00 SAST
-   Competition: Spain · La Liga
-   Selection: Home win [H]
-   Model probability: 79.2%
-   Sportybet decimal odds: 1.19
-   Data quality: High
-   Other model probabilities: O1.5=0.863; O2.5=0.671; BTTS=0.484
-
-191. Valladolid vs Sociedad B
-   Kick-off: Sat 28 Nov 22:00 SAST
-   Competition: Spain · Segunda División
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 81.1%
-   Sportybet decimal odds: 1.23
-   Data quality: High
-   Other model probabilities: O1.5=0.811; O2.5=0.584; BTTS=0.574
-
-192. Guimaraes vs Estrela
-   Kick-off: Sat 28 Nov 22:30 SAST
-   Competition: Portugal · Primeira Liga
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 76.9%
-   Sportybet decimal odds: 1.23
-   Data quality: High
-   Other model probabilities: O1.5=0.769; O2.5=0.523; BTTS=0.544
-
-193. Magallanes vs San Marcos
-   Kick-off: Sat 28 Nov 23:00 SAST
-   Competition: Chile · Primera B: Promotion Playoff
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 76.0%
-   Sportybet decimal odds: 1.28
-   Data quality: High
-   Other model probabilities: O1.5=0.76; O2.5=0.51; BTTS=0.558
-
-194. Coquimbo Unido vs Club Deportes Limache
-   Kick-off: Sat 28 Nov 23:00 SAST
-   Competition: Chile · Primera División
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 79.4%
-   Sportybet decimal odds: 1.30
-   Data quality: High
-   Other model probabilities: O1.5=0.794; O2.5=0.559; BTTS=0.57
-
-195. Aurora FC vs Coban Imperial
-   Kick-off: Sat 28 Nov 23:00 SAST
-   Competition: Guatemala · Liga Nacional: Apertura
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 77.3%
-   Sportybet decimal odds: 1.29
-   Data quality: High
-   Other model probabilities: O1.5=0.773; O2.5=0.529; BTTS=0.552
-
-196. Comunicaciones FC vs Club Xelaju
-   Kick-off: Sat 28 Nov 23:00 SAST
-   Competition: Guatemala · Liga Nacional: Apertura
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 70.6%
-   Sportybet decimal odds: 1.29
-   Data quality: High
-   Other model probabilities: O1.5=0.706; O2.5=0.44; BTTS=0.502
-
-197. San Pedro vs Guastatoya
-   Kick-off: Sat 28 Nov 23:00 SAST
-   Competition: Guatemala · Liga Nacional: Apertura
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 71.3%
-   Sportybet decimal odds: 1.37
-   Data quality: High
-   Other model probabilities: O1.5=0.713; O2.5=0.449; BTTS=0.476
-
-198. Deportes Quindio vs Boca Juniors de Cali
-   Kick-off: Sat 28 Nov 23:30 SAST
-   Competition: Colombia · Primera B: Clausura Final Stage
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 73.2%
-   Sportybet decimal odds: 1.36
-   Data quality: Medium
-   Other model probabilities: O1.5=0.732; O2.5=0.474; BTTS=0.483
-
-199. Barcelona SC vs Aucas
-   Kick-off: Sat 28 Nov 23:30 SAST
-   Competition: Ecuador · Serie A: Championship Group
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 72.2%
-   Sportybet decimal odds: 1.43
-   Data quality: High
-   Other model probabilities: O1.5=0.722; O2.5=0.46; BTTS=0.51
-
-200. Guerreros de Autlan vs Atletico Saltillo Soccer
-   Kick-off: Sun 29 Nov 00:00 SAST
-   Competition: Mexico · Liga Premier: Serie A Clausura
-   Selection: Match total over 2.5 goals [O25]
-   Model probability: 79.5%
-   Sportybet decimal odds: 1.30
-   Data quality: High
-   Other model probabilities: O1.5=0.927; O2.5=0.795; BTTS=0.63
-
-201. Velez Sarsfield vs Independiente
+1. Velez Sarsfield vs Independiente
    Kick-off: Sun 29 Nov 01:00 SAST
    Competition: Argentina · Liga Profesional: Clausura Playoff
    Selection: Home team over 3.5 corners [CHO35]
@@ -1824,115 +24,106 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.794; O2.5=0.559; BTTS=0.579
 
-202. Deportivo Madryn vs CA Gimnasia de Jujuy
-   Kick-off: Sun 29 Nov 01:00 SAST
-   Competition: Argentina · Primera Nacional: Promotion Play-off
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 81.1%
-   Sportybet decimal odds: 1.36
-   Data quality: High
-   Other model probabilities: O1.5=0.811; O2.5=0.585; BTTS=0.571
-
-203. Deportiva Venados vs Chapulineros de Oaxaca
-   Kick-off: Sun 29 Nov 01:00 SAST
-   Competition: Mexico · Primera Premier
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 82.7%
-   Sportybet decimal odds: 1.19
-   Data quality: High
-   Other model probabilities: O1.5=0.827; O2.5=0.609; BTTS=0.607
-
-204. Sportivo Trinidense vs CD Recoleta
+2. Sportivo Trinidense vs CD Recoleta
    Kick-off: Sun 29 Nov 01:00 SAST
    Competition: Paraguay · Division Profesional: Clausura
    Selection: Match total over 1.5 goals [O15]
    Model probability: 77.4%
-   Sportybet decimal odds: 1.19
+   Sportybet decimal odds: 1.18
    Data quality: High
    Other model probabilities: O1.5=0.774; O2.5=0.529; BTTS=0.53
 
-205. Colo Colo vs La Serena
+3. Colo Colo vs La Serena
    Kick-off: Sun 29 Nov 01:30 SAST
    Competition: Chile · Primera División
    Selection: Match total over 1.5 goals [O15]
    Model probability: 80.4%
-   Sportybet decimal odds: 1.17
+   Sportybet decimal odds: 1.18
    Data quality: High
    Other model probabilities: O1.5=0.804; O2.5=0.574; BTTS=0.524
 
-206. FC Cincinnati vs Nashville SC
+4. FC Cincinnati vs Nashville SC
    Kick-off: Sun 29 Nov 01:30 SAST
    Competition: USA · MLS: Play-off 2026
    Selection: Match total over 1.5 goals [O15]
    Model probability: 75.2%
-   Sportybet decimal odds: 1.16
+   Sportybet decimal odds: 1.18
    Data quality: High
    Other model probabilities: O1.5=0.752; O2.5=0.5; BTTS=0.509
 
-207. Botafogo FR vs Bahia
+5. Botafogo FR vs Bahia
    Kick-off: Sun 29 Nov 02:00 SAST
    Competition: Brazil · Serie A
    Selection: Match total over 1.5 goals [O15]
    Model probability: 72.4%
-   Sportybet decimal odds: 1.17
+   Sportybet decimal odds: 1.18
    Data quality: High
    Other model probabilities: O1.5=0.724; O2.5=0.462; BTTS=0.52
 
-208. Santa Fe vs Atletico Nacional
+6. Santa Fe vs Atletico Nacional
    Kick-off: Sun 29 Nov 02:30 SAST
    Competition: Colombia · Primera A: Clausura: Play-off: Group A
    Selection: Match total over 1.5 goals [O15]
    Model probability: 73.5%
-   Sportybet decimal odds: 1.43
+   Sportybet decimal odds: 1.41
    Data quality: High
    Other model probabilities: O1.5=0.735; O2.5=0.476; BTTS=0.527
 
-209. C.S. Cartagines vs Municipal Perez Zeledon
+7. C.S. Cartagines vs Municipal Perez Zeledon
    Kick-off: Sun 29 Nov 03:00 SAST
    Competition: Costa Rica · Primera División: Apertura
    Selection: Home win [H]
    Model probability: 75.9%
-   Sportybet decimal odds: 1.20
+   Sportybet decimal odds: 1.19
    Data quality: High
    Other model probabilities: O1.5=0.861; O2.5=0.667; BTTS=0.518
 
-210. Sporting FC vs Puntarenas FC
+8. Sporting FC vs Puntarenas FC
    Kick-off: Sun 29 Nov 03:00 SAST
    Competition: Costa Rica · Primera División: Apertura
    Selection: Match total over 1.5 goals [O15]
    Model probability: 83.4%
-   Sportybet decimal odds: 1.18
+   Sportybet decimal odds: 1.17
    Data quality: High
    Other model probabilities: O1.5=0.834; O2.5=0.621; BTTS=0.62
 
-211. CD Marathon vs Genesis FC
+9. CD Marathon vs Genesis FC
    Kick-off: Sun 29 Nov 03:00 SAST
    Competition: Honduras · Liga Nacional: Apertura
    Selection: Match total over 1.5 goals [O15]
-   Model probability: 81.4%
-   Sportybet decimal odds: 1.27
+   Model probability: 81.5%
+   Sportybet decimal odds: 1.21
    Data quality: High
-   Other model probabilities: O1.5=0.814; O2.5=0.59; BTTS=0.577
+   Other model probabilities: O1.5=0.815; O2.5=0.59; BTTS=0.577
 
-212. CD Olimpia vs Estrella Roja
+10. CD Olimpia vs Estrella Roja
    Kick-off: Sun 29 Nov 03:00 SAST
    Competition: Honduras · Liga Nacional: Apertura
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 84.0%
-   Sportybet decimal odds: 1.17
+   Selection: Home win [H]
+   Model probability: 74.2%
+   Sportybet decimal odds: 1.38
    Data quality: High
    Other model probabilities: O1.5=0.84; O2.5=0.632; BTTS=0.499
 
-213. Lobos UPNFM vs Juticalpa
+11. Lobos UPNFM vs Juticalpa
    Kick-off: Sun 29 Nov 03:00 SAST
    Competition: Honduras · Liga Nacional: Apertura
    Selection: Match total over 1.5 goals [O15]
    Model probability: 78.0%
-   Sportybet decimal odds: 1.20
+   Sportybet decimal odds: 1.16
    Data quality: High
    Other model probabilities: O1.5=0.78; O2.5=0.54; BTTS=0.439
 
-214. Celaya vs Inter Playa del Carmen
+12. Atlas vs Toluca
+   Kick-off: Sun 29 Nov 03:00 SAST
+   Competition: Mexico · Liga MX: Apertura: Play-off
+   Selection: Home team over 3.5 corners [CHO35]
+   Model probability: 71.8%
+   Sportybet decimal odds: 1.23
+   Data quality: High
+   Other model probabilities: O1.5=0.858; O2.5=0.66; BTTS=0.664
+
+13. Celaya vs Inter Playa del Carmen
    Kick-off: Sun 29 Nov 03:00 SAST
    Competition: Mexico · Primera Premier
    Selection: Match total over 1.5 goals [O15]
@@ -1941,16 +132,16 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.812; O2.5=0.588; BTTS=0.518
 
-215. CD FAS vs CD Platense Municipal
+14. CD FAS vs CD Platense Municipal
    Kick-off: Sun 29 Nov 03:30 SAST
    Competition: El Salvador · Primera Division: Apertura Play-off
    Selection: Match total over 1.5 goals [O15]
-   Model probability: 76.1%
-   Sportybet decimal odds: 1.17
+   Model probability: 76.2%
+   Sportybet decimal odds: 1.19
    Data quality: High
-   Other model probabilities: O1.5=0.761; O2.5=0.512; BTTS=0.539
+   Other model probabilities: O1.5=0.762; O2.5=0.512; BTTS=0.539
 
-216. Los Angeles FC vs St. Louis City
+15. Los Angeles FC vs St. Louis City
    Kick-off: Sun 29 Nov 03:30 SAST
    Competition: USA · MLS: Play-off 2026
    Selection: Match total over 1.5 goals [O15]
@@ -1959,34 +150,43 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.808; O2.5=0.579; BTTS=0.611
 
-217. Atletico La Paz vs Atlético Morelia
+16. Atletico La Paz vs Atlético Morelia
    Kick-off: Sun 29 Nov 05:00 SAST
    Competition: Mexico · Liga de Expansion MX: Apertura: Play-off
    Selection: Match total over 1.5 goals [O15]
    Model probability: 78.1%
-   Sportybet decimal odds: 1.25
+   Sportybet decimal odds: 1.24
    Data quality: High
    Other model probabilities: O1.5=0.781; O2.5=0.54; BTTS=0.58
 
-218. CF America vs Monterrey
+17. CF America vs Monterrey
    Kick-off: Sun 29 Nov 05:10 SAST
    Competition: Mexico · Liga MX: Apertura: Play-off
    Selection: Match total over 1.5 goals [O15]
    Model probability: 78.6%
-   Sportybet decimal odds: 1.25
+   Sportybet decimal odds: 1.24
    Data quality: High
    Other model probabilities: O1.5=0.786; O2.5=0.546; BTTS=0.577
 
-219. Roasso Kumamoto vs FC Osaka
+18. Portland Timbers vs FC Dallas
+   Kick-off: Sun 29 Nov 05:30 SAST
+   Competition: USA · MLS: Play-off 2026
+   Selection: Home team over 3.5 corners [CHO35]
+   Model probability: 74.0%
+   Sportybet decimal odds: 1.23
+   Data quality: High
+   Other model probabilities: O1.5=0.799; O2.5=0.566; BTTS=0.599
+
+19. Roasso Kumamoto vs FC Osaka
    Kick-off: Sun 29 Nov 06:00 SAST
    Competition: Japan · J3 League
    Selection: Match total over 1.5 goals [O15]
    Model probability: 70.7%
-   Sportybet decimal odds: 1.35
+   Sportybet decimal odds: 1.36
    Data quality: High
    Other model probabilities: O1.5=0.707; O2.5=0.441; BTTS=0.501
 
-220. Yokohama F.Marinos vs FC Tokyo
+20. Yokohama F.Marinos vs FC Tokyo
    Kick-off: Sun 29 Nov 07:00 SAST
    Competition: Japan · J1 League
    Selection: Match total over 1.5 goals [O15]
@@ -1995,7 +195,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.798; O2.5=0.566; BTTS=0.509
 
-221. Albirex Niigata vs Ventforet Kofu
+21. Albirex Niigata vs Ventforet Kofu
    Kick-off: Sun 29 Nov 07:00 SAST
    Competition: Japan · J2 League
    Selection: Match total over 1.5 goals [O15]
@@ -2004,7 +204,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.801; O2.5=0.57; BTTS=0.475
 
-222. Blaublitz Akita vs Yokohama FC
+22. Blaublitz Akita vs Yokohama FC
    Kick-off: Sun 29 Nov 07:00 SAST
    Competition: Japan · J2 League
    Selection: Match total over 1.5 goals [O15]
@@ -2013,7 +213,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.72; O2.5=0.457; BTTS=0.515
 
-223. Jubilo Iwata vs Tochigi City FC
+23. Jubilo Iwata vs Tochigi City FC
    Kick-off: Sun 29 Nov 07:00 SAST
    Competition: Japan · J2 League
    Selection: Match total over 1.5 goals [O15]
@@ -2022,16 +222,16 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.752; O2.5=0.499; BTTS=0.513
 
-224. Oita Trinita vs Tokushima Vortis
+24. Oita Trinita vs Tokushima Vortis
    Kick-off: Sun 29 Nov 07:00 SAST
    Competition: Japan · J2 League
    Selection: Match total over 1.5 goals [O15]
    Model probability: 73.9%
-   Sportybet decimal odds: 1.38
+   Sportybet decimal odds: 1.37
    Data quality: High
    Other model probabilities: O1.5=0.739; O2.5=0.481; BTTS=0.535
 
-225. Tegevajaro Miyazaki vs Sagan Tosu
+25. Tegevajaro Miyazaki vs Sagan Tosu
    Kick-off: Sun 29 Nov 07:00 SAST
    Competition: Japan · J2 League
    Selection: Match total over 1.5 goals [O15]
@@ -2040,7 +240,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.731; O2.5=0.472; BTTS=0.502
 
-226. Vegalta Sendai vs Montedio Yamagata
+26. Vegalta Sendai vs Montedio Yamagata
    Kick-off: Sun 29 Nov 07:00 SAST
    Competition: Japan · J2 League
    Selection: Match total over 1.5 goals [O15]
@@ -2049,43 +249,34 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.747; O2.5=0.494; BTTS=0.48
 
-227. Fukushima United vs Gainare Tottori
-   Kick-off: Sun 29 Nov 07:00 SAST
-   Competition: Japan · J3 League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 82.2%
-   Sportybet decimal odds: 1.17
-   Data quality: High
-   Other model probabilities: O1.5=0.822; O2.5=0.601; BTTS=0.601
-
-228. Kagoshima United vs Kamatamare Sanuki
+27. Kagoshima United vs Kamatamare Sanuki
    Kick-off: Sun 29 Nov 07:00 SAST
    Competition: Japan · J3 League
    Selection: Match total over 1.5 goals [O15]
    Model probability: 73.1%
-   Sportybet decimal odds: 1.23
+   Sportybet decimal odds: 1.24
    Data quality: High
    Other model probabilities: O1.5=0.731; O2.5=0.472; BTTS=0.494
 
-229. MIO Biwako Shiga vs Ehime FC
+28. MIO Biwako Shiga vs Ehime FC
    Kick-off: Sun 29 Nov 07:00 SAST
    Competition: Japan · J3 League
    Selection: Match total over 1.5 goals [O15]
    Model probability: 70.3%
-   Sportybet decimal odds: 1.21
+   Sportybet decimal odds: 1.20
    Data quality: High
    Other model probabilities: O1.5=0.703; O2.5=0.436; BTTS=0.5
 
-230. Nagano Parceiro vs Giravanz Kitakyushu
+29. Nagano Parceiro vs Giravanz Kitakyushu
    Kick-off: Sun 29 Nov 07:00 SAST
    Competition: Japan · J3 League
    Selection: Match total over 1.5 goals [O15]
    Model probability: 72.0%
-   Sportybet decimal odds: 1.24
+   Sportybet decimal odds: 1.27
    Data quality: High
    Other model probabilities: O1.5=0.72; O2.5=0.458; BTTS=0.511
 
-231. Thespakusatsu Gunma vs Matsumoto Yamaga
+30. Thespakusatsu Gunma vs Matsumoto Yamaga
    Kick-off: Sun 29 Nov 07:00 SAST
    Competition: Japan · J3 League
    Selection: Match total over 1.5 goals [O15]
@@ -2094,7 +285,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.717; O2.5=0.454; BTTS=0.514
 
-232. Zweigen Kanazawa vs FC Gifu
+31. Zweigen Kanazawa vs FC Gifu
    Kick-off: Sun 29 Nov 07:00 SAST
    Competition: Japan · J3 League
    Selection: Match total over 1.5 goals [O15]
@@ -2103,7 +294,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.728; O2.5=0.468; BTTS=0.525
 
-233. Chungnam Asan FC vs Busan I'Park
+32. Chungnam Asan FC vs Busan I'Park
    Kick-off: Sun 29 Nov 07:00 SAST
    Competition: Republic of Korea · K League 2
    Selection: Match total over 1.5 goals [O15]
@@ -2112,7 +303,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.717; O2.5=0.454; BTTS=0.494
 
-234. Gimpo FC vs Hwaseong
+33. Gimpo FC vs Hwaseong
    Kick-off: Sun 29 Nov 07:00 SAST
    Competition: Republic of Korea · K League 2
    Selection: Match total over 1.5 goals [O15]
@@ -2121,16 +312,16 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.756; O2.5=0.504; BTTS=0.551
 
-235. Gyeongnam FC vs Seoul E-Land FC
+34. Gyeongnam FC vs Seoul E-Land FC
    Kick-off: Sun 29 Nov 07:00 SAST
    Competition: Republic of Korea · K League 2
    Selection: Match total over 1.5 goals [O15]
    Model probability: 70.2%
-   Sportybet decimal odds: 1.19
+   Sportybet decimal odds: 1.18
    Data quality: High
    Other model probabilities: O1.5=0.702; O2.5=0.435; BTTS=0.494
 
-236. Suwon FC vs Cheongju FC
+35. Suwon FC vs Cheongju FC
    Kick-off: Sun 29 Nov 07:00 SAST
    Competition: Republic of Korea · K League 2
    Selection: Match total over 1.5 goals [O15]
@@ -2139,7 +330,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.748; O2.5=0.495; BTTS=0.441
 
-237. Kawasaki Frontale vs Gamba Osaka
+36. Kawasaki Frontale vs Gamba Osaka
    Kick-off: Sun 29 Nov 08:00 SAST
    Competition: Japan · J1 League
    Selection: Match total over 1.5 goals [O15]
@@ -2148,7 +339,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.799; O2.5=0.567; BTTS=0.574
 
-238. Nagoya Grampus Eight vs Avispa Fukuoka
+37. Nagoya Grampus Eight vs Avispa Fukuoka
    Kick-off: Sun 29 Nov 08:00 SAST
    Competition: Japan · J1 League
    Selection: Match total over 1.5 goals [O15]
@@ -2157,7 +348,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.753; O2.5=0.502; BTTS=0.507
 
-239. Iwaki FC vs Consadole Sapporo
+38. Iwaki FC vs Consadole Sapporo
    Kick-off: Sun 29 Nov 08:00 SAST
    Competition: Japan · J2 League
    Selection: Match total over 1.5 goals [O15]
@@ -2166,7 +357,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.701; O2.5=0.434; BTTS=0.496
 
-240. FC Ryukyu vs Renofa Yamaguchi
+39. FC Ryukyu vs Renofa Yamaguchi
    Kick-off: Sun 29 Nov 08:00 SAST
    Competition: Japan · J3 League
    Selection: Match total over 1.5 goals [O15]
@@ -2175,7 +366,16 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.768; O2.5=0.521; BTTS=0.566
 
-241. Tuloy vs Azkals Development Team
+40. Machida Zelvia vs Tokyo Verdy
+   Kick-off: Sun 29 Nov 09:00 SAST
+   Competition: Japan · J1 League
+   Selection: Home team over 3.5 corners [CHO35]
+   Model probability: 70.1%
+   Sportybet decimal odds: 1.19
+   Data quality: High
+   Other model probabilities: O1.5=0.651; O2.5=0.377; BTTS=0.354
+
+41. Tuloy vs Azkals Development Team
    Kick-off: Sun 29 Nov 10:00 SAST
    Competition: Philippines · PFL
    Selection: Match total over 2.5 goals [O25]
@@ -2184,16 +384,16 @@ UPCOMING PRICED SHORTLIST
    Data quality: Medium
    Other model probabilities: O1.5=0.906; O2.5=0.749; BTTS=0.72
 
-242. Taichung Futuro vs Taipei City Tatung
+42. Taichung Futuro vs Taipei City Tatung
    Kick-off: Sun 29 Nov 10:00 SAST
    Competition: Taiwan · Premier League
    Selection: Match total over 1.5 goals [O15]
    Model probability: 75.0%
-   Sportybet decimal odds: 1.26
+   Sportybet decimal odds: 1.24
    Data quality: High
    Other model probabilities: O1.5=0.75; O2.5=0.496; BTTS=0.544
 
-243. Hong Kong FC vs Rangers
+43. Hong Kong FC vs Rangers
    Kick-off: Sun 29 Nov 10:30 SAST
    Competition: Hong Kong · Premier League
    Selection: Match total over 1.5 goals [O15]
@@ -2202,7 +402,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.83; O2.5=0.613; BTTS=0.637
 
-244. Arema FC vs Persebaya Surabaya
+44. Arema FC vs Persebaya Surabaya
    Kick-off: Sun 29 Nov 10:30 SAST
    Competition: Indonesia · Super League
    Selection: Match total over 1.5 goals [O15]
@@ -2211,7 +411,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.785; O2.5=0.545; BTTS=0.584
 
-245. Persita Tangerang vs Persib Bandung
+45. Persita Tangerang vs Persib Bandung
    Kick-off: Sun 29 Nov 10:30 SAST
    Competition: Indonesia · Super League
    Selection: Match total over 1.5 goals [O15]
@@ -2220,7 +420,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.777; O2.5=0.534; BTTS=0.574
 
-246. Sporting Escaldes vs CE Carroi
+46. Sporting Escaldes vs CE Carroi
    Kick-off: Sun 29 Nov 12:00 SAST
    Competition: Andorra · 1st Division
    Selection: Match total over 1.5 goals [O15]
@@ -2229,7 +429,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: Medium
    Other model probabilities: O1.5=0.748; O2.5=0.495; BTTS=0.507
 
-247. Neman Grodno vs Gomel
+47. Neman Grodno vs Gomel
    Kick-off: Sun 29 Nov 12:00 SAST
    Competition: Belarus · Premier League
    Selection: Match total over 1.5 goals [O15]
@@ -2238,16 +438,16 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.776; O2.5=0.532; BTTS=0.57
 
-248. Slavia Mozyr vs Dinamo Brest
+48. Slavia Mozyr vs Dinamo Brest
    Kick-off: Sun 29 Nov 12:00 SAST
    Competition: Belarus · Premier League
    Selection: Match total over 1.5 goals [O15]
    Model probability: 81.5%
-   Sportybet decimal odds: 1.19
+   Sportybet decimal odds: 1.21
    Data quality: High
    Other model probabilities: O1.5=0.815; O2.5=0.59; BTTS=0.614
 
-249. Torpedo Zhodino vs FC Baranovichi
+49. Torpedo Zhodino vs FC Baranovichi
    Kick-off: Sun 29 Nov 12:00 SAST
    Competition: Belarus · Premier League
    Selection: Match total over 1.5 goals [O15]
@@ -2256,7 +456,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.703; O2.5=0.436; BTTS=0.479
 
-250. Birzebbuga St. Peters FC vs Gzira United
+50. Birzebbuga St. Peters FC vs Gzira United
    Kick-off: Sun 29 Nov 12:00 SAST
    Competition: Malta · Malta Premier: Closing Relegation Group
    Selection: Match total over 1.5 goals [O15]
@@ -2265,7 +465,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: Medium
    Other model probabilities: O1.5=0.759; O2.5=0.509; BTTS=0.53
 
-251. 12 Bingol Spor vs Ankara Demirspor
+51. 12 Bingol Spor vs Ankara Demirspor
    Kick-off: Sun 29 Nov 12:00 SAST
    Competition: Turkiye · 2nd Lig: Red Group
    Selection: Match total over 1.5 goals [O15]
@@ -2274,7 +474,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.77; O2.5=0.524; BTTS=0.563
 
-252. Adana 1954 vs Belediye Kutahyaspor
+52. Adana 1954 vs Belediye Kutahyaspor
    Kick-off: Sun 29 Nov 12:00 SAST
    Competition: Turkiye · 2nd Lig: Red Group
    Selection: Match total over 1.5 goals [O15]
@@ -2283,7 +483,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: Medium
    Other model probabilities: O1.5=0.832; O2.5=0.618; BTTS=0.572
 
-253. Hekimoglu Trabzon vs Kirklarelispor
+53. Hekimoglu Trabzon vs Kirklarelispor
    Kick-off: Sun 29 Nov 12:00 SAST
    Competition: Turkiye · 2nd Lig: Red Group
    Selection: Match total over 1.5 goals [O15]
@@ -2292,16 +492,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.754; O2.5=0.502; BTTS=0.535
 
-254. Elazigspor vs 68 Aksaray Belediyespor
-   Kick-off: Sun 29 Nov 12:00 SAST
-   Competition: Turkiye · 2nd Lig: White Group
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 83.8%
-   Sportybet decimal odds: 1.16
-   Data quality: High
-   Other model probabilities: O1.5=0.838; O2.5=0.628; BTTS=0.579
-
-255. Erbaaspor vs Menemen FK
+54. Erbaaspor vs Menemen FK
    Kick-off: Sun 29 Nov 12:00 SAST
    Competition: Turkiye · 2nd Lig: White Group
    Selection: Match total over 1.5 goals [O15]
@@ -2310,7 +501,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.738; O2.5=0.481; BTTS=0.512
 
-256. Dong A Thanh Hoa vs Binh Phuoc
+55. Dong A Thanh Hoa vs Binh Phuoc
    Kick-off: Sun 29 Nov 12:00 SAST
    Competition: Vietnam · V-League
    Selection: Match total over 1.5 goals [O15]
@@ -2319,16 +510,34 @@ UPCOMING PRICED SHORTLIST
    Data quality: Medium
    Other model probabilities: O1.5=0.719; O2.5=0.458; BTTS=0.419
 
-257. Shamakhi FK vs Gabala FK
+56. Shamakhi FK vs Gabala FK
    Kick-off: Sun 29 Nov 12:30 SAST
    Competition: Azerbaijan · Premier League
    Selection: Match total over 1.5 goals [O15]
    Model probability: 76.8%
-   Sportybet decimal odds: 1.37
+   Sportybet decimal odds: 1.35
    Data quality: High
    Other model probabilities: O1.5=0.768; O2.5=0.52; BTTS=0.561
 
-258. Corum vs Kocaelispor
+57. CF Intercity vs SCR Pena Deportiva
+   Kick-off: Sun 29 Nov 12:30 SAST
+   Competition: Spain · Segunda Division RFEF: Group 3
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 72.1%
+   Sportybet decimal odds: 1.23
+   Data quality: High
+   Other model probabilities: O1.5=0.721; O2.5=0.459; BTTS=0.493
+
+58. Sevilla Atletico vs Don Benito
+   Kick-off: Sun 29 Nov 12:30 SAST
+   Competition: Spain · Segunda Division RFEF: Group 4
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 77.9%
+   Sportybet decimal odds: 1.32
+   Data quality: Medium
+   Other model probabilities: O1.5=0.779; O2.5=0.537; BTTS=0.578
+
+59. Corum vs Kocaelispor
    Kick-off: Sun 29 Nov 12:30 SAST
    Competition: Turkey · Süper Lig
    Selection: Match total over 1.5 goals [O15]
@@ -2337,7 +546,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.789; O2.5=0.551; BTTS=0.589
 
-259. Pendikspor vs Igdir FK
+60. Pendikspor vs Igdir FK
    Kick-off: Sun 29 Nov 12:30 SAST
    Competition: Turkiye · 1st Lig
    Selection: Match total over 1.5 goals [O15]
@@ -2346,7 +555,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.706; O2.5=0.44; BTTS=0.492
 
-260. Mendiola FC 1991 vs Philippine Army
+61. Mendiola FC 1991 vs Philippine Army
    Kick-off: Sun 29 Nov 13:00 SAST
    Competition: Philippines · PFL
    Selection: Match total over 2.5 goals [O25]
@@ -2355,25 +564,25 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.927; O2.5=0.794; BTTS=0.686
 
-261. Hutnik Krakow vs Sandecja Nowy Sacz
+62. Hutnik Krakow vs Sandecja Nowy Sacz
    Kick-off: Sun 29 Nov 13:00 SAST
    Competition: Poland · II Liga
    Selection: Match total over 1.5 goals [O15]
    Model probability: 76.6%
-   Sportybet decimal odds: 1.20
+   Sportybet decimal odds: 1.19
    Data quality: High
    Other model probabilities: O1.5=0.766; O2.5=0.518; BTTS=0.563
 
-262. Louletano vs Oliveirense
+63. Louletano vs Oliveirense
    Kick-off: Sun 29 Nov 13:00 SAST
    Competition: Portugal · Liga 3: Group B
    Selection: Match total over 1.5 goals [O15]
    Model probability: 74.6%
-   Sportybet decimal odds: 1.30
+   Sportybet decimal odds: 1.31
    Data quality: Medium
    Other model probabilities: O1.5=0.746; O2.5=0.491; BTTS=0.533
 
-263. Penafiel vs Benfica B
+64. Penafiel vs Benfica B
    Kick-off: Sun 29 Nov 13:00 SAST
    Competition: Portugal · Liga Portugal 2
    Selection: Match total over 1.5 goals [O15]
@@ -2382,7 +591,25 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.74; O2.5=0.483; BTTS=0.534
 
-264. Sukhothai FC vs Bangkok United
+65. Puente Genil vs Tenerife B
+   Kick-off: Sun 29 Nov 13:00 SAST
+   Competition: Spain · Segunda Division RFEF: Group 4
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 72.7%
+   Sportybet decimal odds: 1.25
+   Data quality: High
+   Other model probabilities: O1.5=0.727; O2.5=0.467; BTTS=0.477
+
+66. Real Valladolid Promesas vs Conquense
+   Kick-off: Sun 29 Nov 13:00 SAST
+   Competition: Spain · Segunda Division RFEF: Group 5
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 83.7%
+   Sportybet decimal odds: 1.20
+   Data quality: High
+   Other model probabilities: O1.5=0.837; O2.5=0.625; BTTS=0.643
+
+67. Sukhothai FC vs Bangkok United
    Kick-off: Sun 29 Nov 13:00 SAST
    Competition: Thailand · Thai League
    Selection: Match total over 1.5 goals [O15]
@@ -2391,16 +618,16 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.751; O2.5=0.498; BTTS=0.535
 
-265. Andijon vs Bunyodkor Tashkent
+68. Andijon vs Bunyodkor Tashkent
    Kick-off: Sun 29 Nov 13:00 SAST
    Competition: Uzbekistan · Super League
    Selection: Match total over 1.5 goals [O15]
    Model probability: 73.4%
-   Sportybet decimal odds: 1.26
+   Sportybet decimal odds: 1.24
    Data quality: High
    Other model probabilities: O1.5=0.734; O2.5=0.475; BTTS=0.525
 
-266. Hai Phong vs Viettel
+69. Hai Phong vs Viettel
    Kick-off: Sun 29 Nov 13:00 SAST
    Competition: Vietnam · V-League
    Selection: Match total over 1.5 goals [O15]
@@ -2409,7 +636,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.788; O2.5=0.55; BTTS=0.564
 
-267. Den Haag vs Utrecht
+70. Den Haag vs Utrecht
    Kick-off: Sun 29 Nov 13:15 SAST
    Competition: Netherlands · Eredivisie
    Selection: Match total over 1.5 goals [O15]
@@ -2418,7 +645,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.899; O2.5=0.737; BTTS=0.732
 
-268. Arda Kardzhali vs CSKA 1948 Sofia
+71. Arda Kardzhali vs CSKA 1948 Sofia
    Kick-off: Sun 29 Nov 13:30 SAST
    Competition: Bulgaria · Parva Liga
    Selection: Match total over 1.5 goals [O15]
@@ -2427,7 +654,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.804; O2.5=0.574; BTTS=0.591
 
-269. FC Goa vs Kerala Blasters FC
+72. FC Goa vs Kerala Blasters FC
    Kick-off: Sun 29 Nov 13:30 SAST
    Competition: India · Super League
    Selection: Match total over 1.5 goals [O15]
@@ -2436,16 +663,16 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.703; O2.5=0.437; BTTS=0.497
 
-270. Udinese vs Fiorentina
+73. Udinese vs Fiorentina
    Kick-off: Sun 29 Nov 13:30 SAST
    Competition: Italy · Serie A
    Selection: Match total over 1.5 goals [O15]
    Model probability: 81.0%
    Sportybet decimal odds: 1.23
    Data quality: High
-   Other model probabilities: O1.5=0.81; O2.5=0.582; BTTS=0.607
+   Other model probabilities: O1.5=0.81; O2.5=0.583; BTTS=0.607
 
-271. FC Arzignano Valchiampo vs Trento
+74. FC Arzignano Valchiampo vs Trento
    Kick-off: Sun 29 Nov 13:30 SAST
    Competition: Italy · Serie C: Group A
    Selection: Match total over 1.5 goals [O15]
@@ -2454,16 +681,16 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.731; O2.5=0.472; BTTS=0.517
 
-272. Spezia vs ASD Pineto
+75. Spezia vs ASD Pineto
    Kick-off: Sun 29 Nov 13:30 SAST
    Competition: Italy · Serie C: Group B
    Selection: Match total over 1.5 goals [O15]
    Model probability: 72.6%
-   Sportybet decimal odds: 1.28
+   Sportybet decimal odds: 1.30
    Data quality: High
    Other model probabilities: O1.5=0.726; O2.5=0.466; BTTS=0.435
 
-273. Ayutthaya United FC vs Rayong FC
+76. Ayutthaya United FC vs Rayong FC
    Kick-off: Sun 29 Nov 13:30 SAST
    Competition: Thailand · Thai League
    Selection: Match total over 1.5 goals [O15]
@@ -2472,34 +699,43 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.836; O2.5=0.623; BTTS=0.61
 
-274. Swansea vs Cardiff
+77. Swansea vs Cardiff
    Kick-off: Sun 29 Nov 14:00 SAST
    Competition: England · Championship
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 85.5%
-   Sportybet decimal odds: 1.16
+   Selection: Home team over 3.5 corners [CHO35]
+   Model probability: 70.3%
+   Sportybet decimal odds: 1.26
    Data quality: High
    Other model probabilities: O1.5=0.855; O2.5=0.655; BTTS=0.637
 
-275. Everton vs Liverpool
+78. Everton vs Liverpool
    Kick-off: Sun 29 Nov 14:00 SAST
    Competition: England · Premier League
    Selection: Match total over 1.5 goals [O15]
    Model probability: 77.6%
-   Sportybet decimal odds: 1.22
+   Sportybet decimal odds: 1.18
    Data quality: High
    Other model probabilities: O1.5=0.776; O2.5=0.533; BTTS=0.56
 
-276. Borneo FC Samarinda vs Persik Kediri
+79. Borneo FC Samarinda vs Persik Kediri
    Kick-off: Sun 29 Nov 14:00 SAST
    Competition: Indonesia · Super League
    Selection: Match total over 1.5 goals [O15]
-   Model probability: 80.0%
-   Sportybet decimal odds: 1.22
+   Model probability: 80.1%
+   Sportybet decimal odds: 1.20
    Data quality: High
-   Other model probabilities: O1.5=0.8; O2.5=0.569; BTTS=0.542
+   Other model probabilities: O1.5=0.801; O2.5=0.569; BTTS=0.542
 
-277. Port FC vs Prachuap FC
+80. FK Borac Cacak vs FK Dubocica
+   Kick-off: Sun 29 Nov 14:00 SAST
+   Competition: Serbia · Prva Liga
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 71.2%
+   Sportybet decimal odds: 1.23
+   Data quality: High
+   Other model probabilities: O1.5=0.712; O2.5=0.448; BTTS=0.451
+
+81. Port FC vs Prachuap FC
    Kick-off: Sun 29 Nov 14:00 SAST
    Competition: Thailand · Thai League
    Selection: Match total over 1.5 goals [O15]
@@ -2508,16 +744,16 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.795; O2.5=0.559; BTTS=0.595
 
-278. Fethiyespor vs Iskenderun FK
+82. Fethiyespor vs Iskenderun FK
    Kick-off: Sun 29 Nov 14:00 SAST
    Competition: Turkiye · 2nd Lig: Red Group
    Selection: Match total over 1.5 goals [O15]
    Model probability: 80.4%
-   Sportybet decimal odds: 1.18
+   Sportybet decimal odds: 1.17
    Data quality: High
    Other model probabilities: O1.5=0.804; O2.5=0.574; BTTS=0.534
 
-279. St Truiden vs Genk
+83. St Truiden vs Genk
    Kick-off: Sun 29 Nov 14:30 SAST
    Competition: Belgium · Pro League
    Selection: Match total over 1.5 goals [O15]
@@ -2526,7 +762,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.79; O2.5=0.553; BTTS=0.588
 
-280. Etar vs Nesebar
+84. Etar vs Nesebar
    Kick-off: Sun 29 Nov 14:30 SAST
    Competition: Bulgaria · Vtora Liga
    Selection: Match total over 1.5 goals [O15]
@@ -2535,7 +771,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.824; O2.5=0.605; BTTS=0.582
 
-281. Ludogorets Razgrad II vs PFC Rilski Sportist Samokov
+85. Ludogorets Razgrad II vs PFC Rilski Sportist Samokov
    Kick-off: Sun 29 Nov 14:30 SAST
    Competition: Bulgaria · Vtora Liga
    Selection: Match total over 1.5 goals [O15]
@@ -2544,7 +780,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.773; O2.5=0.528; BTTS=0.523
 
-282. Spartak Pleven vs Yantra
+86. Spartak Pleven vs Yantra
    Kick-off: Sun 29 Nov 14:30 SAST
    Competition: Bulgaria · Vtora Liga
    Selection: Match total over 1.5 goals [O15]
@@ -2553,7 +789,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.754; O2.5=0.501; BTTS=0.549
 
-283. NK Croatia Zmijavci vs NK Jadran LP
+87. NK Croatia Zmijavci vs NK Jadran LP
    Kick-off: Sun 29 Nov 14:30 SAST
    Competition: Croatia · Prva NL
    Selection: Match total over 1.5 goals [O15]
@@ -2562,7 +798,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.75; O2.5=0.497; BTTS=0.547
 
-284. Doxa Katokopia vs Digenis Morphou
+88. Doxa Katokopia vs Digenis Morphou
    Kick-off: Sun 29 Nov 14:30 SAST
    Competition: Cyprus · 2nd Division
    Selection: Match total over 1.5 goals [O15]
@@ -2571,7 +807,16 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.779; O2.5=0.538; BTTS=0.517
 
-285. Greuther Furth vs Bielefeld
+89. Braunschweig vs Wolfsburg
+   Kick-off: Sun 29 Nov 14:30 SAST
+   Competition: Germany · 2. Bundesliga
+   Selection: Home team over 3.5 corners [CHO35]
+   Model probability: 78.8%
+   Sportybet decimal odds: 1.36
+   Data quality: High
+   Other model probabilities: O1.5=0.811; O2.5=0.583; BTTS=0.61
+
+90. Greuther Furth vs Bielefeld
    Kick-off: Sun 29 Nov 14:30 SAST
    Competition: Germany · 2. Bundesliga
    Selection: Match total over 1.5 goals [O15]
@@ -2580,7 +825,16 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.772; O2.5=0.527; BTTS=0.568
 
-286. Viktoria Cologne vs Fortuna Cologne
+91. Magdeburg vs Cottbus
+   Kick-off: Sun 29 Nov 14:30 SAST
+   Competition: Germany · 2. Bundesliga
+   Selection: Match total over 8.5 corners [CO85]
+   Model probability: 70.2%
+   Sportybet decimal odds: 1.29
+   Data quality: High
+   Other model probabilities: O1.5=0.874; O2.5=0.69; BTTS=0.557
+
+92. Viktoria Cologne vs Fortuna Cologne
    Kick-off: Sun 29 Nov 14:30 SAST
    Competition: Germany · 3. Liga
    Selection: Match total over 1.5 goals [O15]
@@ -2589,16 +843,16 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.862; O2.5=0.668; BTTS=0.598
 
-287. Bremer SV vs VfB Lubeck
+93. Bremer SV vs VfB Lubeck
    Kick-off: Sun 29 Nov 14:30 SAST
    Competition: Germany · Regionalliga Nord
    Selection: Match total over 1.5 goals [O15]
    Model probability: 83.2%
-   Sportybet decimal odds: 1.20
+   Sportybet decimal odds: 1.18
    Data quality: High
    Other model probabilities: O1.5=0.832; O2.5=0.617; BTTS=0.61
 
-288. Penya Encarnada d'Andorra vs Atletic Escaldes
+94. Penya Encarnada d'Andorra vs Atletic Escaldes
    Kick-off: Sun 29 Nov 15:00 SAST
    Competition: Andorra · 1st Division
    Selection: Match total over 1.5 goals [O15]
@@ -2607,7 +861,16 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.712; O2.5=0.447; BTTS=0.503
 
-289. Hobro vs Fredericia
+95. Qarabag FK vs Sumqayit
+   Kick-off: Sun 29 Nov 15:00 SAST
+   Competition: Azerbaijan · Premier League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 76.0%
+   Sportybet decimal odds: 1.17
+   Data quality: High
+   Other model probabilities: O1.5=0.76; O2.5=0.51; BTTS=0.516
+
+96. Hobro vs Fredericia
    Kick-off: Sun 29 Nov 15:00 SAST
    Competition: Denmark · 1st Division
    Selection: Match total over 1.5 goals [O15]
@@ -2616,7 +879,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.755; O2.5=0.504; BTTS=0.5
 
-290. Lyngby vs Viborg
+97. Lyngby vs Viborg
    Kick-off: Sun 29 Nov 15:00 SAST
    Competition: Denmark · Superliga
    Selection: Match total over 1.5 goals [O15]
@@ -2625,7 +888,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.777; O2.5=0.534; BTTS=0.574
 
-291. Randers FC vs AC Horsens
+98. Randers FC vs AC Horsens
    Kick-off: Sun 29 Nov 15:00 SAST
    Competition: Denmark · Superliga
    Selection: Match total over 1.5 goals [O15]
@@ -2634,16 +897,25 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.804; O2.5=0.574; BTTS=0.586
 
-292. 1. FC Phonix Lubeck vs Kickers Emden
+99. 1. FC Phonix Lubeck vs Kickers Emden
    Kick-off: Sun 29 Nov 15:00 SAST
    Competition: Germany · Regionalliga Nord
    Selection: Match total over 2.5 goals [O25]
    Model probability: 73.0%
-   Sportybet decimal odds: 1.39
+   Sportybet decimal odds: 1.34
    Data quality: High
    Other model probabilities: O1.5=0.896; O2.5=0.73; BTTS=0.691
 
-293. Mainz 05 II vs Homburg
+100. SV Drochtersen/Assel vs Hamburger SV II
+   Kick-off: Sun 29 Nov 15:00 SAST
+   Competition: Germany · Regionalliga Nord
+   Selection: Match total over 2.5 goals [O25]
+   Model probability: 77.5%
+   Sportybet decimal odds: 1.29
+   Data quality: High
+   Other model probabilities: O1.5=0.918; O2.5=0.775; BTTS=0.722
+
+101. Mainz 05 II vs Homburg
    Kick-off: Sun 29 Nov 15:00 SAST
    Competition: Germany · Regionalliga Südwest
    Selection: Match total over 1.5 goals [O15]
@@ -2652,16 +924,25 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.797; O2.5=0.564; BTTS=0.513
 
-294. Shillong Lajong vs Rajasthan United
+102. Shillong Lajong vs Rajasthan United
    Kick-off: Sun 29 Nov 15:00 SAST
    Competition: India · Indian Football League
    Selection: Match total over 1.5 goals [O15]
    Model probability: 78.1%
    Sportybet decimal odds: 1.22
    Data quality: Medium
-   Other model probabilities: O1.5=0.781; O2.5=0.539; BTTS=0.573
+   Other model probabilities: O1.5=0.781; O2.5=0.54; BTTS=0.573
 
-295. Al-Shamal vs Al-Rayyan
+103. CS Petrocub vs Politehnica UTM
+   Kick-off: Sun 29 Nov 15:00 SAST
+   Competition: Moldova · Super Liga
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 81.2%
+   Sportybet decimal odds: 1.19
+   Data quality: High
+   Other model probabilities: O1.5=0.812; O2.5=0.586; BTTS=0.533
+
+104. Al-Shamal vs Al-Rayyan
    Kick-off: Sun 29 Nov 15:00 SAST
    Competition: Qatar · Qatar Stars League
    Selection: Match total over 2.5 goals [O25]
@@ -2670,7 +951,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.884; O2.5=0.707; BTTS=0.683
 
-296. Otelul Galati vs UTA Arad
+105. Otelul Galati vs UTA Arad
    Kick-off: Sun 29 Nov 15:00 SAST
    Competition: Romania · Liga 1
    Selection: Match total over 1.5 goals [O15]
@@ -2679,7 +960,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.789; O2.5=0.551; BTTS=0.585
 
-297. Valencia vs Osasuna
+106. Valencia vs Osasuna
    Kick-off: Sun 29 Nov 15:00 SAST
    Competition: Spain · La Liga
    Selection: Match total over 1.5 goals [O15]
@@ -2688,7 +969,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.761; O2.5=0.511; BTTS=0.559
 
-298. Granada vs Ceuta
+107. Granada vs Ceuta
    Kick-off: Sun 29 Nov 15:00 SAST
    Competition: Spain · Segunda División
    Selection: Match total over 1.5 goals [O15]
@@ -2697,7 +978,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.816; O2.5=0.593; BTTS=0.485
 
-299. Luzern vs Lugano
+108. Luzern vs Lugano
    Kick-off: Sun 29 Nov 15:00 SAST
    Competition: Switzerland · Super League
    Selection: Match total over 2.5 goals [O25]
@@ -2706,16 +987,16 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.884; O2.5=0.707; BTTS=0.696
 
-300. Eyupspor vs Buyuksehyr
+109. Eyupspor vs Buyuksehyr
    Kick-off: Sun 29 Nov 15:00 SAST
    Competition: Turkey · Süper Lig
    Selection: Match total over 1.5 goals [O15]
    Model probability: 79.4%
-   Sportybet decimal odds: 1.19
+   Sportybet decimal odds: 1.18
    Data quality: High
    Other model probabilities: O1.5=0.794; O2.5=0.56; BTTS=0.498
 
-301. Antalyaspor vs Fatih Karagumruk
+110. Antalyaspor vs Fatih Karagumruk
    Kick-off: Sun 29 Nov 15:00 SAST
    Competition: Turkiye · 1st Lig
    Selection: Match total over 1.5 goals [O15]
@@ -2724,7 +1005,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.742; O2.5=0.486; BTTS=0.533
 
-302. Boluspor vs Esenler Erokspor
+111. Boluspor vs Esenler Erokspor
    Kick-off: Sun 29 Nov 15:00 SAST
    Competition: Turkiye · 1st Lig
    Selection: Match total over 1.5 goals [O15]
@@ -2733,7 +1014,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.814; O2.5=0.589; BTTS=0.527
 
-303. SV Ried vs TSV Hartberg
+112. SV Ried vs TSV Hartberg
    Kick-off: Sun 29 Nov 15:30 SAST
    Competition: Austria · Bundesliga
    Selection: Match total over 1.5 goals [O15]
@@ -2742,7 +1023,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.867; O2.5=0.676; BTTS=0.684
 
-304. Sturm Graz vs WSG Tirol
+113. Sturm Graz vs WSG Tirol
    Kick-off: Sun 29 Nov 15:30 SAST
    Competition: Austria · Bundesliga
    Selection: Match total over 1.5 goals [O15]
@@ -2751,16 +1032,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.812; O2.5=0.585; BTTS=0.614
 
-305. Banik Ostrava B vs SK Kladno
-   Kick-off: Sun 29 Nov 15:30 SAST
-   Competition: Czech Republic · 2nd league
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 84.0%
-   Sportybet decimal odds: 1.16
-   Data quality: High
-   Other model probabilities: O1.5=0.84; O2.5=0.63; BTTS=0.646
-
-306. Cittadella vs Pro Vercelli
+114. Cittadella vs Pro Vercelli
    Kick-off: Sun 29 Nov 15:30 SAST
    Competition: Italy · Serie C: Group A
    Selection: Match total over 1.5 goals [O15]
@@ -2769,7 +1041,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.714; O2.5=0.45; BTTS=0.445
 
-307. Juventus Next Gen vs Dolomiti Bellunesi
+115. Juventus Next Gen vs Dolomiti Bellunesi
    Kick-off: Sun 29 Nov 15:30 SAST
    Competition: Italy · Serie C: Group A
    Selection: Match total over 1.5 goals [O15]
@@ -2778,16 +1050,16 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.783; O2.5=0.542; BTTS=0.536
 
-308. Perugia vs US Livorno 1915
+116. Perugia vs US Livorno 1915
    Kick-off: Sun 29 Nov 15:30 SAST
    Competition: Italy · Serie C: Group B
    Selection: Match total over 1.5 goals [O15]
    Model probability: 75.0%
-   Sportybet decimal odds: 1.31
+   Sportybet decimal odds: 1.30
    Data quality: High
    Other model probabilities: O1.5=0.75; O2.5=0.496; BTTS=0.544
 
-309. Potenza vs Audace Cerignola
+117. Potenza vs Audace Cerignola
    Kick-off: Sun 29 Nov 15:30 SAST
    Competition: Italy · Serie C: Group C
    Selection: Match total over 1.5 goals [O15]
@@ -2796,7 +1068,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.843; O2.5=0.636; BTTS=0.601
 
-310. Chievo Verona vs Brusaporto
+118. Chievo Verona vs Brusaporto
    Kick-off: Sun 29 Nov 15:30 SAST
    Competition: Italy · Serie D: Group B
    Selection: Home win [H]
@@ -2805,16 +1077,16 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.809; O2.5=0.583; BTTS=0.472
 
-311. US Gavorrano vs Progresso
+119. US Gavorrano vs Progresso
    Kick-off: Sun 29 Nov 15:30 SAST
    Competition: Italy · Serie D: Group E
    Selection: Home win [H]
-   Model probability: 70.3%
+   Model probability: 72.7%
    Sportybet decimal odds: 1.32
    Data quality: High
-   Other model probabilities: O1.5=0.787; O2.5=0.551; BTTS=0.458
+   Other model probabilities: O1.5=0.806; O2.5=0.578; BTTS=0.462
 
-312. Gravina vs Melfi
+120. Gravina vs Melfi
    Kick-off: Sun 29 Nov 15:30 SAST
    Competition: Italy · Serie D: Group H
    Selection: Home win [H]
@@ -2823,7 +1095,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.788; O2.5=0.551; BTTS=0.459
 
-313. Vibonese vs Licata
+121. Vibonese vs Licata
    Kick-off: Sun 29 Nov 15:30 SAST
    Competition: Italy · Serie D: Group I
    Selection: Home win [H]
@@ -2832,7 +1104,16 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.823; O2.5=0.605; BTTS=0.49
 
-314. For Sittard vs Heerenveen
+122. Feyenoord vs Ajax
+   Kick-off: Sun 29 Nov 15:30 SAST
+   Competition: Netherlands · Eredivisie
+   Selection: Home team over 3.5 corners [CHO35]
+   Model probability: 78.4%
+   Sportybet decimal odds: 1.24
+   Data quality: High
+   Other model probabilities: O1.5=0.875; O2.5=0.69; BTTS=0.685
+
+123. For Sittard vs Heerenveen
    Kick-off: Sun 29 Nov 15:30 SAST
    Competition: Netherlands · Eredivisie
    Selection: Match total over 1.5 goals [O15]
@@ -2841,7 +1122,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.851; O2.5=0.649; BTTS=0.648
 
-315. Fredrikstad vs Aalesund
+124. Fredrikstad vs Aalesund
    Kick-off: Sun 29 Nov 15:30 SAST
    Competition: Norway · Eliteserien
    Selection: Match total over 1.5 goals [O15]
@@ -2850,7 +1131,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.876; O2.5=0.692; BTTS=0.695
 
-316. LKS Lodz vs Lechia Gdansk
+125. LKS Lodz vs Lechia Gdansk
    Kick-off: Sun 29 Nov 15:30 SAST
    Competition: Poland · I Liga
    Selection: Match total over 1.5 goals [O15]
@@ -2858,6 +1139,978 @@ UPCOMING PRICED SHORTLIST
    Sportybet decimal odds: 1.17
    Data quality: High
    Other model probabilities: O1.5=0.766; O2.5=0.518; BTTS=0.537
+
+126. KVV Zelzate vs Dessel
+   Kick-off: Sun 29 Nov 16:00 SAST
+   Competition: Belgium · National Division 1 VV
+   Selection: Match total over 2.5 goals [O25]
+   Model probability: 70.0%
+   Sportybet decimal odds: 1.41
+   Data quality: High
+   Other model probabilities: O1.5=0.88; O2.5=0.7; BTTS=0.693
+
+127. Septemvri Sofia vs Levski Sofia
+   Kick-off: Sun 29 Nov 16:00 SAST
+   Competition: Bulgaria · Parva Liga
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 71.6%
+   Sportybet decimal odds: 1.30
+   Data quality: High
+   Other model probabilities: O1.5=0.716; O2.5=0.454; BTTS=0.426
+
+128. HNK Gorica vs Dinamo Zagreb
+   Kick-off: Sun 29 Nov 16:00 SAST
+   Competition: Croatia · HNL
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 81.1%
+   Sportybet decimal odds: 1.17
+   Data quality: High
+   Other model probabilities: O1.5=0.811; O2.5=0.585; BTTS=0.531
+
+129. FC Zbrojovka Brno vs Viktoria Plzen
+   Kick-off: Sun 29 Nov 16:00 SAST
+   Competition: Czech Republic · 1st League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 81.9%
+   Sportybet decimal odds: 1.24
+   Data quality: High
+   Other model probabilities: O1.5=0.819; O2.5=0.597; BTTS=0.583
+
+130. Jablonec vs Pardubice
+   Kick-off: Sun 29 Nov 16:00 SAST
+   Competition: Czech Republic · 1st League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 76.4%
+   Sportybet decimal odds: 1.28
+   Data quality: High
+   Other model probabilities: O1.5=0.764; O2.5=0.516; BTTS=0.549
+
+131. Auxerre vs Marseille
+   Kick-off: Sun 29 Nov 16:00 SAST
+   Competition: France · Ligue 1
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 81.3%
+   Sportybet decimal odds: 1.21
+   Data quality: High
+   Other model probabilities: O1.5=0.813; O2.5=0.587; BTTS=0.611
+
+132. East Bengal Club vs Mohun Bagan Super Giant
+   Kick-off: Sun 29 Nov 16:00 SAST
+   Competition: India · Super League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 78.5%
+   Sportybet decimal odds: 1.19
+   Data quality: High
+   Other model probabilities: O1.5=0.785; O2.5=0.546; BTTS=0.582
+
+133. Al Karkh vs Al Zawraa
+   Kick-off: Sun 29 Nov 16:00 SAST
+   Competition: Iraq · Iraq Stars League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 73.4%
+   Sportybet decimal odds: 1.33
+   Data quality: High
+   Other model probabilities: O1.5=0.734; O2.5=0.475; BTTS=0.531
+
+134. Al-Jolan SC vs Erbil
+   Kick-off: Sun 29 Nov 16:00 SAST
+   Competition: Iraq · Iraq Stars League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 71.8%
+   Sportybet decimal odds: 1.29
+   Data quality: High
+   Other model probabilities: O1.5=0.718; O2.5=0.455; BTTS=0.514
+
+135. Sassuolo vs Napoli
+   Kick-off: Sun 29 Nov 16:00 SAST
+   Competition: Italy · Serie A
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 83.6%
+   Sportybet decimal odds: 1.19
+   Data quality: High
+   Other model probabilities: O1.5=0.836; O2.5=0.624; BTTS=0.587
+
+136. Modena vs Padova
+   Kick-off: Sun 29 Nov 16:00 SAST
+   Competition: Italy · Serie B
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 76.1%
+   Sportybet decimal odds: 1.23
+   Data quality: High
+   Other model probabilities: O1.5=0.761; O2.5=0.512; BTTS=0.487
+
+137. Sudtirol vs Mantova
+   Kick-off: Sun 29 Nov 16:00 SAST
+   Competition: Italy · Serie B
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 71.8%
+   Sportybet decimal odds: 1.26
+   Data quality: High
+   Other model probabilities: O1.5=0.718; O2.5=0.455; BTTS=0.514
+
+138. Valletta vs Hibernians
+   Kick-off: Sun 29 Nov 16:00 SAST
+   Competition: Malta · Malta Premier: Closing Championship Group
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 75.5%
+   Sportybet decimal odds: 1.29
+   Data quality: High
+   Other model probabilities: O1.5=0.755; O2.5=0.504; BTTS=0.544
+
+139. Felgueiras 1932 vs FC Porto B
+   Kick-off: Sun 29 Nov 16:00 SAST
+   Competition: Portugal · Liga Portugal 2
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 76.8%
+   Sportybet decimal odds: 1.33
+   Data quality: High
+   Other model probabilities: O1.5=0.768; O2.5=0.52; BTTS=0.556
+
+140. La Fiorita vs Tre Penne Galazzano
+   Kick-off: Sun 29 Nov 16:00 SAST
+   Competition: San Marino · Campionato Sammarinese
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 71.8%
+   Sportybet decimal odds: 1.33
+   Data quality: High
+   Other model probabilities: O1.5=0.718; O2.5=0.455; BTTS=0.512
+
+141. SP Libertas vs Domagnano
+   Kick-off: Sun 29 Nov 16:00 SAST
+   Competition: San Marino · Campionato Sammarinese
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 81.3%
+   Sportybet decimal odds: 1.20
+   Data quality: High
+   Other model probabilities: O1.5=0.813; O2.5=0.587; BTTS=0.595
+
+142. Degerfors vs Oergryte
+   Kick-off: Sun 29 Nov 16:00 SAST
+   Competition: Sweden · Allsvenskan
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 74.7%
+   Sportybet decimal odds: 1.20
+   Data quality: High
+   Other model probabilities: O1.5=0.747; O2.5=0.493; BTTS=0.543
+
+143. Djurgaarden vs BK Haecken
+   Kick-off: Sun 29 Nov 16:00 SAST
+   Competition: Sweden · Allsvenskan
+   Selection: Home team over 3.5 corners [CHO35]
+   Model probability: 74.2%
+   Sportybet decimal odds: 1.20
+   Data quality: High
+   Other model probabilities: O1.5=0.738; O2.5=0.481; BTTS=0.534
+
+144. Elfsborg vs GAIS
+   Kick-off: Sun 29 Nov 16:00 SAST
+   Competition: Sweden · Allsvenskan
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 73.5%
+   Sportybet decimal odds: 1.17
+   Data quality: High
+   Other model probabilities: O1.5=0.735; O2.5=0.477; BTTS=0.528
+
+145. Halmstads BK vs Mjaellby
+   Kick-off: Sun 29 Nov 16:00 SAST
+   Competition: Sweden · Allsvenskan
+   Selection: Home team over 3.5 corners [CHO35]
+   Model probability: 71.3%
+   Sportybet decimal odds: 1.40
+   Data quality: High
+   Other model probabilities: O1.5=0.652; O2.5=0.377; BTTS=0.446
+
+146. IFK Gothenburg vs Sirius
+   Kick-off: Sun 29 Nov 16:00 SAST
+   Competition: Sweden · Allsvenskan
+   Selection: Home team over 3.5 corners [CHO35]
+   Model probability: 77.2%
+   Sportybet decimal odds: 1.32
+   Data quality: High
+   Other model probabilities: O1.5=0.695; O2.5=0.426; BTTS=0.49
+
+147. Kalmar FF vs AIK
+   Kick-off: Sun 29 Nov 16:00 SAST
+   Competition: Sweden · Allsvenskan
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 76.3%
+   Sportybet decimal odds: 1.18
+   Data quality: High
+   Other model probabilities: O1.5=0.763; O2.5=0.514; BTTS=0.534
+
+148. Malmo FF vs Brommapojkarna
+   Kick-off: Sun 29 Nov 16:00 SAST
+   Competition: Sweden · Allsvenskan
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 72.0%
+   Sportybet decimal odds: 1.16
+   Data quality: High
+   Other model probabilities: O1.5=0.72; O2.5=0.457; BTTS=0.503
+
+149. Brighton vs Newcastle
+   Kick-off: Sun 29 Nov 16:05 SAST
+   Competition: England · Premier League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 83.8%
+   Sportybet decimal odds: 1.18
+   Data quality: High
+   Other model probabilities: O1.5=0.838; O2.5=0.629; BTTS=0.473
+
+150. Crystal Palace vs Hull
+   Kick-off: Sun 29 Nov 16:05 SAST
+   Competition: England · Premier League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 78.0%
+   Sportybet decimal odds: 1.26
+   Data quality: High
+   Other model probabilities: O1.5=0.78; O2.5=0.539; BTTS=0.557
+
+151. Fulham vs Bournemouth
+   Kick-off: Sun 29 Nov 16:05 SAST
+   Competition: England · Premier League
+   Selection: Home team over 3.5 corners [CHO35]
+   Model probability: 74.0%
+   Sportybet decimal odds: 1.33
+   Data quality: High
+   Other model probabilities: O1.5=0.732; O2.5=0.473; BTTS=0.528
+
+152. Freiburg vs RB Leipzig
+   Kick-off: Sun 29 Nov 16:30 SAST
+   Competition: Germany · Bundesliga
+   Selection: Home team over 3.5 corners [CHO35]
+   Model probability: 70.8%
+   Sportybet decimal odds: 1.38
+   Data quality: High
+   Other model probabilities: O1.5=0.863; O2.5=0.669; BTTS=0.673
+
+153. Resovia vs Znicz Pruszkow
+   Kick-off: Sun 29 Nov 16:30 SAST
+   Competition: Poland · II Liga
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 71.2%
+   Sportybet decimal odds: 1.17
+   Data quality: High
+   Other model probabilities: O1.5=0.712; O2.5=0.447; BTTS=0.475
+
+154. Novi Pazar vs FK Crvena Zvezda
+   Kick-off: Sun 29 Nov 16:30 SAST
+   Competition: Serbia · Super Liga
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 75.6%
+   Sportybet decimal odds: 1.18
+   Data quality: High
+   Other model probabilities: O1.5=0.756; O2.5=0.505; BTTS=0.509
+
+155. Skalica vs Zemplin Michalovce
+   Kick-off: Sun 29 Nov 16:30 SAST
+   Competition: Slovakia · Super Liga
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 75.2%
+   Sportybet decimal odds: 1.26
+   Data quality: High
+   Other model probabilities: O1.5=0.752; O2.5=0.5; BTTS=0.55
+
+156. Pyunik vs Ararat Yerevan
+   Kick-off: Sun 29 Nov 17:00 SAST
+   Competition: Armenia · Premier League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 84.4%
+   Sportybet decimal odds: 1.19
+   Data quality: High
+   Other model probabilities: O1.5=0.844; O2.5=0.64; BTTS=0.401
+
+157. Virton vs FCV Dender EH
+   Kick-off: Sun 29 Nov 17:00 SAST
+   Competition: Belgium · Challenger Pro League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 76.4%
+   Sportybet decimal odds: 1.18
+   Data quality: High
+   Other model probabilities: O1.5=0.764; O2.5=0.515; BTTS=0.561
+
+158. Antwerp vs Anderlecht
+   Kick-off: Sun 29 Nov 17:00 SAST
+   Competition: Belgium · Pro League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 78.9%
+   Sportybet decimal odds: 1.20
+   Data quality: High
+   Other model probabilities: O1.5=0.789; O2.5=0.551; BTTS=0.588
+
+159. FC Copenhagen vs FC Midtjylland
+   Kick-off: Sun 29 Nov 17:00 SAST
+   Competition: Denmark · Superliga
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 79.4%
+   Sportybet decimal odds: 1.24
+   Data quality: High
+   Other model probabilities: O1.5=0.794; O2.5=0.558; BTTS=0.595
+
+160. Gjilani vs Drita
+   Kick-off: Sun 29 Nov 17:00 SAST
+   Competition: Kosovo · Superleague
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 74.2%
+   Sportybet decimal odds: 1.30
+   Data quality: High
+   Other model probabilities: O1.5=0.742; O2.5=0.485; BTTS=0.538
+
+161. AS Jeunesse Esch vs F91 Dudelange
+   Kick-off: Sun 29 Nov 17:00 SAST
+   Competition: Luxembourg · National Division
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 84.4%
+   Sportybet decimal odds: 1.17
+   Data quality: High
+   Other model probabilities: O1.5=0.844; O2.5=0.637; BTTS=0.649
+
+162. Atert Bissen vs FC Differdange 03
+   Kick-off: Sun 29 Nov 17:00 SAST
+   Competition: Luxembourg · National Division
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 88.4%
+   Sportybet decimal odds: 1.16
+   Data quality: High
+   Other model probabilities: O1.5=0.884; O2.5=0.708; BTTS=0.709
+
+163. US Mondorf les Bains vs FC Etzella Ettelbruck
+   Kick-off: Sun 29 Nov 17:00 SAST
+   Competition: Luxembourg · National Division
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 85.6%
+   Sportybet decimal odds: 1.16
+   Data quality: High
+   Other model probabilities: O1.5=0.856; O2.5=0.658; BTTS=0.574
+
+164. US Rumelange vs Un Kaerjeng 97
+   Kick-off: Sun 29 Nov 17:00 SAST
+   Competition: Luxembourg · National Division
+   Selection: Match total over 2.5 goals [O25]
+   Model probability: 78.3%
+   Sportybet decimal odds: 1.23
+   Data quality: High
+   Other model probabilities: O1.5=0.922; O2.5=0.783; BTTS=0.738
+
+165. Una Strassen vs Swift Hesperange
+   Kick-off: Sun 29 Nov 17:00 SAST
+   Competition: Luxembourg · National Division
+   Selection: Match total over 2.5 goals [O25]
+   Model probability: 85.5%
+   Sportybet decimal odds: 1.18
+   Data quality: High
+   Other model probabilities: O1.5=0.952; O2.5=0.855; BTTS=0.243
+
+166. Nasarawa United vs Sporting Lagos
+   Kick-off: Sun 29 Nov 17:00 SAST
+   Competition: Nigeria · NPFL
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 72.9%
+   Sportybet decimal odds: 1.30
+   Data quality: High
+   Other model probabilities: O1.5=0.729; O2.5=0.47; BTTS=0.456
+
+167. SC Vianense vs AD Fafe
+   Kick-off: Sun 29 Nov 17:00 SAST
+   Competition: Portugal · Liga 3: Group A
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 75.6%
+   Sportybet decimal odds: 1.32
+   Data quality: Medium
+   Other model probabilities: O1.5=0.756; O2.5=0.505; BTTS=0.552
+
+168. Sao Joao Ver vs Leca
+   Kick-off: Sun 29 Nov 17:00 SAST
+   Competition: Portugal · Liga 3: Group A
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 71.2%
+   Sportybet decimal odds: 1.31
+   Data quality: Medium
+   Other model probabilities: O1.5=0.712; O2.5=0.447; BTTS=0.495
+
+169. Vitoria de Guimaraes B vs Paredes
+   Kick-off: Sun 29 Nov 17:00 SAST
+   Competition: Portugal · Liga 3: Group A
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 77.1%
+   Sportybet decimal odds: 1.23
+   Data quality: High
+   Other model probabilities: O1.5=0.771; O2.5=0.525; BTTS=0.557
+
+170. Caldas vs CF Os Belenenses
+   Kick-off: Sun 29 Nov 17:00 SAST
+   Competition: Portugal · Liga 3: Group B
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 75.2%
+   Sportybet decimal odds: 1.30
+   Data quality: High
+   Other model probabilities: O1.5=0.752; O2.5=0.499; BTTS=0.514
+
+171. Vitoria de Sernache vs Mafra
+   Kick-off: Sun 29 Nov 17:00 SAST
+   Competition: Portugal · Liga 3: Group B
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 76.0%
+   Sportybet decimal odds: 1.29
+   Data quality: Medium
+   Other model probabilities: O1.5=0.76; O2.5=0.51; BTTS=0.542
+
+172. Hearts vs Celtic
+   Kick-off: Sun 29 Nov 17:00 SAST
+   Competition: Scotland · Premiership
+   Selection: Away team over 3.5 corners [CAO35]
+   Model probability: 74.1%
+   Sportybet decimal odds: 1.20
+   Data quality: High
+   Other model probabilities: O1.5=0.845; O2.5=0.638; BTTS=0.646
+
+173. Gimnastic vs CD Teruel
+   Kick-off: Sun 29 Nov 17:00 SAST
+   Competition: Spain · Primera Division RFEF: Group 2
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 73.1%
+   Sportybet decimal odds: 1.37
+   Data quality: High
+   Other model probabilities: O1.5=0.731; O2.5=0.472; BTTS=0.429
+
+174. Wehen Wiesbaden vs Meppen
+   Kick-off: Sun 29 Nov 17:30 SAST
+   Competition: Germany · 3. Liga
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 79.5%
+   Sportybet decimal odds: 1.17
+   Data quality: High
+   Other model probabilities: O1.5=0.795; O2.5=0.56; BTTS=0.585
+
+175. OFI Crete vs Levadeiakos
+   Kick-off: Sun 29 Nov 17:30 SAST
+   Competition: Greece · Super League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 73.9%
+   Sportybet decimal odds: 1.38
+   Data quality: High
+   Other model probabilities: O1.5=0.739; O2.5=0.483; BTTS=0.471
+
+176. Thun vs St. Gallen
+   Kick-off: Sun 29 Nov 17:30 SAST
+   Competition: Switzerland · Super League
+   Selection: Match total over 2.5 goals [O25]
+   Model probability: 71.2%
+   Sportybet decimal odds: 1.39
+   Data quality: High
+   Other model probabilities: O1.5=0.887; O2.5=0.712; BTTS=0.699
+
+177. Roda JC Kerkrade vs De Graafschap
+   Kick-off: Sun 29 Nov 17:45 SAST
+   Competition: Netherlands · Eerste Divisie
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 80.3%
+   Sportybet decimal odds: 1.18
+   Data quality: High
+   Other model probabilities: O1.5=0.803; O2.5=0.572; BTTS=0.604
+
+178. Zwolle vs AZ Alkmaar
+   Kick-off: Sun 29 Nov 17:45 SAST
+   Competition: Netherlands · Eredivisie
+   Selection: Match total over 8.5 corners [CO85]
+   Model probability: 70.9%
+   Sportybet decimal odds: 1.36
+   Data quality: High
+   Other model probabilities: O1.5=0.867; O2.5=0.677; BTTS=0.64
+
+179. NK Karlovac 1919 vs NK Kustosija
+   Kick-off: Sun 29 Nov 18:00 SAST
+   Competition: Croatia · Prva NL
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 77.9%
+   Sportybet decimal odds: 1.30
+   Data quality: High
+   Other model probabilities: O1.5=0.779; O2.5=0.537; BTTS=0.538
+
+180. Brann vs Kristiansund BK
+   Kick-off: Sun 29 Nov 18:00 SAST
+   Competition: Norway · Eliteserien
+   Selection: Match total over 2.5 goals [O25]
+   Model probability: 78.2%
+   Sportybet decimal odds: 1.37
+   Data quality: High
+   Other model probabilities: O1.5=0.921; O2.5=0.782; BTTS=0.75
+
+181. IK Start vs Sarpsborg 08
+   Kick-off: Sun 29 Nov 18:00 SAST
+   Competition: Norway · Eliteserien
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 81.7%
+   Sportybet decimal odds: 1.17
+   Data quality: High
+   Other model probabilities: O1.5=0.817; O2.5=0.594; BTTS=0.618
+
+182. Sandefjord vs Tromsoe
+   Kick-off: Sun 29 Nov 18:00 SAST
+   Competition: Norway · Eliteserien
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 85.1%
+   Sportybet decimal odds: 1.19
+   Data quality: High
+   Other model probabilities: O1.5=0.851; O2.5=0.648; BTTS=0.652
+
+183. Puszcza Niepolomice vs Stal Mielec
+   Kick-off: Sun 29 Nov 18:00 SAST
+   Competition: Poland · I Liga
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 75.7%
+   Sportybet decimal odds: 1.26
+   Data quality: High
+   Other model probabilities: O1.5=0.757; O2.5=0.506; BTTS=0.522
+
+184. Santarem vs Sporting Covilha
+   Kick-off: Sun 29 Nov 18:00 SAST
+   Competition: Portugal · Liga 3: Group B
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 71.1%
+   Sportybet decimal odds: 1.34
+   Data quality: High
+   Other model probabilities: O1.5=0.711; O2.5=0.447; BTTS=0.461
+
+185. Zeleznicar Pancevo vs OFK Beograd
+   Kick-off: Sun 29 Nov 18:00 SAST
+   Competition: Serbia · Super Liga
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 82.7%
+   Sportybet decimal odds: 1.23
+   Data quality: High
+   Other model probabilities: O1.5=0.827; O2.5=0.611; BTTS=0.434
+
+186. Sekhukhune United vs Siwelele F.C.
+   Kick-off: Sun 29 Nov 18:00 SAST
+   Competition: South Africa · Premiership
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 72.5%
+   Sportybet decimal odds: 1.44
+   Data quality: High
+   Other model probabilities: O1.5=0.725; O2.5=0.464; BTTS=0.477
+
+187. Fenerbahce vs Erzurumspor
+   Kick-off: Sun 29 Nov 18:00 SAST
+   Competition: Turkey · Süper Lig
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 83.7%
+   Sportybet decimal odds: 1.18
+   Data quality: High
+   Other model probabilities: O1.5=0.837; O2.5=0.627; BTTS=0.518
+
+188. Keciorengucu vs Kayserispor
+   Kick-off: Sun 29 Nov 18:00 SAST
+   Competition: Turkiye · 1st Lig
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 80.7%
+   Sportybet decimal odds: 1.17
+   Data quality: High
+   Other model probabilities: O1.5=0.807; O2.5=0.578; BTTS=0.606
+
+189. Karpaty vs Polissya Zhytomyr
+   Kick-off: Sun 29 Nov 18:00 SAST
+   Competition: Ukraine · Premier League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 70.5%
+   Sportybet decimal odds: 1.33
+   Data quality: High
+   Other model probabilities: O1.5=0.705; O2.5=0.438; BTTS=0.501
+
+190. Sampdoria vs Cremonese
+   Kick-off: Sun 29 Nov 18:15 SAST
+   Competition: Italy · Serie B
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 71.7%
+   Sportybet decimal odds: 1.36
+   Data quality: High
+   Other model probabilities: O1.5=0.717; O2.5=0.454; BTTS=0.511
+
+191. Arsenal vs Man City
+   Kick-off: Sun 29 Nov 18:30 SAST
+   Competition: England · Premier League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 73.8%
+   Sportybet decimal odds: 1.21
+   Data quality: High
+   Other model probabilities: O1.5=0.738; O2.5=0.482; BTTS=0.48
+
+192. Hoffenheim vs Augsburg
+   Kick-off: Sun 29 Nov 18:30 SAST
+   Competition: Germany · Bundesliga
+   Selection: Match total over 2.5 goals [O25]
+   Model probability: 70.3%
+   Sportybet decimal odds: 1.33
+   Data quality: High
+   Other model probabilities: O1.5=0.882; O2.5=0.703; BTTS=0.698
+
+193. Naft Maysan vs Al Shorta
+   Kick-off: Sun 29 Nov 18:30 SAST
+   Competition: Iraq · Iraq Stars League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 70.2%
+   Sportybet decimal odds: 1.29
+   Data quality: High
+   Other model probabilities: O1.5=0.702; O2.5=0.436; BTTS=0.431
+
+194. AlbinoLeffe vs Treviso
+   Kick-off: Sun 29 Nov 18:30 SAST
+   Competition: Italy · Serie C: Group A
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 72.5%
+   Sportybet decimal odds: 1.35
+   Data quality: High
+   Other model probabilities: O1.5=0.725; O2.5=0.464; BTTS=0.521
+
+195. Renate vs Folgore Caratese
+   Kick-off: Sun 29 Nov 18:30 SAST
+   Competition: Italy · Serie C: Group A
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 76.6%
+   Sportybet decimal odds: 1.28
+   Data quality: High
+   Other model probabilities: O1.5=0.766; O2.5=0.519; BTTS=0.554
+
+196. Vis Pesaro vs Sambenedettese
+   Kick-off: Sun 29 Nov 18:30 SAST
+   Competition: Italy · Serie C: Group B
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 83.9%
+   Sportybet decimal odds: 1.22
+   Data quality: High
+   Other model probabilities: O1.5=0.839; O2.5=0.628; BTTS=0.647
+
+197. Bari vs Savoia
+   Kick-off: Sun 29 Nov 18:30 SAST
+   Competition: Italy · Serie C: Group C
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 75.5%
+   Sportybet decimal odds: 1.30
+   Data quality: High
+   Other model probabilities: O1.5=0.755; O2.5=0.503; BTTS=0.528
+
+198. Crotone vs AZ Picerno ASD
+   Kick-off: Sun 29 Nov 18:30 SAST
+   Competition: Italy · Serie C: Group C
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 77.7%
+   Sportybet decimal odds: 1.26
+   Data quality: High
+   Other model probabilities: O1.5=0.777; O2.5=0.533; BTTS=0.563
+
+199. Marsaxlokk FC vs Sliema Wanderers
+   Kick-off: Sun 29 Nov 18:30 SAST
+   Competition: Malta · Malta Premier: Closing Championship Group
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 74.8%
+   Sportybet decimal odds: 1.30
+   Data quality: High
+   Other model probabilities: O1.5=0.748; O2.5=0.493; BTTS=0.539
+
+200. Koper vs NK Celje
+   Kick-off: Sun 29 Nov 18:30 SAST
+   Competition: Slovenia · Prva Liga
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 72.3%
+   Sportybet decimal odds: 1.20
+   Data quality: High
+   Other model probabilities: O1.5=0.723; O2.5=0.461; BTTS=0.48
+
+201. Al Nasr vs Al-Jahra
+   Kick-off: Sun 29 Nov 18:40 SAST
+   Competition: Kuwait · Premier League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 79.3%
+   Sportybet decimal odds: 1.25
+   Data quality: High
+   Other model probabilities: O1.5=0.793; O2.5=0.557; BTTS=0.581
+
+202. Hajduk Split vs Rudes
+   Kick-off: Sun 29 Nov 19:00 SAST
+   Competition: Croatia · HNL
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 75.8%
+   Sportybet decimal odds: 1.18
+   Data quality: High
+   Other model probabilities: O1.5=0.758; O2.5=0.508; BTTS=0.504
+
+203. Pafos FC vs Aris Limassol
+   Kick-off: Sun 29 Nov 19:00 SAST
+   Competition: Cyprus · 1st Division
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 79.6%
+   Sportybet decimal odds: 1.23
+   Data quality: High
+   Other model probabilities: O1.5=0.796; O2.5=0.561; BTTS=0.596
+
+204. FC Zlin vs Sparta Prague
+   Kick-off: Sun 29 Nov 19:00 SAST
+   Competition: Czech Republic · 1st League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 74.1%
+   Sportybet decimal odds: 1.23
+   Data quality: High
+   Other model probabilities: O1.5=0.741; O2.5=0.485; BTTS=0.496
+
+205. Silkeborg vs AGF
+   Kick-off: Sun 29 Nov 19:00 SAST
+   Competition: Denmark · Superliga
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 78.8%
+   Sportybet decimal odds: 1.19
+   Data quality: High
+   Other model probabilities: O1.5=0.788; O2.5=0.549; BTTS=0.575
+
+206. Roma vs Monza
+   Kick-off: Sun 29 Nov 19:00 SAST
+   Competition: Italy · Serie A
+   Selection: Home win [H]
+   Model probability: 73.9%
+   Sportybet decimal odds: 1.21
+   Data quality: High
+   Other model probabilities: O1.5=0.878; O2.5=0.697; BTTS=0.567
+
+207. Spartak Trnava vs Trencin
+   Kick-off: Sun 29 Nov 19:00 SAST
+   Competition: Slovakia · Super Liga
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 79.5%
+   Sportybet decimal odds: 1.18
+   Data quality: High
+   Other model probabilities: O1.5=0.795; O2.5=0.561; BTTS=0.561
+
+208. Real Aviles Industrial vs Mirandes
+   Kick-off: Sun 29 Nov 19:15 SAST
+   Competition: Spain · Primera Division RFEF: Group 1
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 80.1%
+   Sportybet decimal odds: 1.22
+   Data quality: High
+   Other model probabilities: O1.5=0.801; O2.5=0.568; BTTS=0.587
+
+209. KF Egnatia vs AF Elbasani
+   Kick-off: Sun 29 Nov 19:30 SAST
+   Competition: Albania · Kategoria Superiore
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 73.0%
+   Sportybet decimal odds: 1.25
+   Data quality: High
+   Other model probabilities: O1.5=0.73; O2.5=0.471; BTTS=0.502
+
+210. Standard vs Club Brugge
+   Kick-off: Sun 29 Nov 19:30 SAST
+   Competition: Belgium · Pro League
+   Selection: Match total over 8.5 corners [CO85]
+   Model probability: 73.8%
+   Sportybet decimal odds: 1.32
+   Data quality: High
+   Other model probabilities: O1.5=0.817; O2.5=0.594; BTTS=0.581
+
+211. Celta vs Villarreal
+   Kick-off: Sun 29 Nov 19:30 SAST
+   Competition: Spain · La Liga
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 75.6%
+   Sportybet decimal odds: 1.26
+   Data quality: High
+   Other model probabilities: O1.5=0.756; O2.5=0.505; BTTS=0.554
+
+212. Cadiz vs Cordoba
+   Kick-off: Sun 29 Nov 19:30 SAST
+   Competition: Spain · Segunda División
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 79.9%
+   Sportybet decimal odds: 1.16
+   Data quality: High
+   Other model probabilities: O1.5=0.799; O2.5=0.566; BTTS=0.592
+
+213. Gil Vicente vs Estoril
+   Kick-off: Sun 29 Nov 20:00 SAST
+   Competition: Portugal · Primeira Liga
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 70.9%
+   Sportybet decimal odds: 1.32
+   Data quality: High
+   Other model probabilities: O1.5=0.709; O2.5=0.445; BTTS=0.403
+
+214. FC Rapid 1923 vs Botosani
+   Kick-off: Sun 29 Nov 20:00 SAST
+   Competition: Romania · Liga 1
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 80.9%
+   Sportybet decimal odds: 1.19
+   Data quality: High
+   Other model probabilities: O1.5=0.809; O2.5=0.583; BTTS=0.527
+
+215. Viking vs Vaalerenga
+   Kick-off: Sun 29 Nov 20:15 SAST
+   Competition: Norway · Eliteserien
+   Selection: Match total over 2.5 goals [O25]
+   Model probability: 71.6%
+   Sportybet decimal odds: 1.26
+   Data quality: High
+   Other model probabilities: O1.5=0.888; O2.5=0.716; BTTS=0.663
+
+216. Ingolstadt vs Jahn Regensburg
+   Kick-off: Sun 29 Nov 20:30 SAST
+   Competition: Germany · 3. Liga
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 83.7%
+   Sportybet decimal odds: 1.17
+   Data quality: High
+   Other model probabilities: O1.5=0.837; O2.5=0.624; BTTS=0.645
+
+217. Arezzo vs Pisa
+   Kick-off: Sun 29 Nov 20:30 SAST
+   Competition: Italy · Serie B
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 75.5%
+   Sportybet decimal odds: 1.29
+   Data quality: High
+   Other model probabilities: O1.5=0.755; O2.5=0.503; BTTS=0.528
+
+218. Coritiba vs Flamengo
+   Kick-off: Sun 29 Nov 21:00 SAST
+   Competition: Brazil · Serie A
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 77.8%
+   Sportybet decimal odds: 1.23
+   Data quality: High
+   Other model probabilities: O1.5=0.778; O2.5=0.536; BTTS=0.503
+
+219. Vitoria vs Santos FC
+   Kick-off: Sun 29 Nov 21:00 SAST
+   Competition: Brazil · Serie A
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 76.5%
+   Sportybet decimal odds: 1.27
+   Data quality: High
+   Other model probabilities: O1.5=0.765; O2.5=0.517; BTTS=0.563
+
+220. AEK vs PAOK
+   Kick-off: Sun 29 Nov 21:00 SAST
+   Competition: Greece · Super League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 79.8%
+   Sportybet decimal odds: 1.23
+   Data quality: High
+   Other model probabilities: O1.5=0.798; O2.5=0.566; BTTS=0.49
+
+221. Nijmegen vs Twente
+   Kick-off: Sun 29 Nov 21:00 SAST
+   Competition: Netherlands · Eredivisie
+   Selection: Match total over 2.5 goals [O25]
+   Model probability: 74.7%
+   Sportybet decimal odds: 1.38
+   Data quality: High
+   Other model probabilities: O1.5=0.904; O2.5=0.747; BTTS=0.646
+
+222. Lyon vs Monaco
+   Kick-off: Sun 29 Nov 21:45 SAST
+   Competition: France · Ligue 1
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 77.9%
+   Sportybet decimal odds: 1.32
+   Data quality: High
+   Other model probabilities: O1.5=0.779; O2.5=0.537; BTTS=0.551
+
+223. Como vs Juventus
+   Kick-off: Sun 29 Nov 21:45 SAST
+   Competition: Italy · Serie A
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 73.7%
+   Sportybet decimal odds: 1.27
+   Data quality: High
+   Other model probabilities: O1.5=0.737; O2.5=0.479; BTTS=0.509
+
+224. Rosario Central vs Barracas Central
+   Kick-off: Sun 29 Nov 22:00 SAST
+   Competition: Argentina · Liga Profesional: Clausura Playoff
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 77.9%
+   Sportybet decimal odds: 1.39
+   Data quality: High
+   Other model probabilities: O1.5=0.779; O2.5=0.538; BTTS=0.524
+
+225. Dunbeholden vs Racing United
+   Kick-off: Sun 29 Nov 22:00 SAST
+   Competition: Jamaica · Premier League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 73.3%
+   Sportybet decimal odds: 1.29
+   Data quality: High
+   Other model probabilities: O1.5=0.733; O2.5=0.474; BTTS=0.51
+
+226. Sport Huancayo vs Universitario de Deportes
+   Kick-off: Sun 29 Nov 22:00 SAST
+   Competition: Peru · Liga 1: Final Stage
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 85.9%
+   Sportybet decimal odds: 1.22
+   Data quality: High
+   Other model probabilities: O1.5=0.859; O2.5=0.662; BTTS=0.655
+
+227. Sociedad vs Sevilla
+   Kick-off: Sun 29 Nov 22:00 SAST
+   Competition: Spain · La Liga
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 81.6%
+   Sportybet decimal odds: 1.26
+   Data quality: High
+   Other model probabilities: O1.5=0.816; O2.5=0.591; BTTS=0.61
+
+228. Almeria vs Sp Gijon
+   Kick-off: Sun 29 Nov 22:00 SAST
+   Competition: Spain · Segunda División
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 79.6%
+   Sportybet decimal odds: 1.23
+   Data quality: High
+   Other model probabilities: O1.5=0.796; O2.5=0.562; BTTS=0.529
+
+229. Porto vs Sp Lisbon
+   Kick-off: Sun 29 Nov 22:30 SAST
+   Competition: Portugal · Primeira Liga
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 75.2%
+   Sportybet decimal odds: 1.27
+   Data quality: High
+   Other model probabilities: O1.5=0.752; O2.5=0.5; BTTS=0.528
+
+230. Deportes Concepcion vs Universidad de Chile
+   Kick-off: Sun 29 Nov 23:00 SAST
+   Competition: Chile · Primera División
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 70.1%
+   Sportybet decimal odds: 1.26
+   Data quality: High
+   Other model probabilities: O1.5=0.701; O2.5=0.434; BTTS=0.498
+
+231. Universidad Catolica vs Huachipato
+   Kick-off: Sun 29 Nov 23:00 SAST
+   Competition: Chile · Primera División
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 71.6%
+   Sportybet decimal odds: 1.18
+   Data quality: High
+   Other model probabilities: O1.5=0.716; O2.5=0.452; BTTS=0.476
+
+232. Bolivar vs Always Ready
+   Kick-off: Sun 29 Nov 23:15 SAST
+   Competition: Bolivia · Primera Division
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 79.1%
+   Sportybet decimal odds: 1.17
+   Data quality: High
+   Other model probabilities: O1.5=0.791; O2.5=0.554; BTTS=0.592
+
+233. Internacional vs RB Bragantino
+   Kick-off: Sun 29 Nov 23:30 SAST
+   Competition: Brazil · Serie A
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 76.3%
+   Sportybet decimal odds: 1.24
+   Data quality: High
+   Other model probabilities: O1.5=0.763; O2.5=0.514; BTTS=0.556
 
 AI ANALYSIS INSTRUCTIONS
 Independently research each listed match. Do not copy the scanner market automatically.
