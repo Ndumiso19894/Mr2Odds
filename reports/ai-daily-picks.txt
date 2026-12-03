@@ -1,8 +1,8 @@
 MR2ODDS — LATEST PICKS EXPORT
-Generated from scan: 2026-12-03 06:41 SAST
-Export created: 2026-12-03 06:51 SAST
-Upcoming fixtures in latest feed: 60
-Total fixtures in feed: 63
+Generated from scan: 2026-12-03 18:46 SAST
+Export created: 2026-12-03 19:15 SAST
+Upcoming fixtures in latest feed: 100
+Total fixtures in feed: 120
 Model signals status: disabled
 Recent-form module: enabled
 
@@ -15,14 +15,131 @@ IMPORTANT DATA LIMITATIONS
 
 UPCOMING PRICED SHORTLIST
 
-1. Tottenham vs Fulham
-   Kick-off: Thu 03 Dec 22:00 SAST
-   Competition: England · Premier League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 70.0%
-   Sportybet decimal odds: 1.29
+1. Al Hilal vs Al Diriyah
+   Kick-off: Thu 03 Dec 19:30 SAST
+   Competition: Saudi Arabia · Saudi Professional League
+   Selection: Home win [H]
+   Model probability: 72.9%
+   Sportybet decimal odds: 1.21
    Data quality: High
-   Other model probabilities: O1.5=0.7; O2.5=0.433; BTTS=0.478
+   Other model probabilities: O1.5=0.824; O2.5=0.606; BTTS=0.487
+
+2. Varbergs BoIS FC vs Oergryte
+   Kick-off: Thu 03 Dec 20:00 SAST
+   Competition: Sweden · Allsvenskan: Qualification 2026
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 84.0%
+   Sportybet decimal odds: 1.28
+   Data quality: High
+   Other model probabilities: O1.5=0.84; O2.5=0.631; BTTS=0.589
+
+3. Monterrey vs CD Guadalajara
+   Kick-off: Fri 04 Dec 05:00 SAST
+   Competition: Mexico · Liga MX: Apertura: Play-off
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 73.7%
+   Sportybet decimal odds: 1.36
+   Data quality: High
+   Other model probabilities: O1.5=0.737; O2.5=0.479; BTTS=0.534
+
+4. Bali United vs PSM Makassar
+   Kick-off: Fri 04 Dec 10:30 SAST
+   Competition: Indonesia · Super League
+   Selection: Home win [H]
+   Model probability: 80.9%
+   Sportybet decimal odds: 1.38
+   Data quality: High
+   Other model probabilities: O1.5=0.861; O2.5=0.669; BTTS=0.46
+
+5. FC Tokyo vs Kawasaki Frontale
+   Kick-off: Fri 04 Dec 11:30 SAST
+   Competition: Japan · J1 League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 80.9%
+   Sportybet decimal odds: 1.18
+   Data quality: High
+   Other model probabilities: O1.5=0.809; O2.5=0.582; BTTS=0.507
+
+6. Odisha FC vs Bengaluru FC
+   Kick-off: Fri 04 Dec 13:30 SAST
+   Competition: India · Super League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 77.4%
+   Sportybet decimal odds: 1.24
+   Data quality: High
+   Other model probabilities: O1.5=0.774; O2.5=0.53; BTTS=0.532
+
+7. Bhayangkara FC vs Persija Jakarta
+   Kick-off: Fri 04 Dec 14:00 SAST
+   Competition: Indonesia · Super League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 74.2%
+   Sportybet decimal odds: 1.23
+   Data quality: High
+   Other model probabilities: O1.5=0.742; O2.5=0.486; BTTS=0.534
+
+8. Al Tersana vs El Entag El Harby
+   Kick-off: Fri 04 Dec 14:30 SAST
+   Competition: Egypt · 2. Division A
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 72.3%
+   Sportybet decimal odds: 1.40
+   Data quality: High
+   Other model probabilities: O1.5=0.723; O2.5=0.462; BTTS=0.514
+
+9. NEOM SC vs Al Kholood
+   Kick-off: Fri 04 Dec 14:40 SAST
+   Competition: Saudi Arabia · Saudi Professional League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 81.3%
+   Sportybet decimal odds: 1.23
+   Data quality: High
+   Other model probabilities: O1.5=0.813; O2.5=0.588; BTTS=0.579
+
+10. Al Khaleej vs Al Ittihad
+   Kick-off: Fri 04 Dec 14:55 SAST
+   Competition: Saudi Arabia · Saudi Professional League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 84.5%
+   Sportybet decimal odds: 1.17
+   Data quality: High
+   Other model probabilities: O1.5=0.845; O2.5=0.638; BTTS=0.635
+
+11. East Bengal Club vs Punjab FC
+   Kick-off: Fri 04 Dec 16:00 SAST
+   Competition: India · Super League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 80.1%
+   Sportybet decimal odds: 1.18
+   Data quality: High
+   Other model probabilities: O1.5=0.801; O2.5=0.569; BTTS=0.596
+
+12. Al Ahli vs Al Faisaly
+   Kick-off: Fri 04 Dec 17:15 SAST
+   Competition: Saudi Arabia · Saudi Professional League
+   Selection: Home win [H]
+   Model probability: 70.1%
+   Sportybet decimal odds: 1.25
+   Data quality: High
+   Other model probabilities: O1.5=0.873; O2.5=0.689; BTTS=0.59
+
+13. Al-Nasr SC vs Shabab Al-Ahli Dubai FC
+   Kick-off: Fri 04 Dec 17:25 SAST
+   Competition: United Arab Emirates · Pro League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 77.8%
+   Sportybet decimal odds: 1.16
+   Data quality: High
+   Other model probabilities: O1.5=0.778; O2.5=0.535; BTTS=0.577
+
+14. Pardubice vs Slavia Prague
+   Kick-off: Fri 04 Dec 18:00 SAST
+   Competition: Czech Republic · 1st League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 77.9%
+   Sportybet decimal odds: 1.21
+   Data quality: High
+   Other model probabilities: O1.5=0.779; O2.5=0.537; BTTS=0.552
 
 AI ANALYSIS INSTRUCTIONS
 Independently research each listed match. Do not copy the scanner market automatically.
