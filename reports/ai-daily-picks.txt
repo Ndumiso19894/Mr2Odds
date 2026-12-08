@@ -1,8 +1,8 @@
 MR2ODDS — LATEST PICKS EXPORT
-Generated from scan: 2026-12-07 18:39 SAST
-Export created: 2026-12-07 18:53 SAST
-Upcoming fixtures in latest feed: 69
-Total fixtures in feed: 81
+Generated from scan: 2026-12-08 05:44 SAST
+Export created: 2026-12-08 06:18 SAST
+Upcoming fixtures in latest feed: 93
+Total fixtures in feed: 94
 Model signals status: disabled
 Recent-form module: enabled
 
@@ -15,223 +15,7 @@ IMPORTANT DATA LIMITATIONS
 
 UPCOMING PRICED SHORTLIST
 
-1. Rijeka vs NK Lokomotiva
-   Kick-off: Mon 07 Dec 19:00 SAST
-   Competition: Croatia · HNL
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 77.6%
-   Sportybet decimal odds: 1.20
-   Data quality: High
-   Other model probabilities: O1.5=0.776; O2.5=0.533; BTTS=0.511
-
-2. Omonia Aradippou vs Aris Limassol
-   Kick-off: Mon 07 Dec 19:00 SAST
-   Competition: Cyprus · 1st Division
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 80.3%
-   Sportybet decimal odds: 1.22
-   Data quality: High
-   Other model probabilities: O1.5=0.803; O2.5=0.572; BTTS=0.553
-
-3. Maccabi Herzliya vs Hapoel Rishon LeZion
-   Kick-off: Mon 07 Dec 19:00 SAST
-   Competition: Israel · Liga Leumit
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 79.2%
-   Sportybet decimal odds: 1.21
-   Data quality: High
-   Other model probabilities: O1.5=0.792; O2.5=0.555; BTTS=0.568
-
-4. Maccabi Kiryat Gat vs Hapoel Kfar Shalem
-   Kick-off: Mon 07 Dec 19:00 SAST
-   Competition: Israel · Liga Leumit
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 84.0%
-   Sportybet decimal odds: 1.16
-   Data quality: High
-   Other model probabilities: O1.5=0.84; O2.5=0.632; BTTS=0.553
-
-5. Napredak vs Javor
-   Kick-off: Mon 07 Dec 19:00 SAST
-   Competition: Serbia · Prva Liga
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 71.9%
-   Sportybet decimal odds: 1.27
-   Data quality: High
-   Other model probabilities: O1.5=0.719; O2.5=0.456; BTTS=0.512
-
-6. Esenler Erokspor vs Pendikspor
-   Kick-off: Mon 07 Dec 19:00 SAST
-   Competition: Turkiye · 1st Lig
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 80.7%
-   Sportybet decimal odds: 1.21
-   Data quality: High
-   Other model probabilities: O1.5=0.807; O2.5=0.578; BTTS=0.555
-
-7. Fatih Karagumruk vs Van Spor Kulubu
-   Kick-off: Mon 07 Dec 19:00 SAST
-   Competition: Turkiye · 1st Lig
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 70.4%
-   Sportybet decimal odds: 1.31
-   Data quality: High
-   Other model probabilities: O1.5=0.704; O2.5=0.438; BTTS=0.492
-
-8. Mirandes vs CD Extremadura 1924
-   Kick-off: Mon 07 Dec 19:15 SAST
-   Competition: Spain · Primera Division RFEF: Group 1
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 78.5%
-   Sportybet decimal odds: 1.21
-   Data quality: High
-   Other model probabilities: O1.5=0.785; O2.5=0.545; BTTS=0.585
-
-9. Venezia vs Sassuolo
-   Kick-off: Mon 07 Dec 19:30 SAST
-   Competition: Italy · Serie A
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 76.0%
-   Sportybet decimal odds: 1.27
-   Data quality: High
-   Other model probabilities: O1.5=0.76; O2.5=0.51; BTTS=0.548
-
-10. Anorthosis vs AEK Larnaca
-   Kick-off: Mon 07 Dec 20:00 SAST
-   Competition: Cyprus · 1st Division
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 76.5%
-   Sportybet decimal odds: 1.32
-   Data quality: High
-   Other model probabilities: O1.5=0.765; O2.5=0.517; BTTS=0.532
-
-11. Wisla Plock vs Slask Wroclaw
-   Kick-off: Mon 07 Dec 20:00 SAST
-   Competition: Poland · Ekstraklasa
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 79.9%
-   Sportybet decimal odds: 1.25
-   Data quality: High
-   Other model probabilities: O1.5=0.799; O2.5=0.566; BTTS=0.601
-
-12. Uniao de Leiria vs Chaves
-   Kick-off: Mon 07 Dec 20:00 SAST
-   Competition: Portugal · Liga Portugal 2
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 79.1%
-   Sportybet decimal odds: 1.23
-   Data quality: High
-   Other model probabilities: O1.5=0.791; O2.5=0.555; BTTS=0.542
-
-13. Dinamo Bucuresti vs Otelul Galati
-   Kick-off: Mon 07 Dec 20:00 SAST
-   Competition: Romania · Liga 1
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 82.8%
-   Sportybet decimal odds: 1.30
-   Data quality: High
-   Other model probabilities: O1.5=0.828; O2.5=0.612; BTTS=0.518
-
-14. FC Dordrecht vs Vitesse
-   Kick-off: Mon 07 Dec 21:00 SAST
-   Competition: Netherlands · Eerste Divisie
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 79.7%
-   Sportybet decimal odds: 1.30
-   Data quality: High
-   Other model probabilities: O1.5=0.797; O2.5=0.562; BTTS=0.597
-
-15. Jong FC Utrecht vs Almere City FC
-   Kick-off: Mon 07 Dec 21:00 SAST
-   Competition: Netherlands · Eerste Divisie
-   Selection: Match total over 2.5 goals [O25]
-   Model probability: 71.3%
-   Sportybet decimal odds: 1.27
-   Data quality: High
-   Other model probabilities: O1.5=0.887; O2.5=0.713; BTTS=0.704
-
-16. Real Zaragoza vs CDA Aguilas FC
-   Kick-off: Mon 07 Dec 21:30 SAST
-   Competition: Spain · Primera Division RFEF: Group 2
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 77.7%
-   Sportybet decimal odds: 1.26
-   Data quality: High
-   Other model probabilities: O1.5=0.777; O2.5=0.535; BTTS=0.45
-
-17. Chelmsford City vs Hemel Hempstead
-   Kick-off: Mon 07 Dec 21:45 SAST
-   Competition: England · National League: South
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 83.6%
-   Sportybet decimal odds: 1.18
-   Data quality: High
-   Other model probabilities: O1.5=0.836; O2.5=0.625; BTTS=0.542
-
-18. Rodez vs Reims
-   Kick-off: Mon 07 Dec 21:45 SAST
-   Competition: France · Ligue 2
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 79.7%
-   Sportybet decimal odds: 1.17
-   Data quality: High
-   Other model probabilities: O1.5=0.797; O2.5=0.563; BTTS=0.588
-
-19. Fiorentina vs Cagliari
-   Kick-off: Mon 07 Dec 21:45 SAST
-   Competition: Italy · Serie A
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 75.9%
-   Sportybet decimal odds: 1.26
-   Data quality: High
-   Other model probabilities: O1.5=0.759; O2.5=0.508; BTTS=0.552
-
-20. Monopoli vs Giugliano
-   Kick-off: Mon 07 Dec 21:45 SAST
-   Competition: Italy · Serie C: Group C
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 76.1%
-   Sportybet decimal odds: 1.32
-   Data quality: High
-   Other model probabilities: O1.5=0.761; O2.5=0.513; BTTS=0.41
-
-21. Hibernian vs Rangers
-   Kick-off: Mon 07 Dec 22:00 SAST
-   Competition: Scotland · Premiership
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 83.5%
-   Sportybet decimal odds: 1.20
-   Data quality: High
-   Other model probabilities: O1.5=0.835; O2.5=0.624; BTTS=0.535
-
-22. Sevilla vs Malaga
-   Kick-off: Mon 07 Dec 22:00 SAST
-   Competition: Spain · La Liga
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 78.3%
-   Sportybet decimal odds: 1.25
-   Data quality: High
-   Other model probabilities: O1.5=0.783; O2.5=0.542; BTTS=0.551
-
-23. Alverca vs Moreirense
-   Kick-off: Mon 07 Dec 22:15 SAST
-   Competition: Portugal · Primeira Liga
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 73.8%
-   Sportybet decimal odds: 1.40
-   Data quality: High
-   Other model probabilities: O1.5=0.738; O2.5=0.48; BTTS=0.515
-
-24. Racing United vs Cavalier SC
-   Kick-off: Tue 08 Dec 03:00 SAST
-   Competition: Jamaica · Premier League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 77.4%
-   Sportybet decimal odds: 1.19
-   Data quality: High
-   Other model probabilities: O1.5=0.774; O2.5=0.53; BTTS=0.573
-
-25. PSM Makassar vs Persik Kediri
+1. PSM Makassar vs Persik Kediri
    Kick-off: Tue 08 Dec 10:30 SAST
    Competition: Indonesia · Super League
    Selection: Match total over 1.5 goals [O15]
@@ -240,52 +24,43 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.784; O2.5=0.544; BTTS=0.581
 
-26. Dempo SC vs Rajasthan United
+2. Dempo SC vs Rajasthan United
    Kick-off: Tue 08 Dec 12:30 SAST
    Competition: India · Indian Football League
    Selection: Match total over 1.5 goals [O15]
-   Model probability: 80.8%
+   Model probability: 81.0%
    Sportybet decimal odds: 1.25
    Data quality: Medium
-   Other model probabilities: O1.5=0.808; O2.5=0.579; BTTS=0.596
+   Other model probabilities: O1.5=0.81; O2.5=0.583; BTTS=0.598
 
-27. Benevento vs Calcio Padova
+3. Benevento vs Calcio Padova
    Kick-off: Tue 08 Dec 13:30 SAST
    Competition: Italy · Serie B
    Selection: Match total over 1.5 goals [O15]
    Model probability: 77.5%
    Sportybet decimal odds: 1.26
    Data quality: High
-   Other model probabilities: O1.5=0.775; O2.5=0.532; BTTS=0.527
+   Other model probabilities: O1.5=0.775; O2.5=0.532; BTTS=0.528
 
-28. Madura United vs Bali United
-   Kick-off: Tue 08 Dec 14:00 SAST
-   Competition: Indonesia · Super League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 79.5%
-   Sportybet decimal odds: 1.16
-   Data quality: High
-   Other model probabilities: O1.5=0.795; O2.5=0.56; BTTS=0.594
-
-29. OFK Mladost Donja Gorica vs Otrant
+4. OFK Mladost Donja Gorica vs Otrant
    Kick-off: Tue 08 Dec 14:00 SAST
    Competition: Montenegro · 1. CFL
    Selection: Match total over 1.5 goals [O15]
    Model probability: 78.1%
-   Sportybet decimal odds: 1.25
+   Sportybet decimal odds: 1.23
    Data quality: High
-   Other model probabilities: O1.5=0.781; O2.5=0.539; BTTS=0.579
+   Other model probabilities: O1.5=0.781; O2.5=0.54; BTTS=0.579
 
-30. Gokulam FC vs Real Kashmir
+5. Gokulam FC vs Real Kashmir
    Kick-off: Tue 08 Dec 15:00 SAST
    Competition: India · Indian Football League
    Selection: Match total over 1.5 goals [O15]
-   Model probability: 85.4%
+   Model probability: 85.6%
    Sportybet decimal odds: 1.19
    Data quality: Medium
-   Other model probabilities: O1.5=0.854; O2.5=0.654; BTTS=0.655
+   Other model probabilities: O1.5=0.856; O2.5=0.657; BTTS=0.659
 
-31. Carrarese vs Pisa
+6. Carrarese vs Pisa
    Kick-off: Tue 08 Dec 16:00 SAST
    Competition: Italy · Serie B
    Selection: Match total over 1.5 goals [O15]
@@ -294,7 +69,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.702; O2.5=0.435; BTTS=0.481
 
-32. L.R. Vicenza vs Mantova
+7. L.R. Vicenza vs Mantova
    Kick-off: Tue 08 Dec 16:00 SAST
    Competition: Italy · Serie B
    Selection: Match total over 1.5 goals [O15]
@@ -303,25 +78,34 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.782; O2.5=0.54; BTTS=0.572
 
-33. Amarante FC vs AVS Futebol SAD
+8. Amarante FC vs AVS Futebol SAD
    Kick-off: Tue 08 Dec 16:00 SAST
    Competition: Portugal · Liga Portugal 2
    Selection: Match total over 1.5 goals [O15]
-   Model probability: 76.1%
+   Model probability: 76.2%
    Sportybet decimal odds: 1.29
    Data quality: High
-   Other model probabilities: O1.5=0.761; O2.5=0.511; BTTS=0.555
+   Other model probabilities: O1.5=0.762; O2.5=0.513; BTTS=0.556
 
-34. Espanyol B vs Naxara CD
+9. Rivers United FC vs Doma United
+   Kick-off: Tue 08 Dec 17:00 SAST
+   Competition: Nigeria · NPFL
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 70.5%
+   Sportybet decimal odds: 1.38
+   Data quality: High
+   Other model probabilities: O1.5=0.705; O2.5=0.442; BTTS=0.366
+
+10. Espanyol B vs Naxara CD
    Kick-off: Tue 08 Dec 18:00 SAST
    Competition: Spain · Segunda Division RFEF: Group 2
    Selection: Home win [H]
-   Model probability: 70.1%
-   Sportybet decimal odds: 1.21
+   Model probability: 70.2%
+   Sportybet decimal odds: 1.24
    Data quality: High
-   Other model probabilities: O1.5=0.7; O2.5=0.436; BTTS=0.35
+   Other model probabilities: O1.5=0.701; O2.5=0.437; BTTS=0.35
 
-35. Ascoli vs Juve Stabia
+11. Ascoli vs Juve Stabia
    Kick-off: Tue 08 Dec 18:15 SAST
    Competition: Italy · Serie B
    Selection: Match total over 1.5 goals [O15]
@@ -329,6 +113,339 @@ UPCOMING PRICED SHORTLIST
    Sportybet decimal odds: 1.24
    Data quality: High
    Other model probabilities: O1.5=0.771; O2.5=0.526; BTTS=0.524
+
+12. Viking vs Feyenoord
+   Kick-off: Tue 08 Dec 19:45 SAST
+   Competition: Champions League · League Stage
+   Selection: Match total over 2.5 goals [O25]
+   Model probability: 80.5%
+   Sportybet decimal odds: 1.38
+   Data quality: High
+   Other model probabilities: O1.5=0.932; O2.5=0.805; BTTS=0.714
+
+13. Villarreal vs Sabah FK
+   Kick-off: Tue 08 Dec 19:45 SAST
+   Competition: Champions League · League Stage
+   Selection: Match total over 2.5 goals [O25]
+   Model probability: 70.4%
+   Sportybet decimal odds: 1.25
+   Data quality: High
+   Other model probabilities: O1.5=0.882; O2.5=0.704; BTTS=0.702
+
+14. Sampdoria vs Modena
+   Kick-off: Tue 08 Dec 20:30 SAST
+   Competition: Italy · Serie B
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 74.7%
+   Sportybet decimal odds: 1.31
+   Data quality: High
+   Other model probabilities: O1.5=0.747; O2.5=0.492; BTTS=0.515
+
+15. Boreham Wood vs Sutton United
+   Kick-off: Tue 08 Dec 21:00 SAST
+   Competition: England · National League
+   Selection: Home win [H]
+   Model probability: 70.2%
+   Sportybet decimal odds: 1.31
+   Data quality: High
+   Other model probabilities: O1.5=0.856; O2.5=0.658; BTTS=0.56
+
+16. Blackburn Rovers vs Norwich City
+   Kick-off: Tue 08 Dec 21:45 SAST
+   Competition: England · Championship
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 78.4%
+   Sportybet decimal odds: 1.22
+   Data quality: High
+   Other model probabilities: O1.5=0.784; O2.5=0.543; BTTS=0.577
+
+17. Millwall vs Sheffield United
+   Kick-off: Tue 08 Dec 21:45 SAST
+   Competition: England · Championship
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 75.7%
+   Sportybet decimal odds: 1.29
+   Data quality: High
+   Other model probabilities: O1.5=0.757; O2.5=0.506; BTTS=0.55
+
+18. QPR vs Wolves
+   Kick-off: Tue 08 Dec 21:45 SAST
+   Competition: England · Championship
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 73.7%
+   Sportybet decimal odds: 1.27
+   Data quality: High
+   Other model probabilities: O1.5=0.737; O2.5=0.479; BTTS=0.534
+
+19. Swansea City vs Bolton Wanderers
+   Kick-off: Tue 08 Dec 21:45 SAST
+   Competition: England · Championship
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 84.6%
+   Sportybet decimal odds: 1.20
+   Data quality: High
+   Other model probabilities: O1.5=0.846; O2.5=0.641; BTTS=0.631
+
+20. Wrexham vs Charlton Athletic
+   Kick-off: Tue 08 Dec 21:45 SAST
+   Competition: England · Championship
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 74.3%
+   Sportybet decimal odds: 1.32
+   Data quality: High
+   Other model probabilities: O1.5=0.743; O2.5=0.488; BTTS=0.494
+
+21. Aldershot Town vs Altrincham
+   Kick-off: Tue 08 Dec 21:45 SAST
+   Competition: England · National League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 81.8%
+   Sportybet decimal odds: 1.20
+   Data quality: High
+   Other model probabilities: O1.5=0.818; O2.5=0.595; BTTS=0.623
+
+22. Eastleigh vs Hornchurch
+   Kick-off: Tue 08 Dec 21:45 SAST
+   Competition: England · National League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 83.0%
+   Sportybet decimal odds: 1.24
+   Data quality: High
+   Other model probabilities: O1.5=0.83; O2.5=0.614; BTTS=0.63
+
+23. Harrogate Town vs Woking
+   Kick-off: Tue 08 Dec 21:45 SAST
+   Competition: England · National League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 86.9%
+   Sportybet decimal odds: 1.17
+   Data quality: High
+   Other model probabilities: O1.5=0.869; O2.5=0.68; BTTS=0.633
+
+24. Hartlepool United vs Forest Green Rovers
+   Kick-off: Tue 08 Dec 21:45 SAST
+   Competition: England · National League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 86.3%
+   Sportybet decimal odds: 1.19
+   Data quality: High
+   Other model probabilities: O1.5=0.863; O2.5=0.67; BTTS=0.68
+
+25. Kidderminster Harriers vs Carlisle United
+   Kick-off: Tue 08 Dec 21:45 SAST
+   Competition: England · National League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 77.2%
+   Sportybet decimal odds: 1.23
+   Data quality: High
+   Other model probabilities: O1.5=0.772; O2.5=0.526; BTTS=0.553
+
+26. Solihull Moors vs Worthing
+   Kick-off: Tue 08 Dec 21:45 SAST
+   Competition: England · National League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 84.3%
+   Sportybet decimal odds: 1.16
+   Data quality: High
+   Other model probabilities: O1.5=0.843; O2.5=0.635; BTTS=0.641
+
+27. Bedford Town vs Oxford City
+   Kick-off: Tue 08 Dec 21:45 SAST
+   Competition: England · National League: North
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 75.1%
+   Sportybet decimal odds: 1.16
+   Data quality: High
+   Other model probabilities: O1.5=0.751; O2.5=0.498; BTTS=0.535
+
+28. Brackley Town vs AFC Telford United
+   Kick-off: Tue 08 Dec 21:45 SAST
+   Competition: England · National League: North
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 81.8%
+   Sportybet decimal odds: 1.23
+   Data quality: High
+   Other model probabilities: O1.5=0.818; O2.5=0.594; BTTS=0.61
+
+29. Harborough Town FC vs King's Lynn Town
+   Kick-off: Tue 08 Dec 21:45 SAST
+   Competition: England · National League: North
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 71.6%
+   Sportybet decimal odds: 1.22
+   Data quality: High
+   Other model probabilities: O1.5=0.716; O2.5=0.453; BTTS=0.508
+
+30. Hednesford vs Merthyr Town
+   Kick-off: Tue 08 Dec 21:45 SAST
+   Competition: England · National League: North
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 84.8%
+   Sportybet decimal odds: 1.16
+   Data quality: High
+   Other model probabilities: O1.5=0.848; O2.5=0.644; BTTS=0.582
+
+31. Hereford FC vs Buxton
+   Kick-off: Tue 08 Dec 21:45 SAST
+   Competition: England · National League: North
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 83.2%
+   Sportybet decimal odds: 1.16
+   Data quality: High
+   Other model probabilities: O1.5=0.832; O2.5=0.617; BTTS=0.601
+
+32. Macclesfield FC vs Marine
+   Kick-off: Tue 08 Dec 21:45 SAST
+   Competition: England · National League: North
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 82.5%
+   Sportybet decimal odds: 1.16
+   Data quality: High
+   Other model probabilities: O1.5=0.825; O2.5=0.606; BTTS=0.631
+
+33. Spalding United vs Radcliffe
+   Kick-off: Tue 08 Dec 21:45 SAST
+   Competition: England · National League: North
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 81.9%
+   Sportybet decimal odds: 1.16
+   Data quality: High
+   Other model probabilities: O1.5=0.819; O2.5=0.598; BTTS=0.547
+
+34. Spennymoor Town vs Morecambe
+   Kick-off: Tue 08 Dec 21:45 SAST
+   Competition: England · National League: North
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 87.0%
+   Sportybet decimal odds: 1.17
+   Data quality: High
+   Other model probabilities: O1.5=0.87; O2.5=0.682; BTTS=0.654
+
+35. Chesham United vs Weston Super Mare
+   Kick-off: Tue 08 Dec 21:45 SAST
+   Competition: England · National League: South
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 83.7%
+   Sportybet decimal odds: 1.17
+   Data quality: High
+   Other model probabilities: O1.5=0.837; O2.5=0.626; BTTS=0.64
+
+36. Ebbsfleet United vs Slough Town
+   Kick-off: Tue 08 Dec 21:45 SAST
+   Competition: England · National League: South
+   Selection: Home win [H]
+   Model probability: 81.1%
+   Sportybet decimal odds: 1.20
+   Data quality: High
+   Other model probabilities: O1.5=0.914; O2.5=0.768; BTTS=0.566
+
+37. Horsham vs Torquay United
+   Kick-off: Tue 08 Dec 21:45 SAST
+   Competition: England · National League: South
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 73.2%
+   Sportybet decimal odds: 1.23
+   Data quality: High
+   Other model probabilities: O1.5=0.732; O2.5=0.473; BTTS=0.529
+
+38. Maidenhead United vs Truro City
+   Kick-off: Tue 08 Dec 21:45 SAST
+   Competition: England · National League: South
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 79.0%
+   Sportybet decimal odds: 1.16
+   Data quality: High
+   Other model probabilities: O1.5=0.79; O2.5=0.554; BTTS=0.553
+
+39. Hyde United vs Workington
+   Kick-off: Tue 08 Dec 21:45 SAST
+   Competition: England · Northern Premier League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 84.5%
+   Sportybet decimal odds: 1.16
+   Data quality: High
+   Other model probabilities: O1.5=0.845; O2.5=0.638; BTTS=0.655
+
+40. Malvern Town vs Bath City
+   Kick-off: Tue 08 Dec 21:45 SAST
+   Competition: England · Southern League Premier: South
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 81.3%
+   Sportybet decimal odds: 1.16
+   Data quality: High
+   Other model probabilities: O1.5=0.813; O2.5=0.587; BTTS=0.611
+
+41. Larne vs Dungannon Swifts
+   Kick-off: Tue 08 Dec 21:45 SAST
+   Competition: Northern Ireland · Premiership
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 78.6%
+   Sportybet decimal odds: 1.20
+   Data quality: High
+   Other model probabilities: O1.5=0.786; O2.5=0.547; BTTS=0.526
+
+42. AEK Athens vs Galatasaray
+   Kick-off: Tue 08 Dec 22:00 SAST
+   Competition: Champions League · League Stage
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 89.2%
+   Sportybet decimal odds: 1.19
+   Data quality: High
+   Other model probabilities: O1.5=0.892; O2.5=0.721; BTTS=0.714
+
+43. Barcelona vs Manchester City
+   Kick-off: Tue 08 Dec 22:00 SAST
+   Competition: Champions League · League Stage
+   Selection: Match total over 2.5 goals [O25]
+   Model probability: 82.3%
+   Sportybet decimal odds: 1.31
+   Data quality: High
+   Other model probabilities: O1.5=0.94; O2.5=0.823; BTTS=0.731
+
+44. Manchester United vs RB Leipzig
+   Kick-off: Tue 08 Dec 22:00 SAST
+   Competition: Champions League · League Stage
+   Selection: Match total over 2.5 goals [O25]
+   Model probability: 83.2%
+   Sportybet decimal odds: 1.33
+   Data quality: High
+   Other model probabilities: O1.5=0.944; O2.5=0.832; BTTS=0.788
+
+45. Birmingham City vs Watford
+   Kick-off: Tue 08 Dec 22:00 SAST
+   Competition: England · Championship
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 78.4%
+   Sportybet decimal odds: 1.20
+   Data quality: High
+   Other model probabilities: O1.5=0.784; O2.5=0.546; BTTS=0.43
+
+46. West Ham United vs Middlesbrough
+   Kick-off: Tue 08 Dec 22:00 SAST
+   Competition: England · Championship
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 77.7%
+   Sportybet decimal odds: 1.19
+   Data quality: High
+   Other model probabilities: O1.5=0.777; O2.5=0.534; BTTS=0.575
+
+47. Real Cartagena vs Envigado
+   Kick-off: Wed 09 Dec 00:45 SAST
+   Competition: Colombia · Primera B Promotion Playoff
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 73.0%
+   Sportybet decimal odds: 1.38
+   Data quality: Medium
+   Other model probabilities: O1.5=0.73; O2.5=0.47; BTTS=0.495
+
+48. America de Cali vs Bucaramanga
+   Kick-off: Wed 09 Dec 03:15 SAST
+   Competition: Colombia · Primera A: Clausura: Play-off: Group B
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 76.0%
+   Sportybet decimal odds: 1.38
+   Data quality: High
+   Other model probabilities: O1.5=0.76; O2.5=0.51; BTTS=0.545
 
 AI ANALYSIS INSTRUCTIONS
 Independently research each listed match. Do not copy the scanner market automatically.
