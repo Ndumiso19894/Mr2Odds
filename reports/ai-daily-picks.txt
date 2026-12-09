@@ -1,8 +1,8 @@
 MR2ODDS — LATEST PICKS EXPORT
-Generated from scan: 2026-12-09 02:59 SAST
-Export created: 2026-12-09 03:17 SAST
-Upcoming fixtures in latest feed: 63
-Total fixtures in feed: 67
+Generated from scan: 2026-12-09 20:29 SAST
+Export created: 2026-12-09 20:51 SAST
+Upcoming fixtures in latest feed: 79
+Total fixtures in feed: 92
 Model signals status: disabled
 Recent-form module: enabled
 
@@ -15,79 +15,61 @@ IMPORTANT DATA LIMITATIONS
 
 UPCOMING PRICED SHORTLIST
 
-1. Real Betis vs Como 1907
-   Kick-off: Wed 09 Dec 19:45 SAST
-   Competition: Champions League · League Stage
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 84.8%
-   Sportybet decimal odds: 1.17
-   Data quality: High
-   Other model probabilities: O1.5=0.848; O2.5=0.644; BTTS=0.652
-
-2. Slovan Bratislava vs Shakhtar Donetsk
-   Kick-off: Wed 09 Dec 19:45 SAST
-   Competition: Champions League · League Stage
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 74.6%
-   Sportybet decimal odds: 1.21
-   Data quality: High
-   Other model probabilities: O1.5=0.746; O2.5=0.491; BTTS=0.528
-
-3. Derby vs Bristol City
+1. Derby vs Bristol City
    Kick-off: Wed 09 Dec 21:45 SAST
    Competition: England · Championship
    Selection: Match total over 1.5 goals [O15]
    Model probability: 74.8%
-   Sportybet decimal odds: 1.31
+   Sportybet decimal odds: 1.41
    Data quality: High
    Other model probabilities: O1.5=0.748; O2.5=0.493; BTTS=0.544
 
-4. Lincoln vs Stoke
+2. Lincoln vs Stoke
    Kick-off: Wed 09 Dec 21:45 SAST
    Competition: England · Championship
    Selection: Match total over 1.5 goals [O15]
    Model probability: 73.4%
-   Sportybet decimal odds: 1.35
+   Sportybet decimal odds: 1.36
    Data quality: High
    Other model probabilities: O1.5=0.734; O2.5=0.476; BTTS=0.515
 
-5. Arsenal vs Real Madrid
+3. Arsenal vs Real Madrid
    Kick-off: Wed 09 Dec 22:00 SAST
    Competition: Champions League · League Stage
    Selection: Match total over 1.5 goals [O15]
    Model probability: 84.0%
-   Sportybet decimal odds: 1.19
+   Sportybet decimal odds: 1.21
    Data quality: High
    Other model probabilities: O1.5=0.84; O2.5=0.629; BTTS=0.649
 
-6. LASK vs Fenerbahçe
+4. LASK vs Fenerbahçe
    Kick-off: Wed 09 Dec 22:00 SAST
    Competition: Champions League · League Stage
    Selection: Both teams to score [BTTS]
    Model probability: 70.8%
-   Sportybet decimal odds: 1.44
+   Sportybet decimal odds: 1.40
    Data quality: High
    Other model probabilities: O1.5=0.884; O2.5=0.707; BTTS=0.708
 
-7. Lens vs Bodoe/Glimt
+5. Lens vs Bodoe/Glimt
    Kick-off: Wed 09 Dec 22:00 SAST
    Competition: Champions League · League Stage
    Selection: Match total over 2.5 goals [O25]
    Model probability: 75.0%
-   Sportybet decimal odds: 1.45
+   Sportybet decimal odds: 1.47
    Data quality: High
    Other model probabilities: O1.5=0.906; O2.5=0.75; BTTS=0.667
 
-8. Liverpool vs FC Porto
+6. Liverpool vs FC Porto
    Kick-off: Wed 09 Dec 22:00 SAST
    Competition: Champions League · League Stage
    Selection: Match total over 1.5 goals [O15]
    Model probability: 84.7%
-   Sportybet decimal odds: 1.17
+   Sportybet decimal odds: 1.18
    Data quality: High
    Other model probabilities: O1.5=0.847; O2.5=0.642; BTTS=0.655
 
-9. PSV Eindhoven vs Atletico Madrid
+7. PSV Eindhoven vs Atletico Madrid
    Kick-off: Wed 09 Dec 22:00 SAST
    Competition: Champions League · League Stage
    Selection: Match total over 2.5 goals [O25]
@@ -96,23 +78,131 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.898; O2.5=0.734; BTTS=0.697
 
-10. VfB Stuttgart vs Lille
-   Kick-off: Wed 09 Dec 22:00 SAST
-   Competition: Champions League · League Stage
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 79.6%
-   Sportybet decimal odds: 1.16
-   Data quality: High
-   Other model probabilities: O1.5=0.796; O2.5=0.561; BTTS=0.592
-
-11. Southampton vs Burnley
+8. Southampton vs Burnley
    Kick-off: Wed 09 Dec 22:00 SAST
    Competition: England · Championship
    Selection: Match total over 1.5 goals [O15]
    Model probability: 85.5%
-   Sportybet decimal odds: 1.18
+   Sportybet decimal odds: 1.17
    Data quality: High
    Other model probabilities: O1.5=0.855; O2.5=0.657; BTTS=0.528
+
+9. Kairat Almaty vs CS Universitatea Craiova
+   Kick-off: Thu 10 Dec 17:30 SAST
+   Competition: Conference League · League Stage
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 81.3%
+   Sportybet decimal odds: 1.38
+   Data quality: Medium
+   Other model probabilities: O1.5=0.813; O2.5=0.587; BTTS=0.56
+
+10. Brann vs SC Braga
+   Kick-off: Thu 10 Dec 19:45 SAST
+   Competition: Conference League · League Stage
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 76.2%
+   Sportybet decimal odds: 1.23
+   Data quality: High
+   Other model probabilities: O1.5=0.762; O2.5=0.512; BTTS=0.559
+
+11. FC Copenhagen vs Lugano
+   Kick-off: Thu 10 Dec 19:45 SAST
+   Competition: Conference League · League Stage
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 73.3%
+   Sportybet decimal odds: 1.21
+   Data quality: High
+   Other model probabilities: O1.5=0.733; O2.5=0.474; BTTS=0.528
+
+12. Freiburg vs Panathinaikos
+   Kick-off: Thu 10 Dec 19:45 SAST
+   Competition: Conference League · League Stage
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 77.5%
+   Sportybet decimal odds: 1.27
+   Data quality: High
+   Other model probabilities: O1.5=0.775; O2.5=0.531; BTTS=0.535
+
+13. Getafe vs Inter Club d'Escaldes
+   Kick-off: Thu 10 Dec 19:45 SAST
+   Competition: Conference League · League Stage
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 75.5%
+   Sportybet decimal odds: 1.23
+   Data quality: High
+   Other model probabilities: O1.5=0.755; O2.5=0.504; BTTS=0.498
+
+14. Riga FC vs Atalanta
+   Kick-off: Thu 10 Dec 19:45 SAST
+   Competition: Conference League · League Stage
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 83.9%
+   Sportybet decimal odds: 1.18
+   Data quality: High
+   Other model probabilities: O1.5=0.839; O2.5=0.629; BTTS=0.594
+
+15. Trabzonspor vs Jablonec
+   Kick-off: Thu 10 Dec 19:45 SAST
+   Competition: Conference League · League Stage
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 74.8%
+   Sportybet decimal odds: 1.18
+   Data quality: High
+   Other model probabilities: O1.5=0.748; O2.5=0.495; BTTS=0.413
+
+16. AZ Alkmaar vs Sturm Graz
+   Kick-off: Thu 10 Dec 19:45 SAST
+   Competition: Europa League · League Stage
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 83.2%
+   Sportybet decimal odds: 1.17
+   Data quality: High
+   Other model probabilities: O1.5=0.832; O2.5=0.617; BTTS=0.61
+
+17. Anderlecht vs Hoffenheim
+   Kick-off: Thu 10 Dec 19:45 SAST
+   Competition: Europa League · League Stage
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 75.8%
+   Sportybet decimal odds: 1.16
+   Data quality: High
+   Other model probabilities: O1.5=0.758; O2.5=0.508; BTTS=0.492
+
+18. Jagiellonia Bialystok vs Crystal Palace
+   Kick-off: Thu 10 Dec 19:45 SAST
+   Competition: Europa League · League Stage
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 85.2%
+   Sportybet decimal odds: 1.19
+   Data quality: High
+   Other model probabilities: O1.5=0.852; O2.5=0.65; BTTS=0.633
+
+19. Marseille vs Celta Vigo
+   Kick-off: Thu 10 Dec 19:45 SAST
+   Competition: Europa League · League Stage
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 78.7%
+   Sportybet decimal odds: 1.26
+   Data quality: High
+   Other model probabilities: O1.5=0.787; O2.5=0.548; BTTS=0.523
+
+20. NK Celje vs Olympiacos
+   Kick-off: Thu 10 Dec 19:45 SAST
+   Competition: Europa League · League Stage
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 76.9%
+   Sportybet decimal odds: 1.23
+   Data quality: High
+   Other model probabilities: O1.5=0.769; O2.5=0.522; BTTS=0.557
+
+21. Omonia Nicosia vs Celtic
+   Kick-off: Thu 10 Dec 19:45 SAST
+   Competition: Europa League · League Stage
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 83.0%
+   Sportybet decimal odds: 1.19
+   Data quality: High
+   Other model probabilities: O1.5=0.83; O2.5=0.614; BTTS=0.634
 
 AI ANALYSIS INSTRUCTIONS
 Independently research each listed match. Do not copy the scanner market automatically.
