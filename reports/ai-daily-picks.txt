@@ -1,8 +1,8 @@
 MR2ODDS — LATEST PICKS EXPORT
-Generated from scan: 2026-12-12 22:17 SAST
-Export created: 2026-12-12 22:39 SAST
-Upcoming fixtures in latest feed: 429
-Total fixtures in feed: 485
+Generated from scan: 2026-12-13 07:27 SAST
+Export created: 2026-12-13 07:56 SAST
+Upcoming fixtures in latest feed: 415
+Total fixtures in feed: 427
 Model signals status: disabled
 Recent-form module: enabled
 
@@ -15,626 +15,113 @@ IMPORTANT DATA LIMITATIONS
 
 UPCOMING PRICED SHORTLIST
 
-1. Carabobo FC vs Deportivo Tachira
-   Kick-off: Sat 12 Dec 23:30 SAST
-   Competition: Venezuela · Primera Division: Championship Final
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 73.9%
-   Sportybet decimal odds: 1.32
-   Data quality: High
-   Other model probabilities: O1.5=0.739; O2.5=0.482; BTTS=0.534
-
-2. Rosario Central vs River Plate
-   Kick-off: Sun 13 Dec 00:00 SAST
-   Competition: Argentina · Liga Profesional: Clausura Playoff
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 74.1%
-   Sportybet decimal odds: 1.45
-   Data quality: High
-   Other model probabilities: O1.5=0.741; O2.5=0.485; BTTS=0.503
-
-3. New England Revolution vs Charlotte
-   Kick-off: Sun 13 Dec 01:30 SAST
-   Competition: USA · MLS: Play-off 2026
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 81.7%
-   Sportybet decimal odds: 1.21
-   Data quality: High
-   Other model probabilities: O1.5=0.817; O2.5=0.593; BTTS=0.62
-
-4. Vancouver Whitecaps vs St. Louis City
-   Kick-off: Sun 13 Dec 04:00 SAST
-   Competition: USA · MLS: Play-off 2026
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 80.2%
-   Sportybet decimal odds: 1.19
-   Data quality: High
-   Other model probabilities: O1.5=0.802; O2.5=0.572; BTTS=0.547
-
-5. Yokohama F.Marinos vs V-Varen Nagasaki
-   Kick-off: Sun 13 Dec 06:00 SAST
-   Competition: Japan · J1 League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 76.0%
-   Sportybet decimal odds: 1.21
-   Data quality: High
-   Other model probabilities: O1.5=0.76; O2.5=0.511; BTTS=0.496
-
-6. Fagiano Okayama FC vs Kashiwa Reysol
-   Kick-off: Sun 13 Dec 07:00 SAST
-   Competition: Japan · J1 League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 71.4%
-   Sportybet decimal odds: 1.29
-   Data quality: High
-   Other model probabilities: O1.5=0.714; O2.5=0.45; BTTS=0.503
-
-7. Kyoto Sanga FC vs JEF United Chiba
-   Kick-off: Sun 13 Dec 07:00 SAST
-   Competition: Japan · J1 League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 78.7%
-   Sportybet decimal odds: 1.31
-   Data quality: High
-   Other model probabilities: O1.5=0.787; O2.5=0.548; BTTS=0.559
-
-8. Sanfrecce Hiroshima vs Kashima Antlers
-   Kick-off: Sun 13 Dec 07:00 SAST
-   Competition: Japan · J1 League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 81.5%
-   Sportybet decimal odds: 1.25
-   Data quality: High
-   Other model probabilities: O1.5=0.815; O2.5=0.591; BTTS=0.593
-
-9. Shonan Bellmare vs FC Imabari
-   Kick-off: Sun 13 Dec 07:00 SAST
-   Competition: Japan · J2 League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 71.1%
-   Sportybet decimal odds: 1.23
-   Data quality: High
-   Other model probabilities: O1.5=0.711; O2.5=0.447; BTTS=0.467
-
-10. Avispa Fukuoka vs FC Tokyo
-   Kick-off: Sun 13 Dec 08:00 SAST
-   Competition: Japan · J1 League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 80.5%
-   Sportybet decimal odds: 1.33
-   Data quality: High
-   Other model probabilities: O1.5=0.805; O2.5=0.578; BTTS=0.36
-
-11. Urawa Red Diamonds vs Kawasaki Frontale
-   Kick-off: Sun 13 Dec 08:00 SAST
-   Competition: Japan · J1 League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 78.3%
-   Sportybet decimal odds: 1.16
-   Data quality: High
-   Other model probabilities: O1.5=0.783; O2.5=0.542; BTTS=0.582
-
-12. Western Sydney Wanderers FC vs Wellington Phoenix
-   Kick-off: Sun 13 Dec 10:00 SAST
-   Competition: Australia · A-League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 74.9%
-   Sportybet decimal odds: 1.18
-   Data quality: High
-   Other model probabilities: O1.5=0.749; O2.5=0.495; BTTS=0.545
-
-13. Kocaelispor vs Genclerbirligi
-   Kick-off: Sun 13 Dec 12:30 SAST
-   Competition: Turkey · Süper Lig
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 73.0%
-   Sportybet decimal odds: 1.28
-   Data quality: High
-   Other model probabilities: O1.5=0.73; O2.5=0.471; BTTS=0.442
-
-14. Polissya Zhytomyr vs Chornomorets Odesa
-   Kick-off: Sun 13 Dec 13:00 SAST
-   Competition: Ukraine · Premier League
-   Selection: Home win [H]
-   Model probability: 73.6%
-   Sportybet decimal odds: 1.19
-   Data quality: High
-   Other model probabilities: O1.5=0.797; O2.5=0.566; BTTS=0.441
-
-15. Veres Rivne vs FC Kharkiv
-   Kick-off: Sun 13 Dec 13:00 SAST
-   Competition: Ukraine · Premier League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 79.7%
-   Sportybet decimal odds: 1.34
-   Data quality: High
-   Other model probabilities: O1.5=0.797; O2.5=0.564; BTTS=0.512
-
-16. PSV Eindhoven vs Telstar
-   Kick-off: Sun 13 Dec 13:15 SAST
-   Competition: Netherlands · Eredivisie
-   Selection: Match total over 2.5 goals [O25]
-   Model probability: 78.6%
-   Sportybet decimal odds: 1.20
-   Data quality: High
-   Other model probabilities: O1.5=0.922; O2.5=0.786; BTTS=0.541
-
-17. Lazio vs Roma
+1. Lazio vs Roma
    Kick-off: Sun 13 Dec 13:30 SAST
    Competition: Italy · Serie A
    Selection: Match total over 1.5 goals [O15]
-   Model probability: 81.0%
-   Sportybet decimal odds: 1.19
+   Model probability: 81.1%
+   Sportybet decimal odds: 1.20
    Data quality: High
-   Other model probabilities: O1.5=0.81; O2.5=0.582; BTTS=0.613
+   Other model probabilities: O1.5=0.811; O2.5=0.583; BTTS=0.614
 
-18. SK Sigma Olomouc vs Slovacko
-   Kick-off: Sun 13 Dec 14:00 SAST
-   Competition: Czech Republic · 1st League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 81.4%
-   Sportybet decimal odds: 1.21
-   Data quality: High
-   Other model probabilities: O1.5=0.814; O2.5=0.589; BTTS=0.599
-
-19. Anderlecht vs Charleroi
-   Kick-off: Sun 13 Dec 14:30 SAST
-   Competition: Belgium · Pro League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 75.7%
-   Sportybet decimal odds: 1.22
-   Data quality: High
-   Other model probabilities: O1.5=0.757; O2.5=0.506; BTTS=0.551
-
-20. Bochum vs Heidenheim
-   Kick-off: Sun 13 Dec 14:30 SAST
-   Competition: Germany · 2. Bundesliga
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 81.5%
-   Sportybet decimal odds: 1.16
-   Data quality: High
-   Other model probabilities: O1.5=0.815; O2.5=0.59; BTTS=0.591
-
-21. Osnabruck vs St Pauli
-   Kick-off: Sun 13 Dec 14:30 SAST
-   Competition: Germany · 2. Bundesliga
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 71.2%
-   Sportybet decimal odds: 1.25
-   Data quality: High
-   Other model probabilities: O1.5=0.712; O2.5=0.447; BTTS=0.507
-
-22. Ath Madrid vs Valencia
+2. Ath Madrid vs Valencia
    Kick-off: Sun 13 Dec 15:00 SAST
    Competition: Spain · La Liga
    Selection: Match total over 1.5 goals [O15]
-   Model probability: 79.4%
-   Sportybet decimal odds: 1.24
+   Model probability: 79.3%
+   Sportybet decimal odds: 1.25
    Data quality: High
-   Other model probabilities: O1.5=0.794; O2.5=0.558; BTTS=0.584
+   Other model probabilities: O1.5=0.793; O2.5=0.557; BTTS=0.583
 
-23. Eibar vs Sp Gijon
-   Kick-off: Sun 13 Dec 15:00 SAST
-   Competition: Spain · Segunda División
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 74.7%
-   Sportybet decimal odds: 1.32
-   Data quality: High
-   Other model probabilities: O1.5=0.747; O2.5=0.492; BTTS=0.507
-
-24. Xamax vs FC Wil 1900
-   Kick-off: Sun 13 Dec 15:00 SAST
-   Competition: Switzerland · Challenge League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 74.7%
-   Sportybet decimal odds: 1.19
-   Data quality: High
-   Other model probabilities: O1.5=0.747; O2.5=0.492; BTTS=0.543
-
-25. Luzern vs Servette
-   Kick-off: Sun 13 Dec 15:00 SAST
-   Competition: Switzerland · Super League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 82.9%
-   Sportybet decimal odds: 1.16
-   Data quality: High
-   Other model probabilities: O1.5=0.829; O2.5=0.611; BTTS=0.635
-
-26. Groningen vs Feyenoord
-   Kick-off: Sun 13 Dec 15:30 SAST
-   Competition: Netherlands · Eredivisie
-   Selection: Match total over 2.5 goals [O25]
-   Model probability: 72.7%
-   Sportybet decimal odds: 1.43
-   Data quality: High
-   Other model probabilities: O1.5=0.894; O2.5=0.727; BTTS=0.7
-
-27. Willem II vs Den Haag
-   Kick-off: Sun 13 Dec 15:30 SAST
-   Competition: Netherlands · Eredivisie
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 85.0%
-   Sportybet decimal odds: 1.20
-   Data quality: High
-   Other model probabilities: O1.5=0.85; O2.5=0.647; BTTS=0.651
-
-28. Hajduk Split vs Rijeka
-   Kick-off: Sun 13 Dec 16:00 SAST
-   Competition: Croatia · HNL
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 79.6%
-   Sportybet decimal odds: 1.29
-   Data quality: High
-   Other model probabilities: O1.5=0.796; O2.5=0.561; BTTS=0.581
-
-29. Jablonec vs Bohemians 1905
-   Kick-off: Sun 13 Dec 16:00 SAST
-   Competition: Czech Republic · 1st League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 70.9%
-   Sportybet decimal odds: 1.27
-   Data quality: High
-   Other model probabilities: O1.5=0.709; O2.5=0.444; BTTS=0.506
-
-30. Lincoln vs Norwich
-   Kick-off: Sun 13 Dec 16:00 SAST
-   Competition: England · Championship
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 80.2%
-   Sportybet decimal odds: 1.29
-   Data quality: High
-   Other model probabilities: O1.5=0.802; O2.5=0.571; BTTS=0.58
-
-31. Arsenal vs Bournemouth
+3. Arsenal vs Bournemouth
    Kick-off: Sun 13 Dec 16:00 SAST
    Competition: England · Premier League
    Selection: Match total over 1.5 goals [O15]
-   Model probability: 74.1%
+   Model probability: 74.2%
    Sportybet decimal odds: 1.26
    Data quality: High
-   Other model probabilities: O1.5=0.741; O2.5=0.486; BTTS=0.495
+   Other model probabilities: O1.5=0.742; O2.5=0.486; BTTS=0.495
 
-32. Brighton vs Everton
+4. Brighton vs Everton
    Kick-off: Sun 13 Dec 16:00 SAST
    Competition: England · Premier League
    Selection: Match total over 1.5 goals [O15]
-   Model probability: 80.3%
-   Sportybet decimal odds: 1.23
+   Model probability: 80.4%
+   Sportybet decimal odds: 1.25
    Data quality: High
-   Other model probabilities: O1.5=0.803; O2.5=0.575; BTTS=0.422
+   Other model probabilities: O1.5=0.804; O2.5=0.576; BTTS=0.422
 
-33. Inter vs Torino
+5. Inter vs Torino
    Kick-off: Sun 13 Dec 16:00 SAST
    Competition: Italy · Serie A
    Selection: Home win [H]
    Model probability: 71.5%
-   Sportybet decimal odds: 1.28
+   Sportybet decimal odds: 1.30
    Data quality: High
-   Other model probabilities: O1.5=0.865; O2.5=0.674; BTTS=0.565
+   Other model probabilities: O1.5=0.866; O2.5=0.676; BTTS=0.566
 
-34. Virtus Entella vs Arezzo
-   Kick-off: Sun 13 Dec 16:00 SAST
-   Competition: Italy · Serie B
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 71.2%
-   Sportybet decimal odds: 1.41
-   Data quality: High
-   Other model probabilities: O1.5=0.712; O2.5=0.447; BTTS=0.486
-
-35. Mainz vs Freiburg
+6. Mainz vs Freiburg
    Kick-off: Sun 13 Dec 16:30 SAST
    Competition: Germany · Bundesliga
    Selection: Match total over 1.5 goals [O15]
-   Model probability: 83.5%
-   Sportybet decimal odds: 1.24
-   Data quality: High
-   Other model probabilities: O1.5=0.835; O2.5=0.621; BTTS=0.643
-
-36. Club Brugge vs Westerlo
-   Kick-off: Sun 13 Dec 17:00 SAST
-   Competition: Belgium · Pro League
-   Selection: Home win [H]
-   Model probability: 79.6%
-   Sportybet decimal odds: 1.20
-   Data quality: High
-   Other model probabilities: O1.5=0.902; O2.5=0.744; BTTS=0.558
-
-37. Nasarawa United vs Ranchers Bees
-   Kick-off: Sun 13 Dec 17:00 SAST
-   Competition: Nigeria · NPFL
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 71.4%
+   Model probability: 83.4%
    Sportybet decimal odds: 1.31
    Data quality: High
-   Other model probabilities: O1.5=0.714; O2.5=0.451; BTTS=0.437
+   Other model probabilities: O1.5=0.834; O2.5=0.62; BTTS=0.641
 
-38. Hearts vs Motherwell
-   Kick-off: Sun 13 Dec 17:00 SAST
-   Competition: Scotland · Premiership
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 87.6%
-   Sportybet decimal odds: 1.17
-   Data quality: High
-   Other model probabilities: O1.5=0.876; O2.5=0.693; BTTS=0.628
-
-39. Deportivo A Coruna vs Athletic Club
+7. Deportivo A Coruna vs Athletic Club
    Kick-off: Sun 13 Dec 17:15 SAST
    Competition: Spain · LaLiga
    Selection: Match total over 1.5 goals [O15]
    Model probability: 83.3%
-   Sportybet decimal odds: 1.30
-   Data quality: High
-   Other model probabilities: O1.5=0.833; O2.5=0.618; BTTS=0.624
-
-40. Granada vs Girona
-   Kick-off: Sun 13 Dec 17:15 SAST
-   Competition: Spain · Segunda División
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 72.8%
-   Sportybet decimal odds: 1.35
-   Data quality: High
-   Other model probabilities: O1.5=0.728; O2.5=0.467; BTTS=0.523
-
-41. Casa Pia vs Nacional
-   Kick-off: Sun 13 Dec 17:30 SAST
-   Competition: Portugal · Primeira Liga
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 72.9%
-   Sportybet decimal odds: 1.41
-   Data quality: High
-   Other model probabilities: O1.5=0.729; O2.5=0.469; BTTS=0.524
-
-42. Moreirense vs Famalicao
-   Kick-off: Sun 13 Dec 17:30 SAST
-   Competition: Portugal · Primeira Liga
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 77.9%
-   Sportybet decimal odds: 1.43
-   Data quality: High
-   Other model probabilities: O1.5=0.779; O2.5=0.537; BTTS=0.57
-
-43. Lugano vs Thun
-   Kick-off: Sun 13 Dec 17:30 SAST
-   Competition: Switzerland · Super League
-   Selection: Match total over 2.5 goals [O25]
-   Model probability: 77.2%
-   Sportybet decimal odds: 1.33
-   Data quality: High
-   Other model probabilities: O1.5=0.917; O2.5=0.772; BTTS=0.693
-
-44. FC Voluntari vs Dinamo Bucuresti
-   Kick-off: Sun 13 Dec 17:45 SAST
-   Competition: Romania · Liga 1
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 77.4%
-   Sportybet decimal odds: 1.22
-   Data quality: High
-   Other model probabilities: O1.5=0.774; O2.5=0.53; BTTS=0.526
-
-45. Brann vs Aalesund
-   Kick-off: Sun 13 Dec 18:00 SAST
-   Competition: Norway · Eliteserien
-   Selection: Match total over 2.5 goals [O25]
-   Model probability: 82.1%
-   Sportybet decimal odds: 1.25
-   Data quality: High
-   Other model probabilities: O1.5=0.939; O2.5=0.821; BTTS=0.766
-
-46. Fredrikstad vs Molde
-   Kick-off: Sun 13 Dec 18:00 SAST
-   Competition: Norway · Eliteserien
-   Selection: Match total over 2.5 goals [O25]
-   Model probability: 79.3%
-   Sportybet decimal odds: 1.30
-   Data quality: High
-   Other model probabilities: O1.5=0.927; O2.5=0.793; BTTS=0.77
-
-47. IK Start vs Kristiansund BK
-   Kick-off: Sun 13 Dec 18:00 SAST
-   Competition: Norway · Eliteserien
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 85.0%
-   Sportybet decimal odds: 1.16
-   Data quality: High
-   Other model probabilities: O1.5=0.85; O2.5=0.647; BTTS=0.663
-
-48. Lillestroem vs Tromsoe
-   Kick-off: Sun 13 Dec 18:00 SAST
-   Competition: Norway · Eliteserien
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 85.1%
-   Sportybet decimal odds: 1.19
-   Data quality: High
-   Other model probabilities: O1.5=0.851; O2.5=0.649; BTTS=0.664
-
-49. Rosenborg vs KFUM Oslo
-   Kick-off: Sun 13 Dec 18:00 SAST
-   Competition: Norway · Eliteserien
-   Selection: Match total over 2.5 goals [O25]
-   Model probability: 83.6%
-   Sportybet decimal odds: 1.30
-   Data quality: High
-   Other model probabilities: O1.5=0.945; O2.5=0.836; BTTS=0.647
-
-50. Sandefjord vs Vaalerenga
-   Kick-off: Sun 13 Dec 18:00 SAST
-   Competition: Norway · Eliteserien
-   Selection: Match total over 2.5 goals [O25]
-   Model probability: 72.6%
-   Sportybet decimal odds: 1.27
-   Data quality: High
-   Other model probabilities: O1.5=0.894; O2.5=0.726; BTTS=0.706
-
-51. Viking vs HamKam
-   Kick-off: Sun 13 Dec 18:00 SAST
-   Competition: Norway · Eliteserien
-   Selection: Match total over 2.5 goals [O25]
-   Model probability: 80.0%
-   Sportybet decimal odds: 1.22
-   Data quality: High
-   Other model probabilities: O1.5=0.929; O2.5=0.8; BTTS=0.68
-
-52. Avellino vs Empoli
-   Kick-off: Sun 13 Dec 18:15 SAST
-   Competition: Italy · Serie B
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 80.8%
    Sportybet decimal odds: 1.29
    Data quality: High
-   Other model probabilities: O1.5=0.808; O2.5=0.581; BTTS=0.462
+   Other model probabilities: O1.5=0.833; O2.5=0.619; BTTS=0.624
 
-53. Coventry vs Aston Villa
+8. Coventry vs Aston Villa
    Kick-off: Sun 13 Dec 18:30 SAST
    Competition: England · Premier League
    Selection: Match total over 1.5 goals [O15]
    Model probability: 81.9%
    Sportybet decimal odds: 1.20
    Data quality: High
-   Other model probabilities: O1.5=0.819; O2.5=0.597; BTTS=0.62
+   Other model probabilities: O1.5=0.819; O2.5=0.596; BTTS=0.62
 
-54. Hoffenheim vs Bayern Munich
-   Kick-off: Sun 13 Dec 18:30 SAST
-   Competition: Germany · Bundesliga
-   Selection: Match total over 8.5 corners [CO85]
-   Model probability: 71.2%
-   Sportybet decimal odds: 1.34
-   Data quality: High
-   Other model probabilities: O1.5=0.859; O2.5=0.663; BTTS=0.592
-
-55. Slavia Prague vs Slovan Liberec
-   Kick-off: Sun 13 Dec 19:00 SAST
-   Competition: Czech Republic · 1st League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 72.6%
-   Sportybet decimal odds: 1.24
-   Data quality: High
-   Other model probabilities: O1.5=0.726; O2.5=0.465; BTTS=0.514
-
-56. FC Midtjylland vs FC Copenhagen
-   Kick-off: Sun 13 Dec 19:00 SAST
-   Competition: Denmark · DBU Pokalen
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 82.9%
-   Sportybet decimal odds: 1.25
-   Data quality: High
-   Other model probabilities: O1.5=0.829; O2.5=0.612; BTTS=0.63
-
-57. Parma vs Fiorentina
+9. Parma vs Fiorentina
    Kick-off: Sun 13 Dec 19:00 SAST
    Competition: Italy · Serie A
    Selection: Match total over 1.5 goals [O15]
-   Model probability: 78.0%
-   Sportybet decimal odds: 1.24
+   Model probability: 78.2%
+   Sportybet decimal odds: 1.26
    Data quality: High
-   Other model probabilities: O1.5=0.78; O2.5=0.538; BTTS=0.566
+   Other model probabilities: O1.5=0.782; O2.5=0.54; BTTS=0.568
 
-58. PAOK vs Panathinaikos
-   Kick-off: Sun 13 Dec 19:30 SAST
-   Competition: Greece · Super League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 70.0%
-   Sportybet decimal odds: 1.24
-   Data quality: High
-   Other model probabilities: O1.5=0.7; O2.5=0.433; BTTS=0.471
-
-59. Sociedad vs Getafe
+10. Sociedad vs Getafe
    Kick-off: Sun 13 Dec 19:30 SAST
    Competition: Spain · La Liga
    Selection: Match total over 1.5 goals [O15]
    Model probability: 79.0%
    Sportybet decimal odds: 1.27
    Data quality: High
-   Other model probabilities: O1.5=0.79; O2.5=0.554; BTTS=0.462
+   Other model probabilities: O1.5=0.79; O2.5=0.554; BTTS=0.463
 
-60. Mallorca vs Burgos
-   Kick-off: Sun 13 Dec 19:30 SAST
-   Competition: Spain · Segunda División
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 70.6%
-   Sportybet decimal odds: 1.42
-   Data quality: High
-   Other model probabilities: O1.5=0.706; O2.5=0.44; BTTS=0.462
-
-61. Guimaraes vs Alverca
-   Kick-off: Sun 13 Dec 20:00 SAST
-   Competition: Portugal · Primeira Liga
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 73.8%
-   Sportybet decimal odds: 1.32
-   Data quality: High
-   Other model probabilities: O1.5=0.738; O2.5=0.481; BTTS=0.535
-
-62. Gent vs St Truiden
-   Kick-off: Sun 13 Dec 20:15 SAST
-   Competition: Belgium · Pro League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 79.8%
-   Sportybet decimal odds: 1.22
-   Data quality: High
-   Other model probabilities: O1.5=0.798; O2.5=0.565; BTTS=0.543
-
-63. Modena vs Catanzaro
-   Kick-off: Sun 13 Dec 20:30 SAST
-   Competition: Italy · Serie B
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 81.1%
-   Sportybet decimal odds: 1.22
-   Data quality: High
-   Other model probabilities: O1.5=0.811; O2.5=0.586; BTTS=0.493
-
-64. FC Rapid 1923 vs UTA Arad
-   Kick-off: Sun 13 Dec 20:30 SAST
-   Competition: Romania · Liga 1
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 78.1%
-   Sportybet decimal odds: 1.28
-   Data quality: High
-   Other model probabilities: O1.5=0.781; O2.5=0.542; BTTS=0.419
-
-65. Crystal Palace vs Man United
+11. Crystal Palace vs Man United
    Kick-off: Sun 13 Dec 21:00 SAST
    Competition: England · Premier League
    Selection: Match total over 1.5 goals [O15]
-   Model probability: 83.3%
+   Model probability: 83.2%
    Sportybet decimal odds: 1.17
    Data quality: High
-   Other model probabilities: O1.5=0.833; O2.5=0.618; BTTS=0.639
+   Other model probabilities: O1.5=0.832; O2.5=0.617; BTTS=0.639
 
-66. Ajax vs Cambuur
-   Kick-off: Sun 13 Dec 21:00 SAST
-   Competition: Netherlands · Eredivisie
-   Selection: Match total over 2.5 goals [O25]
-   Model probability: 72.4%
-   Sportybet decimal odds: 1.30
-   Data quality: High
-   Other model probabilities: O1.5=0.893; O2.5=0.724; BTTS=0.673
-
-67. Lyon vs Marseille
-   Kick-off: Sun 13 Dec 21:45 SAST
-   Competition: France · Ligue 1
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 79.5%
-   Sportybet decimal odds: 1.23
-   Data quality: High
-   Other model probabilities: O1.5=0.795; O2.5=0.56; BTTS=0.596
-
-68. Napoli vs Milan
+12. Napoli vs Milan
    Kick-off: Sun 13 Dec 21:45 SAST
    Competition: Italy · Serie A
    Selection: Match total over 1.5 goals [O15]
-   Model probability: 74.0%
+   Model probability: 74.1%
    Sportybet decimal odds: 1.26
    Data quality: High
-   Other model probabilities: O1.5=0.74; O2.5=0.483; BTTS=0.536
-
-69. Valladolid vs Tenerife
-   Kick-off: Sun 13 Dec 22:00 SAST
-   Competition: Spain · Segunda División
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 77.3%
-   Sportybet decimal odds: 1.35
-   Data quality: High
-   Other model probabilities: O1.5=0.773; O2.5=0.528; BTTS=0.557
+   Other model probabilities: O1.5=0.741; O2.5=0.485; BTTS=0.537
 
 AI ANALYSIS INSTRUCTIONS
 Independently research each listed match. Do not copy the scanner market automatically.
