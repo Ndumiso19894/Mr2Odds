@@ -1,8 +1,8 @@
 MR2ODDS — LATEST PICKS EXPORT
-Generated from scan: 2026-12-16 02:33 SAST
-Export created: 2026-12-16 03:03 SAST
-Upcoming fixtures in latest feed: 42
-Total fixtures in feed: 42
+Generated from scan: 2026-12-16 09:13 SAST
+Export created: 2026-12-16 09:22 SAST
+Upcoming fixtures in latest feed: 46
+Total fixtures in feed: 46
 Model signals status: disabled
 Recent-form module: enabled
 
@@ -20,7 +20,7 @@ UPCOMING PRICED SHORTLIST
    Competition: Indonesia · Super League
    Selection: Match total over 1.5 goals [O15]
    Model probability: 77.2%
-   Sportybet decimal odds: 1.19
+   Sportybet decimal odds: 1.17
    Data quality: High
    Other model probabilities: O1.5=0.772; O2.5=0.529; BTTS=0.471
 
@@ -29,7 +29,7 @@ UPCOMING PRICED SHORTLIST
    Competition: Japan · J1 League
    Selection: Match total over 1.5 goals [O15]
    Model probability: 73.9%
-   Sportybet decimal odds: 1.35
+   Sportybet decimal odds: 1.37
    Data quality: High
    Other model probabilities: O1.5=0.739; O2.5=0.482; BTTS=0.501
 
@@ -47,7 +47,7 @@ UPCOMING PRICED SHORTLIST
    Competition: Kenya · Premier League
    Selection: Match total over 1.5 goals [O15]
    Model probability: 74.3%
-   Sportybet decimal odds: 1.35
+   Sportybet decimal odds: 1.37
    Data quality: High
    Other model probabilities: O1.5=0.743; O2.5=0.487; BTTS=0.539
 
@@ -60,16 +60,25 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.662; O2.5=0.391; BTTS=0.292
 
-6. Al Fateh vs Al Kholood
+6. Coton Sport vs PWD Bamenda
+   Kick-off: Wed 16 Dec 16:30 SAST
+   Competition: Cameroon · Elite 1
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 81.0%
+   Sportybet decimal odds: 1.23
+   Data quality: High
+   Other model probabilities: O1.5=0.81; O2.5=0.584; BTTS=0.514
+
+7. Al Fateh vs Al Kholood
    Kick-off: Wed 16 Dec 16:30 SAST
    Competition: Saudi Arabia · Saudi Professional League
    Selection: Match total over 1.5 goals [O15]
    Model probability: 85.2%
-   Sportybet decimal odds: 1.17
+   Sportybet decimal odds: 1.21
    Data quality: High
    Other model probabilities: O1.5=0.852; O2.5=0.65; BTTS=0.655
 
-7. Al Shabab vs NEOM SC
+8. Al Shabab vs NEOM SC
    Kick-off: Wed 16 Dec 16:45 SAST
    Competition: Saudi Arabia · Saudi Professional League
    Selection: Match total over 1.5 goals [O15]
@@ -78,25 +87,25 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.741; O2.5=0.484; BTTS=0.528
 
-8. Atromitos vs AEK
+9. Atromitos vs AEK
    Kick-off: Wed 16 Dec 19:00 SAST
    Competition: Greece · Super League
    Selection: Match total over 1.5 goals [O15]
    Model probability: 78.4%
-   Sportybet decimal odds: 1.22
+   Sportybet decimal odds: 1.23
    Data quality: High
    Other model probabilities: O1.5=0.784; O2.5=0.545; BTTS=0.507
 
-9. GVVV Veenendaal vs Feyenoord
+10. GVVV Veenendaal vs Feyenoord
    Kick-off: Wed 16 Dec 19:45 SAST
    Competition: Netherlands · KNVB Beker: Round 2
    Selection: Match total over 2.5 goals [O25]
    Model probability: 75.9%
-   Sportybet decimal odds: 1.22
+   Sportybet decimal odds: 1.21
    Data quality: High
    Other model probabilities: O1.5=0.91; O2.5=0.759; BTTS=0.716
 
-10. Beerschot vs Club NXT
+11. Beerschot vs Club NXT
    Kick-off: Wed 16 Dec 21:00 SAST
    Competition: Belgium · Challenger Pro League
    Selection: Home win [H]
@@ -105,25 +114,25 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.913; O2.5=0.765; BTTS=0.539
 
-11. Olympic Charleroi Chatelet Farciennes vs Union Rochefortoise
+12. Olympic Charleroi Chatelet Farciennes vs Union Rochefortoise
    Kick-off: Wed 16 Dec 21:00 SAST
    Competition: Belgium · National Division 1 ACFF
    Selection: Match total over 1.5 goals [O15]
    Model probability: 79.8%
-   Sportybet decimal odds: 1.16
+   Sportybet decimal odds: 1.19
    Data quality: High
    Other model probabilities: O1.5=0.798; O2.5=0.565; BTTS=0.581
 
-12. Jagiellonia Bialystok vs Pogon Szczecin
+13. Jagiellonia Bialystok vs Pogon Szczecin
    Kick-off: Wed 16 Dec 21:00 SAST
    Competition: Poland · Ekstraklasa
    Selection: Match total over 1.5 goals [O15]
    Model probability: 77.5%
-   Sportybet decimal odds: 1.21
+   Sportybet decimal odds: 1.20
    Data quality: High
    Other model probabilities: O1.5=0.775; O2.5=0.531; BTTS=0.569
 
-13. Chapelton vs Mount Pleasant
+14. Chapelton vs Mount Pleasant
    Kick-off: Wed 16 Dec 22:00 SAST
    Competition: Jamaica · Premier League
    Selection: Match total over 1.5 goals [O15]
