@@ -1,8 +1,8 @@
 MR2ODDS — LATEST PICKS EXPORT
-Generated from scan: 2026-12-16 17:33 SAST
-Export created: 2026-12-16 17:55 SAST
-Upcoming fixtures in latest feed: 43
-Total fixtures in feed: 56
+Generated from scan: 2026-12-16 20:28 SAST
+Export created: 2026-12-17 00:37 SAST
+Upcoming fixtures in latest feed: 33
+Total fixtures in feed: 48
 Model signals status: disabled
 Recent-form module: enabled
 
@@ -15,61 +15,7 @@ IMPORTANT DATA LIMITATIONS
 
 UPCOMING PRICED SHORTLIST
 
-1. Atromitos vs AEK
-   Kick-off: Wed 16 Dec 19:00 SAST
-   Competition: Greece · Super League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 78.4%
-   Sportybet decimal odds: 1.21
-   Data quality: High
-   Other model probabilities: O1.5=0.784; O2.5=0.545; BTTS=0.507
-
-2. GVVV Veenendaal vs Feyenoord
-   Kick-off: Wed 16 Dec 19:45 SAST
-   Competition: Netherlands · KNVB Beker: Round 2
-   Selection: Match total over 2.5 goals [O25]
-   Model probability: 75.9%
-   Sportybet decimal odds: 1.19
-   Data quality: High
-   Other model probabilities: O1.5=0.91; O2.5=0.759; BTTS=0.716
-
-3. Beerschot vs Club NXT
-   Kick-off: Wed 16 Dec 21:00 SAST
-   Competition: Belgium · Challenger Pro League
-   Selection: Home win [H]
-   Model probability: 83.0%
-   Sportybet decimal odds: 1.25
-   Data quality: High
-   Other model probabilities: O1.5=0.913; O2.5=0.765; BTTS=0.539
-
-4. Olympic Charleroi Chatelet Farciennes vs Union Rochefortoise
-   Kick-off: Wed 16 Dec 21:00 SAST
-   Competition: Belgium · National Division 1 ACFF
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 79.8%
-   Sportybet decimal odds: 1.19
-   Data quality: High
-   Other model probabilities: O1.5=0.798; O2.5=0.565; BTTS=0.581
-
-5. Jagiellonia Bialystok vs Pogon Szczecin
-   Kick-off: Wed 16 Dec 21:00 SAST
-   Competition: Poland · Ekstraklasa
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 77.5%
-   Sportybet decimal odds: 1.21
-   Data quality: High
-   Other model probabilities: O1.5=0.775; O2.5=0.531; BTTS=0.569
-
-6. Chapelton vs Mount Pleasant
-   Kick-off: Wed 16 Dec 22:00 SAST
-   Competition: Jamaica · Premier League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 79.6%
-   Sportybet decimal odds: 1.19
-   Data quality: High
-   Other model probabilities: O1.5=0.796; O2.5=0.563; BTTS=0.483
-
-7. PSM Makassar vs Garudayaksa FC
+1. PSM Makassar vs Garudayaksa FC
    Kick-off: Thu 17 Dec 10:30 SAST
    Competition: Indonesia · Super League
    Selection: Match total over 1.5 goals [O15]
@@ -78,7 +24,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.779; O2.5=0.538; BTTS=0.526
 
-8. Dong A Thanh Hoa vs Ha Noi FC
+2. Dong A Thanh Hoa vs Ha Noi FC
    Kick-off: Thu 17 Dec 12:00 SAST
    Competition: Vietnam · V-League
    Selection: Match total over 1.5 goals [O15]
@@ -87,7 +33,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.758; O2.5=0.507; BTTS=0.517
 
-9. Hong Linh Ha Tinh vs Ninh Binh FC
+3. Hong Linh Ha Tinh vs Ninh Binh FC
    Kick-off: Thu 17 Dec 13:00 SAST
    Competition: Vietnam · V-League
    Selection: Match total over 1.5 goals [O15]
@@ -96,7 +42,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.777; O2.5=0.533; BTTS=0.573
 
-10. Mumbai City FC vs Mohun Bagan Super Giant
+4. Mumbai City FC vs Mohun Bagan Super Giant
    Kick-off: Thu 17 Dec 13:30 SAST
    Competition: India · Super League
    Selection: Match total over 1.5 goals [O15]
@@ -105,7 +51,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.754; O2.5=0.503; BTTS=0.499
 
-11. Cong An Ha Noi vs Hai Phong
+5. Cong An Ha Noi vs Hai Phong
    Kick-off: Thu 17 Dec 14:15 SAST
    Competition: Vietnam · V-League
    Selection: Match total over 1.5 goals [O15]
@@ -114,7 +60,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.781; O2.5=0.539; BTTS=0.554
 
-12. Kahrbaa Alasmalia vs Dayrot
+6. Kahrbaa Alasmalia vs Dayrot
    Kick-off: Thu 17 Dec 14:30 SAST
    Competition: Egypt · 2. Division A
    Selection: Match total over 1.5 goals [O15]
@@ -123,7 +69,16 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.756; O2.5=0.507; BTTS=0.386
 
-13. Bengaluru FC vs East Bengal Club
+7. Sepahan vs Aluminium Arak
+   Kick-off: Thu 17 Dec 15:30 SAST
+   Competition: Iran · Persian Gulf Pro League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 72.0%
+   Sportybet decimal odds: 1.42
+   Data quality: High
+   Other model probabilities: O1.5=0.72; O2.5=0.459; BTTS=0.422
+
+8. Bengaluru FC vs East Bengal Club
    Kick-off: Thu 17 Dec 16:00 SAST
    Competition: India · Super League
    Selection: Match total over 1.5 goals [O15]
@@ -132,7 +87,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.77; O2.5=0.524; BTTS=0.555
 
-14. Al Riyadh vs Al Ittihad
+9. Al Riyadh vs Al Ittihad
    Kick-off: Thu 17 Dec 16:45 SAST
    Competition: Saudi Arabia · Saudi Professional League
    Selection: Match total over 1.5 goals [O15]
@@ -140,6 +95,33 @@ UPCOMING PRICED SHORTLIST
    Sportybet decimal odds: 1.17
    Data quality: High
    Other model probabilities: O1.5=0.838; O2.5=0.628; BTTS=0.578
+
+10. Al-Arabi vs Al-Salmiyah
+   Kick-off: Thu 17 Dec 17:45 SAST
+   Competition: Kuwait · Premier League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 76.6%
+   Sportybet decimal odds: 1.22
+   Data quality: High
+   Other model probabilities: O1.5=0.766; O2.5=0.519; BTTS=0.524
+
+11. Gor Mahia vs Ulinzi Stars
+   Kick-off: Thu 17 Dec 18:00 SAST
+   Competition: Kenya · Premier League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 73.3%
+   Sportybet decimal odds: 1.35
+   Data quality: High
+   Other model probabilities: O1.5=0.733; O2.5=0.476; BTTS=0.422
+
+12. Kongsvinger vs HamKam
+   Kick-off: Thu 17 Dec 19:00 SAST
+   Competition: Norway · Eliteserien: Qualification
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 85.1%
+   Sportybet decimal odds: 1.17
+   Data quality: High
+   Other model probabilities: O1.5=0.851; O2.5=0.649; BTTS=0.57
 
 AI ANALYSIS INSTRUCTIONS
 Independently research each listed match. Do not copy the scanner market automatically.
