@@ -1,8 +1,8 @@
 MR2ODDS — LATEST PICKS EXPORT
-Generated from scan: 2026-12-17 13:28 SAST
-Export created: 2026-12-17 13:37 SAST
-Upcoming fixtures in latest feed: 48
-Total fixtures in feed: 55
+Generated from scan: 2026-12-17 21:23 SAST
+Export created: 2026-12-17 21:42 SAST
+Upcoming fixtures in latest feed: 92
+Total fixtures in feed: 95
 Model signals status: disabled
 Recent-form module: enabled
 
@@ -15,97 +15,7 @@ IMPORTANT DATA LIMITATIONS
 
 UPCOMING PRICED SHORTLIST
 
-1. Cong An Ha Noi vs Hai Phong
-   Kick-off: Thu 17 Dec 14:15 SAST
-   Competition: Vietnam · V-League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 78.1%
-   Sportybet decimal odds: 1.16
-   Data quality: High
-   Other model probabilities: O1.5=0.781; O2.5=0.539; BTTS=0.554
-
-2. Kahrbaa Alasmalia vs Dayrot
-   Kick-off: Thu 17 Dec 14:30 SAST
-   Competition: Egypt · 2. Division A
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 75.5%
-   Sportybet decimal odds: 1.25
-   Data quality: High
-   Other model probabilities: O1.5=0.755; O2.5=0.506; BTTS=0.386
-
-3. Sepahan vs Aluminium Arak
-   Kick-off: Thu 17 Dec 15:30 SAST
-   Competition: Iran · Persian Gulf Pro League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 72.0%
-   Sportybet decimal odds: 1.42
-   Data quality: High
-   Other model probabilities: O1.5=0.72; O2.5=0.459; BTTS=0.422
-
-4. Bengaluru FC vs East Bengal Club
-   Kick-off: Thu 17 Dec 16:00 SAST
-   Competition: India · Super League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 76.9%
-   Sportybet decimal odds: 1.21
-   Data quality: High
-   Other model probabilities: O1.5=0.769; O2.5=0.523; BTTS=0.554
-
-5. Gazelle vs Aigle Royal
-   Kick-off: Thu 17 Dec 16:30 SAST
-   Competition: Cameroon · Elite 1
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 75.4%
-   Sportybet decimal odds: 1.27
-   Data quality: High
-   Other model probabilities: O1.5=0.754; O2.5=0.502; BTTS=0.551
-
-6. Al Riyadh vs Al Ittihad
-   Kick-off: Thu 17 Dec 16:45 SAST
-   Competition: Saudi Arabia · Saudi Professional League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 83.9%
-   Sportybet decimal odds: 1.17
-   Data quality: High
-   Other model probabilities: O1.5=0.839; O2.5=0.629; BTTS=0.579
-
-7. Al-Arabi vs Al-Salmiyah
-   Kick-off: Thu 17 Dec 17:45 SAST
-   Competition: Kuwait · Premier League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 76.6%
-   Sportybet decimal odds: 1.22
-   Data quality: High
-   Other model probabilities: O1.5=0.766; O2.5=0.519; BTTS=0.524
-
-8. Gor Mahia vs Ulinzi Stars
-   Kick-off: Thu 17 Dec 18:00 SAST
-   Competition: Kenya · Premier League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 73.4%
-   Sportybet decimal odds: 1.38
-   Data quality: High
-   Other model probabilities: O1.5=0.734; O2.5=0.477; BTTS=0.422
-
-9. Kongsvinger vs HamKam
-   Kick-off: Thu 17 Dec 19:00 SAST
-   Competition: Norway · Eliteserien: Qualification
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 85.1%
-   Sportybet decimal odds: 1.17
-   Data quality: High
-   Other model probabilities: O1.5=0.851; O2.5=0.649; BTTS=0.57
-
-10. Wisla Plock vs Lech Poznan
-   Kick-off: Thu 17 Dec 21:00 SAST
-   Competition: Poland · Ekstraklasa
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 80.9%
-   Sportybet decimal odds: 1.18
-   Data quality: High
-   Other model probabilities: O1.5=0.809; O2.5=0.581; BTTS=0.607
-
-11. Ajax vs Getafe
+1. Ajax vs Getafe
    Kick-off: Thu 17 Dec 22:00 SAST
    Competition: Conference League · League Stage
    Selection: Match total over 1.5 goals [O15]
@@ -114,25 +24,25 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.827; O2.5=0.613; BTTS=0.382
 
-12. Borac Banja Luka vs Riga FC
+2. Borac Banja Luka vs Riga FC
    Kick-off: Thu 17 Dec 22:00 SAST
    Competition: Conference League · League Stage
    Selection: Match total over 1.5 goals [O15]
    Model probability: 80.5%
-   Sportybet decimal odds: 1.19
+   Sportybet decimal odds: 1.18
    Data quality: High
    Other model probabilities: O1.5=0.805; O2.5=0.575; BTTS=0.581
 
-13. CS Universitatea Craiova vs FC Copenhagen
+3. CS Universitatea Craiova vs FC Copenhagen
    Kick-off: Thu 17 Dec 22:00 SAST
    Competition: Conference League · League Stage
    Selection: Match total over 1.5 goals [O15]
    Model probability: 81.0%
-   Sportybet decimal odds: 1.31
+   Sportybet decimal odds: 1.29
    Data quality: High
    Other model probabilities: O1.5=0.81; O2.5=0.584; BTTS=0.478
 
-14. FC Midtjylland vs Hajduk Split
+4. FC Midtjylland vs Hajduk Split
    Kick-off: Thu 17 Dec 22:00 SAST
    Competition: Conference League · League Stage
    Selection: Match total over 1.5 goals [O15]
@@ -141,34 +51,34 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.79; O2.5=0.553; BTTS=0.556
 
-15. FK Crvena Zvezda vs Trabzonspor
+5. FK Crvena Zvezda vs Trabzonspor
    Kick-off: Thu 17 Dec 22:00 SAST
    Competition: Conference League · League Stage
    Selection: Match total over 1.5 goals [O15]
    Model probability: 73.9%
-   Sportybet decimal odds: 1.20
+   Sportybet decimal odds: 1.18
    Data quality: High
    Other model probabilities: O1.5=0.739; O2.5=0.483; BTTS=0.489
 
-16. Lugano vs St.Truiden
+6. Lugano vs St.Truiden
    Kick-off: Thu 17 Dec 22:00 SAST
    Competition: Conference League · League Stage
    Selection: Match total over 1.5 goals [O15]
    Model probability: 81.6%
-   Sportybet decimal odds: 1.17
+   Sportybet decimal odds: 1.16
    Data quality: High
    Other model probabilities: O1.5=0.816; O2.5=0.592; BTTS=0.608
 
-17. Crewe vs Salford
+7. Crewe vs Salford
    Kick-off: Thu 17 Dec 22:00 SAST
    Competition: England · League Two
    Selection: Match total over 1.5 goals [O15]
    Model probability: 83.4%
-   Sportybet decimal odds: 1.22
+   Sportybet decimal odds: 1.25
    Data quality: High
    Other model probabilities: O1.5=0.834; O2.5=0.62; BTTS=0.638
 
-18. PSS Sleman vs Persijap Jepara
+8. PSS Sleman vs Persijap Jepara
    Kick-off: Fri 18 Dec 10:30 SAST
    Competition: Indonesia · Super League
    Selection: Match total over 1.5 goals [O15]
@@ -176,6 +86,267 @@ UPCOMING PRICED SHORTLIST
    Sportybet decimal odds: 1.23
    Data quality: High
    Other model probabilities: O1.5=0.843; O2.5=0.636; BTTS=0.593
+
+9. Persita Tangerang vs Persebaya Surabaya
+   Kick-off: Fri 18 Dec 14:00 SAST
+   Competition: Indonesia · Super League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 78.1%
+   Sportybet decimal odds: 1.27
+   Data quality: High
+   Other model probabilities: O1.5=0.781; O2.5=0.54; BTTS=0.527
+
+10. Hapoel Jerusalem vs Hapoel Petah Tikva
+   Kick-off: Fri 18 Dec 14:00 SAST
+   Competition: Israel · Premier League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 75.0%
+   Sportybet decimal odds: 1.32
+   Data quality: High
+   Other model probabilities: O1.5=0.75; O2.5=0.497; BTTS=0.545
+
+11. Viettel vs Hoang Anh Gia Lai
+   Kick-off: Fri 18 Dec 14:15 SAST
+   Competition: Vietnam · V-League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 78.7%
+   Sportybet decimal odds: 1.28
+   Data quality: High
+   Other model probabilities: O1.5=0.787; O2.5=0.548; BTTS=0.582
+
+12. Hapoel Afula vs Maccabi Ahi Nazareth
+   Kick-off: Fri 18 Dec 15:00 SAST
+   Competition: Israel · Liga Leumit
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 79.2%
+   Sportybet decimal odds: 1.25
+   Data quality: High
+   Other model probabilities: O1.5=0.792; O2.5=0.556; BTTS=0.583
+
+13. Hapoel Raanana vs Maccabi Herzliya
+   Kick-off: Fri 18 Dec 15:00 SAST
+   Competition: Israel · Liga Leumit
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 76.7%
+   Sportybet decimal odds: 1.23
+   Data quality: High
+   Other model probabilities: O1.5=0.767; O2.5=0.52; BTTS=0.549
+
+14. Hapoel Rishon LeZion vs Maccabi Kiryat Gat
+   Kick-off: Fri 18 Dec 15:00 SAST
+   Competition: Israel · Liga Leumit
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 76.3%
+   Sportybet decimal odds: 1.19
+   Data quality: High
+   Other model probabilities: O1.5=0.763; O2.5=0.515; BTTS=0.523
+
+15. Maccabi Bnei Reineh vs Kiryat Yam
+   Kick-off: Fri 18 Dec 15:00 SAST
+   Competition: Israel · Liga Leumit
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 85.5%
+   Sportybet decimal odds: 1.16
+   Data quality: High
+   Other model probabilities: O1.5=0.855; O2.5=0.656; BTTS=0.668
+
+16. Al Khaleej vs Al Diriyah
+   Kick-off: Fri 18 Dec 15:00 SAST
+   Competition: Saudi Arabia · Saudi Professional League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 79.8%
+   Sportybet decimal odds: 1.20
+   Data quality: High
+   Other model probabilities: O1.5=0.798; O2.5=0.564; BTTS=0.585
+
+17. Al-Qadsia vs Al Sahel SC
+   Kick-off: Fri 18 Dec 16:25 SAST
+   Competition: Kuwait · Premier League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 77.4%
+   Sportybet decimal odds: 1.18
+   Data quality: High
+   Other model probabilities: O1.5=0.774; O2.5=0.532; BTTS=0.434
+
+18. Al Taawoun vs Al Faisaly
+   Kick-off: Fri 18 Dec 16:45 SAST
+   Competition: Saudi Arabia · Saudi Professional League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 77.9%
+   Sportybet decimal odds: 1.27
+   Data quality: High
+   Other model probabilities: O1.5=0.779; O2.5=0.536; BTTS=0.578
+
+19. Kuwait SC vs Kazma
+   Kick-off: Fri 18 Dec 18:40 SAST
+   Competition: Kuwait · Premier League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 84.2%
+   Sportybet decimal odds: 1.17
+   Data quality: High
+   Other model probabilities: O1.5=0.842; O2.5=0.634; BTTS=0.537
+
+20. NK Istra 1961 vs Osijek
+   Kick-off: Fri 18 Dec 19:00 SAST
+   Competition: Croatia · HNL
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 79.4%
+   Sportybet decimal odds: 1.23
+   Data quality: High
+   Other model probabilities: O1.5=0.794; O2.5=0.559; BTTS=0.539
+
+21. Bursaspor vs Umraniyespor
+   Kick-off: Fri 18 Dec 19:00 SAST
+   Competition: Turkiye · 1st Lig
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 78.2%
+   Sportybet decimal odds: 1.19
+   Data quality: High
+   Other model probabilities: O1.5=0.782; O2.5=0.542; BTTS=0.488
+
+22. Amed Sportif vs Goztepe
+   Kick-off: Fri 18 Dec 19:00 SAST
+   Competition: Turkiye · Süper Lig
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 81.9%
+   Sportybet decimal odds: 1.25
+   Data quality: High
+   Other model probabilities: O1.5=0.819; O2.5=0.597; BTTS=0.611
+
+23. 1. FC Nuremberg vs VfL Osnabrück
+   Kick-off: Fri 18 Dec 19:30 SAST
+   Competition: Germany · 2. Bundesliga
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 75.2%
+   Sportybet decimal odds: 1.19
+   Data quality: High
+   Other model probabilities: O1.5=0.752; O2.5=0.5; BTTS=0.534
+
+24. Energie Cottbus vs Holstein Kiel
+   Kick-off: Fri 18 Dec 19:30 SAST
+   Competition: Germany · 2. Bundesliga
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 71.9%
+   Sportybet decimal odds: 1.16
+   Data quality: High
+   Other model probabilities: O1.5=0.719; O2.5=0.455; BTTS=0.515
+
+25. Viktoria Cologne vs Waldhof Mannheim
+   Kick-off: Fri 18 Dec 20:00 SAST
+   Competition: Germany · 3. Liga
+   Selection: Match total over 2.5 goals [O25]
+   Model probability: 74.7%
+   Sportybet decimal odds: 1.43
+   Data quality: High
+   Other model probabilities: O1.5=0.904; O2.5=0.747; BTTS=0.637
+
+26. Atletico Madrid B vs Algeciras
+   Kick-off: Fri 18 Dec 20:00 SAST
+   Competition: Spain · Primera Division RFEF: Group 2
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 80.3%
+   Sportybet decimal odds: 1.21
+   Data quality: High
+   Other model probabilities: O1.5=0.803; O2.5=0.572; BTTS=0.582
+
+27. FC Rapperswil-Jona vs Etoile Carouge
+   Kick-off: Fri 18 Dec 20:30 SAST
+   Competition: Switzerland · Challenge League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 78.9%
+   Sportybet decimal odds: 1.20
+   Data quality: High
+   Other model probabilities: O1.5=0.789; O2.5=0.55; BTTS=0.585
+
+28. FC Wil 1900 vs FC Stade Lausanne-Ouchy
+   Kick-off: Fri 18 Dec 20:30 SAST
+   Competition: Switzerland · Challenge League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 76.7%
+   Sportybet decimal odds: 1.20
+   Data quality: High
+   Other model probabilities: O1.5=0.767; O2.5=0.52; BTTS=0.545
+
+29. Stade Nyonnais vs Yverdon
+   Kick-off: Fri 18 Dec 20:30 SAST
+   Competition: Switzerland · Challenge League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 83.9%
+   Sportybet decimal odds: 1.16
+   Data quality: High
+   Other model probabilities: O1.5=0.839; O2.5=0.629; BTTS=0.536
+
+30. Patro Eisden vs Virton
+   Kick-off: Fri 18 Dec 21:00 SAST
+   Competition: Belgium · Challenger Pro League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 87.0%
+   Sportybet decimal odds: 1.21
+   Data quality: High
+   Other model probabilities: O1.5=0.87; O2.5=0.683; BTTS=0.618
+
+31. FC Volendam vs FC Emmen
+   Kick-off: Fri 18 Dec 21:00 SAST
+   Competition: Netherlands · Eerste Divisie
+   Selection: Match total over 2.5 goals [O25]
+   Model probability: 73.9%
+   Sportybet decimal odds: 1.35
+   Data quality: High
+   Other model probabilities: O1.5=0.9; O2.5=0.739; BTTS=0.652
+
+32. Helmond Sport vs Jong AZ Alkmaar
+   Kick-off: Fri 18 Dec 21:00 SAST
+   Competition: Netherlands · Eerste Divisie
+   Selection: Match total over 2.5 goals [O25]
+   Model probability: 75.1%
+   Sportybet decimal odds: 1.35
+   Data quality: High
+   Other model probabilities: O1.5=0.907; O2.5=0.751; BTTS=0.738
+
+33. MVV Maastricht vs TOP Oss
+   Kick-off: Fri 18 Dec 21:00 SAST
+   Competition: Netherlands · Eerste Divisie
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 78.6%
+   Sportybet decimal odds: 1.24
+   Data quality: High
+   Other model probabilities: O1.5=0.786; O2.5=0.546; BTTS=0.583
+
+34. NAC Breda vs Roda JC Kerkrade
+   Kick-off: Fri 18 Dec 21:00 SAST
+   Competition: Netherlands · Eerste Divisie
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 85.0%
+   Sportybet decimal odds: 1.19
+   Data quality: High
+   Other model probabilities: O1.5=0.85; O2.5=0.648; BTTS=0.621
+
+35. RKC Waalwijk vs Jong Ajax
+   Kick-off: Fri 18 Dec 21:00 SAST
+   Competition: Netherlands · Eerste Divisie
+   Selection: Match total over 2.5 goals [O25]
+   Model probability: 71.6%
+   Sportybet decimal odds: 1.30
+   Data quality: High
+   Other model probabilities: O1.5=0.888; O2.5=0.716; BTTS=0.671
+
+36. Telstar vs Willem II
+   Kick-off: Fri 18 Dec 21:00 SAST
+   Competition: Netherlands · Eredivisie
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 86.2%
+   Sportybet decimal odds: 1.20
+   Data quality: High
+   Other model probabilities: O1.5=0.862; O2.5=0.668; BTTS=0.668
+
+37. Aarau vs Winterthur
+   Kick-off: Fri 18 Dec 21:15 SAST
+   Competition: Switzerland · Challenge League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 78.3%
+   Sportybet decimal odds: 1.17
+   Data quality: High
+   Other model probabilities: O1.5=0.783; O2.5=0.542; BTTS=0.573
 
 AI ANALYSIS INSTRUCTIONS
 Independently research each listed match. Do not copy the scanner market automatically.
