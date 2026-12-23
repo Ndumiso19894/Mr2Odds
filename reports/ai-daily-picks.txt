@@ -1,8 +1,8 @@
 MR2ODDS — LATEST PICKS EXPORT
-Generated from scan: 2026-12-22 22:37 SAST
-Export created: 2026-12-22 22:49 SAST
-Upcoming fixtures in latest feed: 55
-Total fixtures in feed: 64
+Generated from scan: 2026-12-23 13:43 SAST
+Export created: 2026-12-23 14:12 SAST
+Upcoming fixtures in latest feed: 47
+Total fixtures in feed: 59
 Model signals status: disabled
 Recent-form module: enabled
 
@@ -15,88 +15,25 @@ IMPORTANT DATA LIMITATIONS
 
 UPCOMING PRICED SHORTLIST
 
-1. Madura United vs Persita Tangerang
-   Kick-off: Wed 23 Dec 10:30 SAST
-   Competition: Indonesia · Super League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 75.1%
-   Sportybet decimal odds: 1.24
-   Data quality: High
-   Other model probabilities: O1.5=0.751; O2.5=0.498; BTTS=0.546
-
-2. Rasisalai United vs Prachuap FC
-   Kick-off: Wed 23 Dec 13:00 SAST
-   Competition: Thailand · Thai League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 84.6%
-   Sportybet decimal odds: 1.16
-   Data quality: High
-   Other model probabilities: O1.5=0.846; O2.5=0.643; BTTS=0.51
-
-3. Mes Shahr Babak vs Esteghlal Khuzestan
-   Kick-off: Wed 23 Dec 13:30 SAST
-   Competition: Iran · Persian Gulf Pro League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 71.7%
-   Sportybet decimal odds: 1.41
-   Data quality: High
-   Other model probabilities: O1.5=0.717; O2.5=0.454; BTTS=0.513
-
-4. Sukhothai FC vs BG Pathum United
-   Kick-off: Wed 23 Dec 13:30 SAST
-   Competition: Thailand · Thai League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 74.4%
-   Sportybet decimal odds: 1.26
-   Data quality: High
-   Other model probabilities: O1.5=0.744; O2.5=0.489; BTTS=0.519
-
-5. Malavan vs Esteghlal
-   Kick-off: Wed 23 Dec 13:45 SAST
-   Competition: Iran · Persian Gulf Pro League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 71.6%
-   Sportybet decimal odds: 1.39
-   Data quality: High
-   Other model probabilities: O1.5=0.716; O2.5=0.453; BTTS=0.435
-
-6. Persib Bandung vs Bhayangkara FC
-   Kick-off: Wed 23 Dec 14:00 SAST
-   Competition: Indonesia · Super League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 79.7%
-   Sportybet decimal odds: 1.17
-   Data quality: High
-   Other model probabilities: O1.5=0.797; O2.5=0.564; BTTS=0.515
-
-7. Uthai Thani FC vs Buriram United
-   Kick-off: Wed 23 Dec 14:00 SAST
-   Competition: Thailand · Thai League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 85.0%
-   Sportybet decimal odds: 1.17
-   Data quality: High
-   Other model probabilities: O1.5=0.85; O2.5=0.647; BTTS=0.618
-
-8. Partizani vs AF Elbasani
+1. Partizani vs AF Elbasani
    Kick-off: Wed 23 Dec 14:30 SAST
    Competition: Albania · Kategoria Superiore
    Selection: Match total over 1.5 goals [O15]
    Model probability: 72.7%
-   Sportybet decimal odds: 1.36
+   Sportybet decimal odds: 1.39
    Data quality: High
    Other model probabilities: O1.5=0.727; O2.5=0.466; BTTS=0.523
 
-9. Al Ittihad Kalba vs Baniyas
+2. Al Ittihad Kalba vs Baniyas
    Kick-off: Wed 23 Dec 14:50 SAST
    Competition: United Arab Emirates · Pro League
    Selection: Match total over 1.5 goals [O15]
    Model probability: 78.5%
-   Sportybet decimal odds: 1.20
+   Sportybet decimal odds: 1.26
    Data quality: High
    Other model probabilities: O1.5=0.785; O2.5=0.545; BTTS=0.585
 
-10. Hatta vs United FC
+3. Hatta vs United FC
    Kick-off: Wed 23 Dec 14:50 SAST
    Competition: United Arab Emirates · Pro League
    Selection: Match total over 1.5 goals [O15]
@@ -105,7 +42,7 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.845; O2.5=0.638; BTTS=0.653
 
-11. Terengganu vs Kuching FA
+4. Terengganu vs Kuching FA
    Kick-off: Wed 23 Dec 15:00 SAST
    Competition: Malaysia · Super League
    Selection: Match total over 1.5 goals [O15]
@@ -114,34 +51,34 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.806; O2.5=0.577; BTTS=0.591
 
-12. Al Masry vs El Gounah
+5. Al Masry vs El Gounah
    Kick-off: Wed 23 Dec 17:00 SAST
    Competition: Egypt · Premier League
    Selection: Match total over 1.5 goals [O15]
-   Model probability: 71.1%
+   Model probability: 71.0%
    Sportybet decimal odds: 1.43
    Data quality: High
-   Other model probabilities: O1.5=0.711; O2.5=0.447; BTTS=0.443
+   Other model probabilities: O1.5=0.71; O2.5=0.446; BTTS=0.443
 
-13. Ajman vs Al-Wasl
+6. Ajman vs Al-Wasl
    Kick-off: Wed 23 Dec 17:35 SAST
    Competition: United Arab Emirates · Pro League
    Selection: Match total over 2.5 goals [O25]
-   Model probability: 71.7%
+   Model probability: 71.6%
    Sportybet decimal odds: 1.37
    Data quality: High
-   Other model probabilities: O1.5=0.889; O2.5=0.717; BTTS=0.703
+   Other model probabilities: O1.5=0.889; O2.5=0.716; BTTS=0.703
 
-14. Al-Hussein SC vs Shabab Al-Ordon
+7. Al-Hussein SC vs Shabab Al-Ordon
    Kick-off: Wed 23 Dec 18:00 SAST
    Competition: Jordan · Pro League
    Selection: Match total over 1.5 goals [O15]
    Model probability: 75.5%
-   Sportybet decimal odds: 1.16
+   Sportybet decimal odds: 1.20
    Data quality: High
    Other model probabilities: O1.5=0.755; O2.5=0.504; BTTS=0.496
 
-15. Ayr vs Morton
+8. Ayr vs Morton
    Kick-off: Wed 23 Dec 21:45 SAST
    Competition: Scotland · Championship
    Selection: Match total over 1.5 goals [O15]
@@ -150,25 +87,25 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.758; O2.5=0.508; BTTS=0.539
 
-16. Alloa vs East Fife
+9. Alloa vs East Fife
    Kick-off: Wed 23 Dec 21:45 SAST
    Competition: Scotland · League One
    Selection: Match total over 1.5 goals [O15]
    Model probability: 73.9%
-   Sportybet decimal odds: 1.32
+   Sportybet decimal odds: 1.31
    Data quality: High
    Other model probabilities: O1.5=0.739; O2.5=0.482; BTTS=0.516
 
-17. Ross County vs Montrose
+10. Ross County vs Montrose
    Kick-off: Wed 23 Dec 21:45 SAST
    Competition: Scotland · League One
    Selection: Match total over 2.5 goals [O25]
    Model probability: 79.2%
-   Sportybet decimal odds: 1.28
+   Sportybet decimal odds: 1.30
    Data quality: High
    Other model probabilities: O1.5=0.924; O2.5=0.792; BTTS=0.392
 
-18. Elgin vs Forfar
+11. Elgin vs Forfar
    Kick-off: Wed 23 Dec 21:45 SAST
    Competition: Scotland · League Two
    Selection: Match total over 1.5 goals [O15]
@@ -177,23 +114,41 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.852; O2.5=0.651; BTTS=0.639
 
-19. Stranraer vs Annan Athletic
+12. Stranraer vs Annan Athletic
    Kick-off: Wed 23 Dec 21:45 SAST
    Competition: Scotland · League Two
    Selection: Match total over 1.5 goals [O15]
-   Model probability: 84.9%
-   Sportybet decimal odds: 1.20
+   Model probability: 85.0%
+   Sportybet decimal odds: 1.21
    Data quality: High
-   Other model probabilities: O1.5=0.849; O2.5=0.649; BTTS=0.415
+   Other model probabilities: O1.5=0.85; O2.5=0.65; BTTS=0.416
 
-20. Portmore United vs Cavalier SC
+13. Portmore United vs Cavalier SC
    Kick-off: Wed 23 Dec 22:00 SAST
    Competition: Jamaica · Premier League
    Selection: Match total over 1.5 goals [O15]
-   Model probability: 72.0%
+   Model probability: 72.1%
    Sportybet decimal odds: 1.27
    Data quality: High
-   Other model probabilities: O1.5=0.72; O2.5=0.458; BTTS=0.506
+   Other model probabilities: O1.5=0.721; O2.5=0.458; BTTS=0.506
+
+14. Borneo FC Samarinda vs Arema FC
+   Kick-off: Thu 24 Dec 10:30 SAST
+   Competition: Indonesia · Super League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 84.1%
+   Sportybet decimal odds: 1.20
+   Data quality: High
+   Other model probabilities: O1.5=0.841; O2.5=0.632; BTTS=0.612
+
+15. Pattani FC vs Chonburi
+   Kick-off: Thu 24 Dec 13:00 SAST
+   Competition: Thailand · Thai League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 83.5%
+   Sportybet decimal odds: 1.21
+   Data quality: High
+   Other model probabilities: O1.5=0.835; O2.5=0.622; BTTS=0.603
 
 AI ANALYSIS INSTRUCTIONS
 Independently research each listed match. Do not copy the scanner market automatically.
