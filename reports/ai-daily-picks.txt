@@ -1,8 +1,8 @@
 MR2ODDS — LATEST PICKS EXPORT
-Generated from scan: 2026-12-23 22:30 SAST
-Export created: 2026-12-23 22:38 SAST
-Upcoming fixtures in latest feed: 41
-Total fixtures in feed: 56
+Generated from scan: 2026-12-24 14:00 SAST
+Export created: 2026-12-24 14:20 SAST
+Upcoming fixtures in latest feed: 36
+Total fixtures in feed: 41
 Model signals status: disabled
 Recent-form module: enabled
 
@@ -15,52 +15,16 @@ IMPORTANT DATA LIMITATIONS
 
 UPCOMING PRICED SHORTLIST
 
-1. Borneo FC Samarinda vs Arema FC
-   Kick-off: Thu 24 Dec 10:30 SAST
-   Competition: Indonesia · Super League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 84.1%
-   Sportybet decimal odds: 1.20
-   Data quality: High
-   Other model probabilities: O1.5=0.841; O2.5=0.632; BTTS=0.612
-
-2. Pattani FC vs Chonburi
-   Kick-off: Thu 24 Dec 13:00 SAST
-   Competition: Thailand · Thai League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 83.5%
-   Sportybet decimal odds: 1.21
-   Data quality: High
-   Other model probabilities: O1.5=0.835; O2.5=0.622; BTTS=0.603
-
-3. Al-Jazeera vs Al-Arabi
-   Kick-off: Thu 24 Dec 14:00 SAST
-   Competition: Jordan · Pro League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 72.5%
-   Sportybet decimal odds: 1.33
-   Data quality: High
-   Other model probabilities: O1.5=0.725; O2.5=0.464; BTTS=0.521
-
-4. Lamphun Warrior vs Ratchaburi FC
-   Kick-off: Thu 24 Dec 14:00 SAST
-   Competition: Thailand · Thai League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 81.0%
-   Sportybet decimal odds: 1.21
-   Data quality: High
-   Other model probabilities: O1.5=0.81; O2.5=0.582; BTTS=0.613
-
-5. Paykan vs Sepahan
-   Kick-off: Thu 24 Dec 14:45 SAST
+1. Paykan vs Sepahan
+   Kick-off: Thu 24 Dec 15:00 SAST
    Competition: Iran · Persian Gulf Pro League
    Selection: Match total over 1.5 goals [O15]
-   Model probability: 70.7%
-   Sportybet decimal odds: 1.34
+   Model probability: 70.8%
+   Sportybet decimal odds: 1.36
    Data quality: High
-   Other model probabilities: O1.5=0.707; O2.5=0.441; BTTS=0.493
+   Other model probabilities: O1.5=0.708; O2.5=0.443; BTTS=0.493
 
-6. Karbalaa vs Diyala
+2. Karbalaa vs Diyala
    Kick-off: Thu 24 Dec 17:30 SAST
    Competition: Iraq · Iraq Stars League
    Selection: Match total over 1.5 goals [O15]
@@ -69,59 +33,59 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.714; O2.5=0.449; BTTS=0.51
 
-7. Sharjah Cultural Club vs Al-Ain
+3. Sharjah Cultural Club vs Al-Ain
    Kick-off: Thu 24 Dec 17:35 SAST
    Competition: United Arab Emirates · Pro League
    Selection: Match total over 1.5 goals [O15]
-   Model probability: 81.0%
-   Sportybet decimal odds: 1.19
+   Model probability: 80.9%
+   Sportybet decimal odds: 1.20
    Data quality: High
-   Other model probabilities: O1.5=0.81; O2.5=0.582; BTTS=0.596
+   Other model probabilities: O1.5=0.809; O2.5=0.581; BTTS=0.595
 
-8. FC Dinamo City vs KF Tirana
+4. FC Dinamo City vs KF Tirana
    Kick-off: Thu 24 Dec 19:30 SAST
    Competition: Albania · Kategoria Superiore
    Selection: Match total over 1.5 goals [O15]
-   Model probability: 71.6%
-   Sportybet decimal odds: 1.36
+   Model probability: 71.7%
+   Sportybet decimal odds: 1.53
    Data quality: High
-   Other model probabilities: O1.5=0.716; O2.5=0.452; BTTS=0.512
+   Other model probabilities: O1.5=0.717; O2.5=0.453; BTTS=0.513
 
-9. Petrojet vs Modern Sport FC
+5. Petrojet vs Modern Sport FC
    Kick-off: Thu 24 Dec 20:00 SAST
    Competition: Egypt · Premier League
    Selection: Match total over 1.5 goals [O15]
    Model probability: 72.0%
-   Sportybet decimal odds: 1.46
+   Sportybet decimal odds: 1.44
    Data quality: High
-   Other model probabilities: O1.5=0.72; O2.5=0.458; BTTS=0.495
+   Other model probabilities: O1.5=0.72; O2.5=0.457; BTTS=0.496
 
-10. Dunbeholden vs Arnett Gardens
+6. Dunbeholden vs Arnett Gardens
    Kick-off: Thu 24 Dec 22:00 SAST
    Competition: Jamaica · Premier League
    Selection: Match total over 1.5 goals [O15]
-   Model probability: 75.7%
-   Sportybet decimal odds: 1.20
+   Model probability: 75.6%
+   Sportybet decimal odds: 1.21
    Data quality: High
-   Other model probabilities: O1.5=0.757; O2.5=0.506; BTTS=0.53
+   Other model probabilities: O1.5=0.756; O2.5=0.505; BTTS=0.53
 
-11. Racing United vs Mount Pleasant
+7. Racing United vs Mount Pleasant
    Kick-off: Thu 24 Dec 22:00 SAST
    Competition: Jamaica · Premier League
    Selection: Match total over 1.5 goals [O15]
    Model probability: 76.3%
-   Sportybet decimal odds: 1.25
+   Sportybet decimal odds: 1.24
    Data quality: High
-   Other model probabilities: O1.5=0.763; O2.5=0.515; BTTS=0.509
+   Other model probabilities: O1.5=0.763; O2.5=0.515; BTTS=0.511
 
-12. Tru-Juice vs Montego Bay United FC
+8. Tru-Juice vs Montego Bay United FC
    Kick-off: Thu 24 Dec 22:00 SAST
    Competition: Jamaica · Premier League
    Selection: Match total over 1.5 goals [O15]
-   Model probability: 76.6%
-   Sportybet decimal odds: 1.23
+   Model probability: 76.7%
+   Sportybet decimal odds: 1.22
    Data quality: Medium
-   Other model probabilities: O1.5=0.766; O2.5=0.518; BTTS=0.522
+   Other model probabilities: O1.5=0.767; O2.5=0.52; BTTS=0.521
 
 AI ANALYSIS INSTRUCTIONS
 Independently research each listed match. Do not copy the scanner market automatically.
