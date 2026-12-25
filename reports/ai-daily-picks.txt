@@ -1,8 +1,8 @@
 MR2ODDS — LATEST PICKS EXPORT
-Generated from scan: 2026-12-24 22:23 SAST
-Export created: 2026-12-24 22:37 SAST
-Upcoming fixtures in latest feed: 27
-Total fixtures in feed: 37
+Generated from scan: 2026-12-25 13:52 SAST
+Export created: 2026-12-25 14:06 SAST
+Upcoming fixtures in latest feed: 30
+Total fixtures in feed: 32
 Model signals status: disabled
 Recent-form module: enabled
 
@@ -15,59 +15,77 @@ IMPORTANT DATA LIMITATIONS
 
 UPCOMING PRICED SHORTLIST
 
-1. Cong An Ha Noi vs Bac Ninh
-   Kick-off: Fri 25 Dec 14:15 SAST
-   Competition: Vietnam · V-League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 73.5%
-   Sportybet decimal odds: 1.16
-   Data quality: High
-   Other model probabilities: O1.5=0.735; O2.5=0.478; BTTS=0.454
-
-2. Persepolis vs Chadormalu Yazd
+1. Persepolis vs Chadormalu Yazd
    Kick-off: Fri 25 Dec 14:45 SAST
    Competition: Iran · Persian Gulf Pro League
    Selection: Match total over 1.5 goals [O15]
-   Model probability: 80.3%
-   Sportybet decimal odds: 1.32
+   Model probability: 80.1%
+   Sportybet decimal odds: 1.33
    Data quality: High
-   Other model probabilities: O1.5=0.803; O2.5=0.573; BTTS=0.489
+   Other model probabilities: O1.5=0.801; O2.5=0.571; BTTS=0.489
 
-3. Al Zawraa vs Al-Karma
+2. Al Zawraa vs Al-Karma
    Kick-off: Fri 25 Dec 15:30 SAST
    Competition: Iraq · Iraq Stars League
    Selection: Match total over 1.5 goals [O15]
-   Model probability: 71.3%
-   Sportybet decimal odds: 1.40
+   Model probability: 71.2%
+   Sportybet decimal odds: 1.45
    Data quality: High
-   Other model probabilities: O1.5=0.713; O2.5=0.448; BTTS=0.508
+   Other model probabilities: O1.5=0.712; O2.5=0.448; BTTS=0.508
 
-4. Manama vs Al-Najma
+3. Manama vs Al-Najma
    Kick-off: Fri 25 Dec 17:00 SAST
    Competition: Bahrain · Premier League
    Selection: Match total over 1.5 goals [O15]
    Model probability: 80.6%
-   Sportybet decimal odds: 1.16
+   Sportybet decimal odds: 1.17
    Data quality: Medium
    Other model probabilities: O1.5=0.806; O2.5=0.577; BTTS=0.609
 
-5. Al Minaa vs Al-Jolan SC
+4. Al Minaa vs Al-Jolan SC
    Kick-off: Fri 25 Dec 17:00 SAST
    Competition: Iraq · Iraq Stars League
    Selection: Match total over 1.5 goals [O15]
    Model probability: 73.5%
-   Sportybet decimal odds: 1.39
+   Sportybet decimal odds: 1.37
    Data quality: High
-   Other model probabilities: O1.5=0.735; O2.5=0.477; BTTS=0.531
+   Other model probabilities: O1.5=0.735; O2.5=0.476; BTTS=0.53
 
-6. Shabab Al-Ahli Dubai FC vs Al-Wahda
+5. Shabab Al-Ahli Dubai FC vs Al-Wahda
    Kick-off: Fri 25 Dec 17:35 SAST
    Competition: United Arab Emirates · Pro League
    Selection: Match total over 1.5 goals [O15]
-   Model probability: 77.2%
+   Model probability: 77.3%
    Sportybet decimal odds: 1.20
    Data quality: High
-   Other model probabilities: O1.5=0.772; O2.5=0.527; BTTS=0.536
+   Other model probabilities: O1.5=0.773; O2.5=0.528; BTTS=0.536
+
+6. Bali United vs Persebaya Surabaya
+   Kick-off: Sat 26 Dec 10:30 SAST
+   Competition: Indonesia · Super League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 79.0%
+   Sportybet decimal odds: 1.18
+   Data quality: High
+   Other model probabilities: O1.5=0.79; O2.5=0.554; BTTS=0.476
+
+7. Buriram United vs Bangkok United
+   Kick-off: Sat 26 Dec 13:00 SAST
+   Competition: Thailand · Thai League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 73.5%
+   Sportybet decimal odds: 1.24
+   Data quality: High
+   Other model probabilities: O1.5=0.735; O2.5=0.477; BTTS=0.519
+
+8. Prachuap FC vs Ayutthaya United FC
+   Kick-off: Sat 26 Dec 13:30 SAST
+   Competition: Thailand · Thai League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 77.3%
+   Sportybet decimal odds: 1.22
+   Data quality: High
+   Other model probabilities: O1.5=0.773; O2.5=0.528; BTTS=0.547
 
 AI ANALYSIS INSTRUCTIONS
 Independently research each listed match. Do not copy the scanner market automatically.
