@@ -1,8 +1,8 @@
 MR2ODDS — LATEST PICKS EXPORT
-Generated from scan: 2026-12-25 13:52 SAST
-Export created: 2026-12-25 14:06 SAST
-Upcoming fixtures in latest feed: 30
-Total fixtures in feed: 32
+Generated from scan: 2026-12-25 22:13 SAST
+Export created: 2026-12-25 22:31 SAST
+Upcoming fixtures in latest feed: 234
+Total fixtures in feed: 234
 Model signals status: disabled
 Recent-form module: enabled
 
@@ -15,52 +15,7 @@ IMPORTANT DATA LIMITATIONS
 
 UPCOMING PRICED SHORTLIST
 
-1. Persepolis vs Chadormalu Yazd
-   Kick-off: Fri 25 Dec 14:45 SAST
-   Competition: Iran · Persian Gulf Pro League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 80.1%
-   Sportybet decimal odds: 1.33
-   Data quality: High
-   Other model probabilities: O1.5=0.801; O2.5=0.571; BTTS=0.489
-
-2. Al Zawraa vs Al-Karma
-   Kick-off: Fri 25 Dec 15:30 SAST
-   Competition: Iraq · Iraq Stars League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 71.2%
-   Sportybet decimal odds: 1.45
-   Data quality: High
-   Other model probabilities: O1.5=0.712; O2.5=0.448; BTTS=0.508
-
-3. Manama vs Al-Najma
-   Kick-off: Fri 25 Dec 17:00 SAST
-   Competition: Bahrain · Premier League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 80.6%
-   Sportybet decimal odds: 1.17
-   Data quality: Medium
-   Other model probabilities: O1.5=0.806; O2.5=0.577; BTTS=0.609
-
-4. Al Minaa vs Al-Jolan SC
-   Kick-off: Fri 25 Dec 17:00 SAST
-   Competition: Iraq · Iraq Stars League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 73.5%
-   Sportybet decimal odds: 1.37
-   Data quality: High
-   Other model probabilities: O1.5=0.735; O2.5=0.476; BTTS=0.53
-
-5. Shabab Al-Ahli Dubai FC vs Al-Wahda
-   Kick-off: Fri 25 Dec 17:35 SAST
-   Competition: United Arab Emirates · Pro League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 77.3%
-   Sportybet decimal odds: 1.20
-   Data quality: High
-   Other model probabilities: O1.5=0.773; O2.5=0.528; BTTS=0.536
-
-6. Bali United vs Persebaya Surabaya
+1. Bali United vs Persebaya Surabaya
    Kick-off: Sat 26 Dec 10:30 SAST
    Competition: Indonesia · Super League
    Selection: Match total over 1.5 goals [O15]
@@ -69,16 +24,16 @@ UPCOMING PRICED SHORTLIST
    Data quality: High
    Other model probabilities: O1.5=0.79; O2.5=0.554; BTTS=0.476
 
-7. Buriram United vs Bangkok United
+2. Buriram United vs Bangkok United
    Kick-off: Sat 26 Dec 13:00 SAST
    Competition: Thailand · Thai League
    Selection: Match total over 1.5 goals [O15]
    Model probability: 73.5%
-   Sportybet decimal odds: 1.24
+   Sportybet decimal odds: 1.22
    Data quality: High
    Other model probabilities: O1.5=0.735; O2.5=0.477; BTTS=0.519
 
-8. Prachuap FC vs Ayutthaya United FC
+3. Prachuap FC vs Ayutthaya United FC
    Kick-off: Sat 26 Dec 13:30 SAST
    Competition: Thailand · Thai League
    Selection: Match total over 1.5 goals [O15]
@@ -86,6 +41,987 @@ UPCOMING PRICED SHORTLIST
    Sportybet decimal odds: 1.22
    Data quality: High
    Other model probabilities: O1.5=0.773; O2.5=0.528; BTTS=0.547
+
+4. Persijap Jepara vs PSM Makassar
+   Kick-off: Sat 26 Dec 14:00 SAST
+   Competition: Indonesia · Super League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 79.3%
+   Sportybet decimal odds: 1.24
+   Data quality: High
+   Other model probabilities: O1.5=0.793; O2.5=0.558; BTTS=0.571
+
+5. Barry Town vs Penybont
+   Kick-off: Sat 26 Dec 14:00 SAST
+   Competition: Wales · JD Cymru Premier
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 86.9%
+   Sportybet decimal odds: 1.24
+   Data quality: High
+   Other model probabilities: O1.5=0.869; O2.5=0.679; BTTS=0.673
+
+6. Bolton vs Burnley
+   Kick-off: Sat 26 Dec 14:30 SAST
+   Competition: England · Championship
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 84.3%
+   Sportybet decimal odds: 1.19
+   Data quality: High
+   Other model probabilities: O1.5=0.843; O2.5=0.635; BTTS=0.639
+
+7. Sheffield United vs Middlesbrough
+   Kick-off: Sat 26 Dec 14:30 SAST
+   Competition: England · Championship
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 75.6%
+   Sportybet decimal odds: 1.28
+   Data quality: High
+   Other model probabilities: O1.5=0.756; O2.5=0.505; BTTS=0.553
+
+8. Aldershot vs Woking
+   Kick-off: Sat 26 Dec 14:30 SAST
+   Competition: England · National League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 82.6%
+   Sportybet decimal odds: 1.19
+   Data quality: High
+   Other model probabilities: O1.5=0.826; O2.5=0.607; BTTS=0.631
+
+9. Eastleigh vs Worthing
+   Kick-off: Sat 26 Dec 14:30 SAST
+   Competition: England · National League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 84.8%
+   Sportybet decimal odds: 1.16
+   Data quality: High
+   Other model probabilities: O1.5=0.848; O2.5=0.643; BTTS=0.657
+
+10. Hebburn Town vs South Shields
+   Kick-off: Sat 26 Dec 14:30 SAST
+   Competition: England · National League: North
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 83.2%
+   Sportybet decimal odds: 1.16
+   Data quality: High
+   Other model probabilities: O1.5=0.832; O2.5=0.617; BTTS=0.612
+
+11. Aston Villa vs Leeds
+   Kick-off: Sat 26 Dec 14:30 SAST
+   Competition: England · Premier League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 77.0%
+   Sportybet decimal odds: 1.27
+   Data quality: High
+   Other model probabilities: O1.5=0.77; O2.5=0.523; BTTS=0.566
+
+12. Chiangrai United vs Rayong FC
+   Kick-off: Sat 26 Dec 14:30 SAST
+   Competition: Thailand · Thai League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 84.3%
+   Sportybet decimal odds: 1.23
+   Data quality: High
+   Other model probabilities: O1.5=0.843; O2.5=0.635; BTTS=0.627
+
+13. Trefelin BGC vs Briton Ferry
+   Kick-off: Sat 26 Dec 14:45 SAST
+   Competition: Wales · JD Cymru Premier
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 80.0%
+   Sportybet decimal odds: 1.18
+   Data quality: High
+   Other model probabilities: O1.5=0.8; O2.5=0.568; BTTS=0.536
+
+14. Brackley Town vs Oxford City
+   Kick-off: Sat 26 Dec 15:00 SAST
+   Competition: England · National League: North
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 77.3%
+   Sportybet decimal odds: 1.22
+   Data quality: High
+   Other model probabilities: O1.5=0.773; O2.5=0.528; BTTS=0.558
+
+15. Ebbsfleet United vs Dagenham & Redbridge
+   Kick-off: Sat 26 Dec 15:00 SAST
+   Competition: England · National League: South
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 75.0%
+   Sportybet decimal odds: 1.23
+   Data quality: High
+   Other model probabilities: O1.5=0.75; O2.5=0.499; BTTS=0.437
+
+16. Folkestone Invicta vs Dover Athletic
+   Kick-off: Sat 26 Dec 15:00 SAST
+   Competition: England · National League: South
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 83.4%
+   Sportybet decimal odds: 1.16
+   Data quality: High
+   Other model probabilities: O1.5=0.834; O2.5=0.621; BTTS=0.633
+
+17. Maidstone United vs Billericay
+   Kick-off: Sat 26 Dec 15:00 SAST
+   Competition: England · National League: South
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 77.9%
+   Sportybet decimal odds: 1.19
+   Data quality: High
+   Other model probabilities: O1.5=0.779; O2.5=0.536; BTTS=0.572
+
+18. Hemel Hempstead vs Chesham United
+   Kick-off: Sat 26 Dec 16:00 SAST
+   Competition: England · National League: South
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 78.3%
+   Sportybet decimal odds: 1.23
+   Data quality: High
+   Other model probabilities: O1.5=0.783; O2.5=0.543; BTTS=0.581
+
+19. Ballinamallard United vs Moyola Park
+   Kick-off: Sat 26 Dec 16:00 SAST
+   Competition: Northern Ireland · Championship
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 74.6%
+   Sportybet decimal odds: 1.24
+   Data quality: High
+   Other model probabilities: O1.5=0.746; O2.5=0.491; BTTS=0.54
+
+20. Haverfordwest vs Ammanford
+   Kick-off: Sat 26 Dec 16:30 SAST
+   Competition: Wales · JD Cymru Premier
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 77.1%
+   Sportybet decimal odds: 1.20
+   Data quality: High
+   Other model probabilities: O1.5=0.771; O2.5=0.527; BTTS=0.493
+
+21. Holywell Town vs Flint Town United
+   Kick-off: Sat 26 Dec 16:30 SAST
+   Competition: Wales · JD Cymru Premier
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 81.2%
+   Sportybet decimal odds: 1.16
+   Data quality: High
+   Other model probabilities: O1.5=0.812; O2.5=0.586; BTTS=0.588
+
+22. Llandudno FC vs Colwyn Bay
+   Kick-off: Sat 26 Dec 16:30 SAST
+   Competition: Wales · JD Cymru Premier
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 82.5%
+   Sportybet decimal odds: 1.25
+   Data quality: High
+   Other model probabilities: O1.5=0.825; O2.5=0.606; BTTS=0.594
+
+23. Al Ahli vs Al-Riffa
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: Bahrain · Premier League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 79.1%
+   Sportybet decimal odds: 1.19
+   Data quality: High
+   Other model probabilities: O1.5=0.791; O2.5=0.556; BTTS=0.494
+
+24. Kortrijk vs Cercle Brugge
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: Belgium · Pro League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 79.4%
+   Sportybet decimal odds: 1.22
+   Data quality: High
+   Other model probabilities: O1.5=0.794; O2.5=0.559; BTTS=0.576
+
+25. Blackburn vs Birmingham
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · Championship
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 76.8%
+   Sportybet decimal odds: 1.27
+   Data quality: High
+   Other model probabilities: O1.5=0.768; O2.5=0.521; BTTS=0.566
+
+26. Charlton vs Southampton
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · Championship
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 74.7%
+   Sportybet decimal odds: 1.22
+   Data quality: High
+   Other model probabilities: O1.5=0.747; O2.5=0.492; BTTS=0.544
+
+27. Portsmouth vs Watford
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · Championship
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 74.5%
+   Sportybet decimal odds: 1.35
+   Data quality: High
+   Other model probabilities: O1.5=0.745; O2.5=0.491; BTTS=0.502
+
+28. Preston vs Derby
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · Championship
+   Selection: Home team over 3.5 corners [CHO35]
+   Model probability: 76.7%
+   Sportybet decimal odds: 1.24
+   Data quality: High
+   Other model probabilities: O1.5=0.728; O2.5=0.467; BTTS=0.523
+
+29. QPR vs Bristol City
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · Championship
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 80.6%
+   Sportybet decimal odds: 1.22
+   Data quality: High
+   Other model probabilities: O1.5=0.806; O2.5=0.578; BTTS=0.496
+
+30. Lincoln City vs West Bromwich Albion
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · Championship
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 73.0%
+   Sportybet decimal odds: 1.38
+   Data quality: High
+   Other model probabilities: O1.5=0.73; O2.5=0.47; BTTS=0.499
+
+31. Burton vs Sheffield Weds
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · League One
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 76.3%
+   Sportybet decimal odds: 1.22
+   Data quality: High
+   Other model probabilities: O1.5=0.763; O2.5=0.514; BTTS=0.555
+
+32. Doncaster vs Wigan
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · League One
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 76.4%
+   Sportybet decimal odds: 1.25
+   Data quality: High
+   Other model probabilities: O1.5=0.764; O2.5=0.515; BTTS=0.559
+
+33. Huddersfield vs Blackpool
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · League One
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 79.4%
+   Sportybet decimal odds: 1.16
+   Data quality: High
+   Other model probabilities: O1.5=0.794; O2.5=0.559; BTTS=0.475
+
+34. Mansfield vs Barnsley
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · League One
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 77.1%
+   Sportybet decimal odds: 1.17
+   Data quality: High
+   Other model probabilities: O1.5=0.771; O2.5=0.526; BTTS=0.51
+
+35. Milton Keynes Dons vs Leyton Orient
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · League One
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 74.9%
+   Sportybet decimal odds: 1.23
+   Data quality: High
+   Other model probabilities: O1.5=0.749; O2.5=0.495; BTTS=0.541
+
+36. Notts County vs Cambridge
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · League One
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 71.3%
+   Sportybet decimal odds: 1.37
+   Data quality: High
+   Other model probabilities: O1.5=0.713; O2.5=0.449; BTTS=0.498
+
+37. Oxford vs Plymouth
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · League One
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 78.8%
+   Sportybet decimal odds: 1.21
+   Data quality: High
+   Other model probabilities: O1.5=0.788; O2.5=0.55; BTTS=0.53
+
+38. Barnet vs Colchester
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · League Two
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 78.4%
+   Sportybet decimal odds: 1.21
+   Data quality: High
+   Other model probabilities: O1.5=0.784; O2.5=0.545; BTTS=0.493
+
+39. Bristol Rvs vs Walsall
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · League Two
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 74.1%
+   Sportybet decimal odds: 1.23
+   Data quality: High
+   Other model probabilities: O1.5=0.741; O2.5=0.484; BTTS=0.521
+
+40. Cheltenham vs Port Vale
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · League Two
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 80.0%
+   Sportybet decimal odds: 1.26
+   Data quality: High
+   Other model probabilities: O1.5=0.8; O2.5=0.568; BTTS=0.601
+
+41. Chesterfield vs Northampton
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · League Two
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 80.1%
+   Sportybet decimal odds: 1.24
+   Data quality: High
+   Other model probabilities: O1.5=0.801; O2.5=0.571; BTTS=0.48
+
+42. Crawley Town vs Gillingham
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · League Two
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 78.6%
+   Sportybet decimal odds: 1.27
+   Data quality: High
+   Other model probabilities: O1.5=0.786; O2.5=0.547; BTTS=0.579
+
+43. Exeter vs Newport County
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · League Two
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 72.1%
+   Sportybet decimal odds: 1.39
+   Data quality: High
+   Other model probabilities: O1.5=0.721; O2.5=0.458; BTTS=0.511
+
+44. Fleetwood Town vs Crewe
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · League Two
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 74.9%
+   Sportybet decimal odds: 1.25
+   Data quality: High
+   Other model probabilities: O1.5=0.749; O2.5=0.496; BTTS=0.499
+
+45. Oldham vs York
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · League Two
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 74.3%
+   Sportybet decimal odds: 1.20
+   Data quality: High
+   Other model probabilities: O1.5=0.743; O2.5=0.487; BTTS=0.539
+
+46. Rotherham vs Rochdale
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · League Two
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 80.9%
+   Sportybet decimal odds: 1.24
+   Data quality: High
+   Other model probabilities: O1.5=0.809; O2.5=0.581; BTTS=0.61
+
+47. Salford vs Grimsby
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · League Two
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 78.1%
+   Sportybet decimal odds: 1.21
+   Data quality: High
+   Other model probabilities: O1.5=0.781; O2.5=0.539; BTTS=0.577
+
+48. Boreham Wood vs Wealdstone
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · National League
+   Selection: Home win [H]
+   Model probability: 71.4%
+   Sportybet decimal odds: 1.31
+   Data quality: High
+   Other model probabilities: O1.5=0.883; O2.5=0.707; BTTS=0.598
+
+49. Gateshead vs Carlisle
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · National League
+   Selection: Away win [A]
+   Model probability: 71.5%
+   Sportybet decimal odds: 1.34
+   Data quality: High
+   Other model probabilities: O1.5=0.861; O2.5=0.668; BTTS=0.559
+
+50. Harrogate vs Halifax
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · National League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 83.0%
+   Sportybet decimal odds: 1.20
+   Data quality: High
+   Other model probabilities: O1.5=0.83; O2.5=0.613; BTTS=0.634
+
+51. Hartlepool vs Boston Utd
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · National League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 81.6%
+   Sportybet decimal odds: 1.21
+   Data quality: High
+   Other model probabilities: O1.5=0.816; O2.5=0.592; BTTS=0.561
+
+52. Kidderminster vs Forest Green
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · National League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 83.8%
+   Sportybet decimal odds: 1.22
+   Data quality: High
+   Other model probabilities: O1.5=0.838; O2.5=0.626; BTTS=0.647
+
+53. Scunthorpe vs Altrincham
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · National League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 82.2%
+   Sportybet decimal odds: 1.17
+   Data quality: High
+   Other model probabilities: O1.5=0.822; O2.5=0.6; BTTS=0.626
+
+54. Solihull vs Tamworth
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · National League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 83.5%
+   Sportybet decimal odds: 1.16
+   Data quality: High
+   Other model probabilities: O1.5=0.835; O2.5=0.622; BTTS=0.632
+
+55. Chester FC vs AFC Telford United
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · National League: North
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 81.4%
+   Sportybet decimal odds: 1.22
+   Data quality: High
+   Other model probabilities: O1.5=0.814; O2.5=0.589; BTTS=0.598
+
+56. Chorley vs Morecambe
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · National League: North
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 88.3%
+   Sportybet decimal odds: 1.21
+   Data quality: High
+   Other model probabilities: O1.5=0.883; O2.5=0.705; BTTS=0.706
+
+57. Darlington vs Scarborough Athletic
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · National League: North
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 80.3%
+   Sportybet decimal odds: 1.20
+   Data quality: High
+   Other model probabilities: O1.5=0.803; O2.5=0.572; BTTS=0.599
+
+58. Harborough Town FC vs Bedford Town
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · National League: North
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 82.4%
+   Sportybet decimal odds: 1.20
+   Data quality: High
+   Other model probabilities: O1.5=0.824; O2.5=0.604; BTTS=0.614
+
+59. King's Lynn Town vs Spalding United
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · National League: North
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 75.2%
+   Sportybet decimal odds: 1.24
+   Data quality: High
+   Other model probabilities: O1.5=0.752; O2.5=0.499; BTTS=0.544
+
+60. Macclesfield FC vs Buxton
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · National League: North
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 76.6%
+   Sportybet decimal odds: 1.19
+   Data quality: High
+   Other model probabilities: O1.5=0.766; O2.5=0.518; BTTS=0.562
+
+61. Marine vs Southport
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · National League: North
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 77.3%
+   Sportybet decimal odds: 1.19
+   Data quality: High
+   Other model probabilities: O1.5=0.773; O2.5=0.529; BTTS=0.504
+
+62. Chelmsford City vs Braintree Town
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · National League: South
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 83.2%
+   Sportybet decimal odds: 1.16
+   Data quality: High
+   Other model probabilities: O1.5=0.832; O2.5=0.619; BTTS=0.533
+
+63. Salisbury FC vs Weston Super Mare
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · National League: South
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 75.6%
+   Sportybet decimal odds: 1.23
+   Data quality: High
+   Other model probabilities: O1.5=0.756; O2.5=0.505; BTTS=0.524
+
+64. Tonbridge Angels vs AFC Totton
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · National League: South
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 84.7%
+   Sportybet decimal odds: 1.18
+   Data quality: High
+   Other model probabilities: O1.5=0.847; O2.5=0.642; BTTS=0.63
+
+65. Emley vs Cleethorpes Town
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · Northern Premier League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 78.7%
+   Sportybet decimal odds: 1.22
+   Data quality: High
+   Other model probabilities: O1.5=0.787; O2.5=0.55; BTTS=0.526
+
+66. FC United of Manchester vs Bury
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · Northern Premier League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 79.8%
+   Sportybet decimal odds: 1.16
+   Data quality: High
+   Other model probabilities: O1.5=0.798; O2.5=0.564; BTTS=0.594
+
+67. Gainsborough vs Guiseley
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · Northern Premier League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 85.5%
+   Sportybet decimal odds: 1.23
+   Data quality: High
+   Other model probabilities: O1.5=0.855; O2.5=0.655; BTTS=0.647
+
+68. Hyde United vs Ashton United
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · Northern Premier League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 80.2%
+   Sportybet decimal odds: 1.22
+   Data quality: High
+   Other model probabilities: O1.5=0.802; O2.5=0.57; BTTS=0.602
+
+69. Ilkeston Town vs Alfreton Town
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · Northern Premier League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 75.1%
+   Sportybet decimal odds: 1.26
+   Data quality: High
+   Other model probabilities: O1.5=0.751; O2.5=0.498; BTTS=0.547
+
+70. Lancaster City vs Bamber Bridge
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · Northern Premier League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 76.6%
+   Sportybet decimal odds: 1.17
+   Data quality: High
+   Other model probabilities: O1.5=0.766; O2.5=0.518; BTTS=0.544
+
+71. Leek Town vs Quorn
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · Northern Premier League
+   Selection: Match total over 2.5 goals [O25]
+   Model probability: 80.5%
+   Sportybet decimal odds: 1.32
+   Data quality: High
+   Other model probabilities: O1.5=0.932; O2.5=0.805; BTTS=0.782
+
+72. Warrington Rylands vs Warrington Town
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · Northern Premier League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 89.3%
+   Sportybet decimal odds: 1.16
+   Data quality: High
+   Other model probabilities: O1.5=0.893; O2.5=0.724; BTTS=0.705
+
+73. Everton vs Sunderland
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · Premier League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 75.7%
+   Sportybet decimal odds: 1.39
+   Data quality: High
+   Other model probabilities: O1.5=0.757; O2.5=0.506; BTTS=0.543
+
+74. Fulham vs Brighton
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · Premier League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 72.8%
+   Sportybet decimal odds: 1.26
+   Data quality: High
+   Other model probabilities: O1.5=0.728; O2.5=0.468; BTTS=0.464
+
+75. Ipswich vs Brentford
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · Premier League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 79.7%
+   Sportybet decimal odds: 1.19
+   Data quality: High
+   Other model probabilities: O1.5=0.797; O2.5=0.564; BTTS=0.572
+
+76. Tottenham vs Bournemouth
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · Premier League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 73.8%
+   Sportybet decimal odds: 1.24
+   Data quality: High
+   Other model probabilities: O1.5=0.738; O2.5=0.481; BTTS=0.532
+
+77. Kettering Town vs Banbury United
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · Southern League Premier: Central
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 77.4%
+   Sportybet decimal odds: 1.19
+   Data quality: High
+   Other model probabilities: O1.5=0.774; O2.5=0.531; BTTS=0.463
+
+78. Racing Club Warwick vs Leamington
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · Southern League Premier: Central
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 81.6%
+   Sportybet decimal odds: 1.16
+   Data quality: High
+   Other model probabilities: O1.5=0.816; O2.5=0.592; BTTS=0.567
+
+79. Redditch United vs Alvechurch
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · Southern League Premier: Central
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 78.4%
+   Sportybet decimal odds: 1.19
+   Data quality: High
+   Other model probabilities: O1.5=0.784; O2.5=0.544; BTTS=0.584
+
+80. Rushall Olympic vs Stratford Town
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · Southern League Premier: Central
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 78.4%
+   Sportybet decimal odds: 1.17
+   Data quality: High
+   Other model probabilities: O1.5=0.784; O2.5=0.543; BTTS=0.583
+
+81. Stourbridge vs Bromsgrove Sporting
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · Southern League Premier: Central
+   Selection: Match total over 2.5 goals [O25]
+   Model probability: 72.0%
+   Sportybet decimal odds: 1.53
+   Data quality: High
+   Other model probabilities: O1.5=0.89; O2.5=0.72; BTTS=0.64
+
+82. Basingstoke vs Wimborne Town
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · Southern League Premier: South
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 81.8%
+   Sportybet decimal odds: 1.19
+   Data quality: High
+   Other model probabilities: O1.5=0.818; O2.5=0.595; BTTS=0.618
+
+83. Frome Town vs Poole Town
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · Southern League Premier: South
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 86.0%
+   Sportybet decimal odds: 1.18
+   Data quality: High
+   Other model probabilities: O1.5=0.86; O2.5=0.663; BTTS=0.675
+
+84. Gloucester City vs Chippenham Town
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · Southern League Premier: South
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 82.3%
+   Sportybet decimal odds: 1.16
+   Data quality: High
+   Other model probabilities: O1.5=0.823; O2.5=0.602; BTTS=0.596
+
+85. Sholing vs Havant & Waterlooville
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · Southern League Premier: South
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 87.7%
+   Sportybet decimal odds: 1.16
+   Data quality: High
+   Other model probabilities: O1.5=0.877; O2.5=0.694; BTTS=0.669
+
+86. Yate Town vs Bath City
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: England · Southern League Premier: South
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 77.5%
+   Sportybet decimal odds: 1.23
+   Data quality: High
+   Other model probabilities: O1.5=0.775; O2.5=0.531; BTTS=0.547
+
+87. Rathfriland Rangers vs Ards
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: Northern Ireland · Championship
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 77.2%
+   Sportybet decimal odds: 1.21
+   Data quality: High
+   Other model probabilities: O1.5=0.772; O2.5=0.526; BTTS=0.568
+
+88. Warrenpoint Town vs Newry City AFC
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: Northern Ireland · Championship
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 77.6%
+   Sportybet decimal odds: 1.20
+   Data quality: High
+   Other model probabilities: O1.5=0.776; O2.5=0.533; BTTS=0.573
+
+89. Bangor vs Limavady
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: Northern Ireland · Premiership
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 77.2%
+   Sportybet decimal odds: 1.26
+   Data quality: High
+   Other model probabilities: O1.5=0.772; O2.5=0.526; BTTS=0.57
+
+90. Coleraine vs Ballymena United
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: Northern Ireland · Premiership
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 83.6%
+   Sportybet decimal odds: 1.18
+   Data quality: High
+   Other model probabilities: O1.5=0.836; O2.5=0.625; BTTS=0.522
+
+91. Crusaders vs Cliftonville
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: Northern Ireland · Premiership
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 82.9%
+   Sportybet decimal odds: 1.17
+   Data quality: High
+   Other model probabilities: O1.5=0.829; O2.5=0.613; BTTS=0.609
+
+92. Dungannon Swifts vs Portadown
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: Northern Ireland · Premiership
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 79.1%
+   Sportybet decimal odds: 1.18
+   Data quality: High
+   Other model probabilities: O1.5=0.791; O2.5=0.555; BTTS=0.502
+
+93. Glentoran vs Linfield
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: Northern Ireland · Premiership
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 70.0%
+   Sportybet decimal odds: 1.28
+   Data quality: High
+   Other model probabilities: O1.5=0.7; O2.5=0.433; BTTS=0.479
+
+94. Larne vs Carrick Rangers
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: Northern Ireland · Premiership
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 84.6%
+   Sportybet decimal odds: 1.21
+   Data quality: High
+   Other model probabilities: O1.5=0.846; O2.5=0.642; BTTS=0.561
+
+95. Dunfermline vs Raith Rvs
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: Scotland · Championship
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 76.2%
+   Sportybet decimal odds: 1.36
+   Data quality: High
+   Other model probabilities: O1.5=0.762; O2.5=0.515; BTTS=0.423
+
+96. Livingston vs Stenhousemuir
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: Scotland · Championship
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 77.0%
+   Sportybet decimal odds: 1.23
+   Data quality: High
+   Other model probabilities: O1.5=0.77; O2.5=0.525; BTTS=0.506
+
+97. Partick vs Queens Park
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: Scotland · Championship
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 86.8%
+   Sportybet decimal odds: 1.17
+   Data quality: High
+   Other model probabilities: O1.5=0.868; O2.5=0.681; BTTS=0.408
+
+98. Hamilton Academical vs Airdrieonians
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: Scotland · League 1
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 73.1%
+   Sportybet decimal odds: 1.29
+   Data quality: High
+   Other model probabilities: O1.5=0.731; O2.5=0.472; BTTS=0.519
+
+99. Cove Rangers vs Peterhead
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: Scotland · League One
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 79.3%
+   Sportybet decimal odds: 1.27
+   Data quality: High
+   Other model probabilities: O1.5=0.793; O2.5=0.558; BTTS=0.521
+
+100. East Kilbride vs Queen of Sth
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: Scotland · League One
+   Selection: Home win [H]
+   Model probability: 79.6%
+   Sportybet decimal odds: 1.31
+   Data quality: High
+   Other model probabilities: O1.5=0.889; O2.5=0.72; BTTS=0.531
+
+101. Dumbarton vs Clyde
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: Scotland · League Two
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 89.7%
+   Sportybet decimal odds: 1.16
+   Data quality: High
+   Other model probabilities: O1.5=0.897; O2.5=0.734; BTTS=0.647
+
+102. Kelty Hearts vs Stirling
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: Scotland · League Two
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 84.4%
+   Sportybet decimal odds: 1.17
+   Data quality: High
+   Other model probabilities: O1.5=0.844; O2.5=0.636; BTTS=0.653
+
+103. Spartans vs Edinburgh City
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: Scotland · League Two
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 87.1%
+   Sportybet decimal odds: 1.20
+   Data quality: High
+   Other model probabilities: O1.5=0.871; O2.5=0.683; BTTS=0.688
+
+104. Celtic vs Motherwell
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: Scotland · Premiership
+   Selection: Home win [H]
+   Model probability: 76.8%
+   Sportybet decimal odds: 1.21
+   Data quality: High
+   Other model probabilities: O1.5=0.868; O2.5=0.68; BTTS=0.521
+
+105. Dundee vs St Mirren
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: Scotland · Premiership
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 82.9%
+   Sportybet decimal odds: 1.25
+   Data quality: High
+   Other model probabilities: O1.5=0.829; O2.5=0.612; BTTS=0.636
+
+106. Falkirk vs Dundee United
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: Scotland · Premiership
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 78.7%
+   Sportybet decimal odds: 1.17
+   Data quality: High
+   Other model probabilities: O1.5=0.787; O2.5=0.548; BTTS=0.576
+
+107. St Johnstone vs Aberdeen
+   Kick-off: Sat 26 Dec 17:00 SAST
+   Competition: Scotland · Premiership
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 84.1%
+   Sportybet decimal odds: 1.23
+   Data quality: High
+   Other model probabilities: O1.5=0.841; O2.5=0.632; BTTS=0.632
+
+108. Avellino vs Juve Stabia
+   Kick-off: Sat 26 Dec 18:15 SAST
+   Competition: Italy · Serie B
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 79.5%
+   Sportybet decimal odds: 1.24
+   Data quality: High
+   Other model probabilities: O1.5=0.795; O2.5=0.56; BTTS=0.548
+
+109. Oud-Heverlee Leuven vs Westerlo
+   Kick-off: Sat 26 Dec 19:15 SAST
+   Competition: Belgium · Pro League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 81.6%
+   Sportybet decimal odds: 1.17
+   Data quality: High
+   Other model probabilities: O1.5=0.816; O2.5=0.592; BTTS=0.608
+
+110. Hull vs Liverpool
+   Kick-off: Sat 26 Dec 19:30 SAST
+   Competition: England · Premier League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 75.2%
+   Sportybet decimal odds: 1.18
+   Data quality: High
+   Other model probabilities: O1.5=0.752; O2.5=0.499; BTTS=0.545
+
+111. RAAL La Louviere vs Beveren
+   Kick-off: Sat 26 Dec 21:45 SAST
+   Competition: Belgium · Pro League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 78.1%
+   Sportybet decimal odds: 1.26
+   Data quality: High
+   Other model probabilities: O1.5=0.781; O2.5=0.539; BTTS=0.575
+
+112. Newcastle vs Man City
+   Kick-off: Sat 26 Dec 22:00 SAST
+   Competition: England · Premier League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 79.3%
+   Sportybet decimal odds: 1.17
+   Data quality: High
+   Other model probabilities: O1.5=0.793; O2.5=0.557; BTTS=0.594
 
 AI ANALYSIS INSTRUCTIONS
 Independently research each listed match. Do not copy the scanner market automatically.
