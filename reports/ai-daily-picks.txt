@@ -1,8 +1,8 @@
 MR2ODDS — LATEST PICKS EXPORT
-Generated from scan: 2026-12-30 14:13 SAST
-Export created: 2026-12-30 14:44 SAST
-Upcoming fixtures in latest feed: 52
-Total fixtures in feed: 64
+Generated from scan: 2026-12-30 23:03 SAST
+Export created: 2026-12-30 23:17 SAST
+Upcoming fixtures in latest feed: 29
+Total fixtures in feed: 52
 Model signals status: disabled
 Recent-form module: enabled
 
@@ -15,230 +15,140 @@ IMPORTANT DATA LIMITATIONS
 
 UPCOMING PRICED SHORTLIST
 
-1. Oman FC vs Ibri
-   Kick-off: Wed 30 Dec 14:45 SAST
-   Competition: Oman · Professional League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 71.0%
-   Sportybet decimal odds: 1.36
-   Data quality: High
-   Other model probabilities: O1.5=0.71; O2.5=0.446; BTTS=0.488
-
-2. Al-Wahda vs Hatta
-   Kick-off: Wed 30 Dec 14:55 SAST
-   Competition: United Arab Emirates · Pro League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 79.0%
-   Sportybet decimal odds: 1.20
-   Data quality: High
-   Other model probabilities: O1.5=0.79; O2.5=0.553; BTTS=0.538
-
-3. Shabab Al-Ahli Dubai FC vs Al Ittihad Kalba
-   Kick-off: Wed 30 Dec 14:55 SAST
-   Competition: United Arab Emirates · Pro League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 83.0%
-   Sportybet decimal odds: 1.19
-   Data quality: High
-   Other model probabilities: O1.5=0.83; O2.5=0.615; BTTS=0.565
-
-4. Stade Renard vs Aigle Moungo
-   Kick-off: Wed 30 Dec 16:30 SAST
-   Competition: Cameroon · Elite 1
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 76.2%
-   Sportybet decimal odds: 1.20
-   Data quality: High
-   Other model probabilities: O1.5=0.762; O2.5=0.513; BTTS=0.501
-
-5. Al-Jazira vs Baniyas
-   Kick-off: Wed 30 Dec 17:45 SAST
-   Competition: United Arab Emirates · Pro League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 79.6%
-   Sportybet decimal odds: 1.21
-   Data quality: High
-   Other model probabilities: O1.5=0.796; O2.5=0.563; BTTS=0.523
-
-6. Young Africans vs Azam FC
-   Kick-off: Wed 30 Dec 18:00 SAST
-   Competition: Tanzania · Premier League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 72.5%
-   Sportybet decimal odds: 1.27
-   Data quality: High
-   Other model probabilities: O1.5=0.725; O2.5=0.465; BTTS=0.407
-
-7. Hapoel Haifa vs Maccabi Netanya
-   Kick-off: Wed 30 Dec 19:45 SAST
-   Competition: Israel · Premier League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 82.2%
-   Sportybet decimal odds: 1.22
-   Data quality: High
-   Other model probabilities: O1.5=0.822; O2.5=0.602; BTTS=0.567
-
-8. Benfica B vs Sporting CP B
-   Kick-off: Wed 30 Dec 20:00 SAST
-   Competition: Portugal · Liga Portugal 2
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 78.4%
-   Sportybet decimal odds: 1.22
-   Data quality: High
-   Other model probabilities: O1.5=0.784; O2.5=0.544; BTTS=0.577
-
-9. Coventry vs Brentford
-   Kick-off: Wed 30 Dec 21:30 SAST
-   Competition: England · Premier League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 79.1%
-   Sportybet decimal odds: 1.20
-   Data quality: High
-   Other model probabilities: O1.5=0.791; O2.5=0.554; BTTS=0.563
-
-10. Crystal Palace vs Bournemouth
-   Kick-off: Wed 30 Dec 21:30 SAST
-   Competition: England · Premier League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 81.6%
-   Sportybet decimal odds: 1.26
-   Data quality: High
-   Other model probabilities: O1.5=0.816; O2.5=0.592; BTTS=0.612
-
-11. Fulham vs Arsenal
-   Kick-off: Wed 30 Dec 21:30 SAST
-   Competition: England · Premier League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 76.1%
-   Sportybet decimal odds: 1.31
-   Data quality: High
-   Other model probabilities: O1.5=0.761; O2.5=0.512; BTTS=0.467
-
-12. Man United vs Sunderland
-   Kick-off: Wed 30 Dec 21:30 SAST
-   Competition: England · Premier League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 78.1%
-   Sportybet decimal odds: 1.25
-   Data quality: High
-   Other model probabilities: O1.5=0.781; O2.5=0.54; BTTS=0.577
-
-13. Newcastle vs Nott'm Forest
-   Kick-off: Wed 30 Dec 21:30 SAST
-   Competition: England · Premier League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 76.2%
-   Sportybet decimal odds: 1.27
-   Data quality: High
-   Other model probabilities: O1.5=0.762; O2.5=0.513; BTTS=0.544
-
-14. Carrick Rangers vs Glentoran
-   Kick-off: Wed 30 Dec 21:45 SAST
-   Competition: Northern Ireland · Premiership
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 78.4%
-   Sportybet decimal odds: 1.20
-   Data quality: High
-   Other model probabilities: O1.5=0.784; O2.5=0.544; BTTS=0.569
-
-15. Aberdeen vs Motherwell
-   Kick-off: Wed 30 Dec 21:45 SAST
-   Competition: Scotland · Premiership
-   Selection: Home team over 3.5 corners [CHO35]
-   Model probability: 78.4%
-   Sportybet decimal odds: 1.23
-   Data quality: High
-   Other model probabilities: O1.5=0.768; O2.5=0.521; BTTS=0.565
-
-16. Hibernian vs St Mirren
-   Kick-off: Wed 30 Dec 21:45 SAST
-   Competition: Scotland · Premiership
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 80.4%
-   Sportybet decimal odds: 1.22
-   Data quality: High
-   Other model probabilities: O1.5=0.804; O2.5=0.573; BTTS=0.606
-
-17. Kilmarnock vs Falkirk
-   Kick-off: Wed 30 Dec 21:45 SAST
-   Competition: Scotland · Premiership
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 82.4%
-   Sportybet decimal odds: 1.20
-   Data quality: High
-   Other model probabilities: O1.5=0.824; O2.5=0.605; BTTS=0.593
-
-18. Rangers vs Dundee
-   Kick-off: Wed 30 Dec 21:45 SAST
-   Competition: Scotland · Premiership
-   Selection: Match total over 2.5 goals [O25]
-   Model probability: 70.3%
-   Sportybet decimal odds: 1.36
-   Data quality: High
-   Other model probabilities: O1.5=0.88; O2.5=0.703; BTTS=0.494
-
-19. St Johnstone vs Hearts
-   Kick-off: Wed 30 Dec 21:45 SAST
-   Competition: Scotland · Premiership
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 89.0%
-   Sportybet decimal odds: 1.16
-   Data quality: High
-   Other model probabilities: O1.5=0.89; O2.5=0.719; BTTS=0.698
-
-20. Ipswich vs Chelsea
-   Kick-off: Wed 30 Dec 22:15 SAST
-   Competition: England · Premier League
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 81.9%
-   Sportybet decimal odds: 1.28
-   Data quality: High
-   Other model probabilities: O1.5=0.819; O2.5=0.597; BTTS=0.62
-
-21. Lusitania Lourosa vs Uniao de Leiria
-   Kick-off: Wed 30 Dec 22:15 SAST
-   Competition: Portugal · Liga Portugal 2
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 77.0%
-   Sportybet decimal odds: 1.24
-   Data quality: High
-   Other model probabilities: O1.5=0.77; O2.5=0.525; BTTS=0.547
-
-22. Estoril vs Alverca
-   Kick-off: Wed 30 Dec 22:15 SAST
-   Competition: Portugal · Primeira Liga
-   Selection: Match total over 1.5 goals [O15]
-   Model probability: 74.6%
-   Sportybet decimal odds: 1.28
-   Data quality: High
-   Other model probabilities: O1.5=0.746; O2.5=0.492; BTTS=0.504
-
-23. C.S. Cartagines vs Deportivo Saprissa
+1. C.S. Cartagines vs Deportivo Saprissa
    Kick-off: Thu 31 Dec 04:00 SAST
    Competition: Costa Rica · Primera División: Apertura: Final
    Selection: Match total over 1.5 goals [O15]
    Model probability: 73.9%
-   Sportybet decimal odds: 1.44
+   Sportybet decimal odds: 1.45
    Data quality: High
    Other model probabilities: O1.5=0.739; O2.5=0.481; BTTS=0.519
 
-24. Central Coast Mariners vs Melbourne City FC
+2. Central Coast Mariners vs Melbourne City FC
    Kick-off: Thu 31 Dec 10:00 SAST
    Competition: Australia · A-League
    Selection: Match total over 1.5 goals [O15]
    Model probability: 74.0%
-   Sportybet decimal odds: 1.22
+   Sportybet decimal odds: 1.17
    Data quality: High
    Other model probabilities: O1.5=0.74; O2.5=0.483; BTTS=0.519
 
-25. Doqara vs Ramtha SC
+3. Doqara vs Ramtha SC
    Kick-off: Thu 31 Dec 14:00 SAST
    Competition: Jordan · Pro League
    Selection: Match total over 1.5 goals [O15]
    Model probability: 75.9%
-   Sportybet decimal odds: 1.32
+   Sportybet decimal odds: 1.34
    Data quality: High
    Other model probabilities: O1.5=0.759; O2.5=0.509; BTTS=0.519
+
+4. Airbus UK Broughton vs Connah's Quay
+   Kick-off: Thu 31 Dec 14:30 SAST
+   Competition: Wales · JD Cymru Premier
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 82.2%
+   Sportybet decimal odds: 1.21
+   Data quality: High
+   Other model probabilities: O1.5=0.822; O2.5=0.601; BTTS=0.62
+
+5. Cardiff Met University vs Barry Town
+   Kick-off: Thu 31 Dec 14:30 SAST
+   Competition: Wales · JD Cymru Premier
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 84.1%
+   Sportybet decimal odds: 1.23
+   Data quality: High
+   Other model probabilities: O1.5=0.841; O2.5=0.632; BTTS=0.647
+
+6. Sur vs Dhofar
+   Kick-off: Thu 31 Dec 14:45 SAST
+   Competition: Oman · Professional League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 71.7%
+   Sportybet decimal odds: 1.30
+   Data quality: High
+   Other model probabilities: O1.5=0.717; O2.5=0.454; BTTS=0.511
+
+7. Al Ettifaq vs Al Feiha
+   Kick-off: Thu 31 Dec 15:10 SAST
+   Competition: Saudi Arabia · Saudi Professional League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 80.5%
+   Sportybet decimal odds: 1.20
+   Data quality: High
+   Other model probabilities: O1.5=0.805; O2.5=0.575; BTTS=0.607
+
+8. Ammanford vs Trefelin BGC
+   Kick-off: Thu 31 Dec 16:30 SAST
+   Competition: Wales · JD Cymru Premier
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 75.3%
+   Sportybet decimal odds: 1.23
+   Data quality: High
+   Other model probabilities: O1.5=0.753; O2.5=0.501; BTTS=0.551
+
+9. Ards vs Ballinamallard United
+   Kick-off: Thu 31 Dec 17:00 SAST
+   Competition: Northern Ireland · Championship
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 75.7%
+   Sportybet decimal odds: 1.25
+   Data quality: High
+   Other model probabilities: O1.5=0.757; O2.5=0.506; BTTS=0.546
+
+10. Strabane Athletic vs Warrenpoint Town
+   Kick-off: Thu 31 Dec 17:00 SAST
+   Competition: Northern Ireland · Championship
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 83.5%
+   Sportybet decimal odds: 1.23
+   Data quality: High
+   Other model probabilities: O1.5=0.835; O2.5=0.622; BTTS=0.579
+
+11. Al Kholood vs Al Hazm
+   Kick-off: Thu 31 Dec 17:10 SAST
+   Competition: Saudi Arabia · Saudi Professional League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 88.8%
+   Sportybet decimal odds: 1.21
+   Data quality: High
+   Other model probabilities: O1.5=0.888; O2.5=0.714; BTTS=0.713
+
+12. Al Ittihad vs Al Taawoun
+   Kick-off: Thu 31 Dec 19:00 SAST
+   Competition: Saudi Arabia · Saudi Professional League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 79.1%
+   Sportybet decimal odds: 1.19
+   Data quality: High
+   Other model probabilities: O1.5=0.791; O2.5=0.553; BTTS=0.575
+
+13. Cavalier SC vs Mount Pleasant
+   Kick-off: Thu 31 Dec 22:00 SAST
+   Competition: Jamaica · Premier League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 81.5%
+   Sportybet decimal odds: 1.22
+   Data quality: High
+   Other model probabilities: O1.5=0.815; O2.5=0.591; BTTS=0.52
+
+14. Portmore United vs Arnett Gardens
+   Kick-off: Thu 31 Dec 22:00 SAST
+   Competition: Jamaica · Premier League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 70.4%
+   Sportybet decimal odds: 1.26
+   Data quality: High
+   Other model probabilities: O1.5=0.704; O2.5=0.438; BTTS=0.493
+
+15. Tivoli Gardens vs Tru-Juice
+   Kick-off: Thu 31 Dec 22:00 SAST
+   Competition: Jamaica · Premier League
+   Selection: Match total over 1.5 goals [O15]
+   Model probability: 78.3%
+   Sportybet decimal odds: 1.22
+   Data quality: High
+   Other model probabilities: O1.5=0.783; O2.5=0.544; BTTS=0.459
 
 AI ANALYSIS INSTRUCTIONS
 Independently research each listed match. Do not copy the scanner market automatically.
